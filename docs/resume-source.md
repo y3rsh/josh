@@ -283,6 +283,18 @@ References for tests as data:
 
 ## Portfolio refinement brief
 
+Josh wants the portfolio to emphasize verification in the agentic era, from
+defining expected behavior and building checks in CI through observing systems
+in production. He is interested in how test results, regressions, and telemetry
+can guide agents as they investigate problems and propose improvements for
+human review. One example he follows is
+[Anthropic's Messages API migration to Rust](https://www.anthropic.com/research/migrating-api-to-rust).
+
+Josh follows Gergely Orosz's [The Pragmatic Engineer newsletter](https://newsletter.pragmaticengineer.com/)
+and [podcast](https://newsletter.pragmaticengineer.com/podcast). He also follows
+[Machine Gods](https://machinegods.beehiiv.com/) in partnership with
+[NPR](https://www.npr.org/), and [Pivot](https://podcasting.voxmedia.com/show/pivot).
+
 Josh uses **SDET IV | Full-Stack Engineering, DevOps, Developer Experience &
 Technical Leadership** as his professional headline and describes his career
 as **25 years of professional experience**

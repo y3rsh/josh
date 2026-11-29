@@ -7,7 +7,7 @@ export const site = {
   title: `Josh McVey · ${professionalHeadline}`,
   professionalHeadline,
   professionalExperience,
-  description: `SDET IV and technical lead with ${professionalExperience}. Full-stack engineering, DevOps, developer experience, and applied AI.`,
+  description: `SDET IV and technical lead with ${professionalExperience}. Verification from design through production, DevOps, and applied AI.`,
   url: 'https://joshmcvey.com',
   email: 'yersh13@gmail.com',
   github: 'https://github.com/y3rsh',

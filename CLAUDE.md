@@ -38,6 +38,8 @@ pages ([src/pages/index.astro](src/pages/index.astro)) just render them.
   which the archived profile also dates to February 2024. Josh has managed one
   direct report since 2025.
 - Show continuous CI/CD and infrastructure experience from 2013 to the present.
+- Describe verification from design through production. Present the use of test
+  results and production telemetry to guide agents as an engineering interest.
 - Describe current lead-level development on the **Opentrons AI platform** and
   keep documented v1 details attached to **Opentrons AI v1**. Keep coursework
   and exploration distinct from applied experience. Josh dates his broader AI

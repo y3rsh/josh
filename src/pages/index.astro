@@ -9,6 +9,7 @@ import {
   facets,
   hero,
   publicContributions,
+  readingAndListening,
   selectedWork,
 } from '../content/site-copy';
 import resumePdfMetadata from '../data/resume-pdf.json';
@@ -167,6 +168,13 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
   <section class="section" id="ai" aria-labelledby="ai-title">
     <h2 id="ai-title">{aiSection.title}</h2>
     <p class="prose">{aiSection.intro}</p>
+    <p class="prose">
+      {aiSection.verification}
+    </p>
+    <p class="prose">
+      {aiSection.verificationReference.context}
+      <a href={aiSection.verificationReference.url} target="_blank" rel="noreferrer">{aiSection.verificationReference.label}</a>
+    </p>
     <p class="prose">{aiSection.tooling}</p>
     {
       aiSection.learning.map((paragraph) => (
@@ -176,6 +184,15 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
     <ul class="contact-list">
       {aiSection.references.map((reference) => (
         <li><a href={reference.url} target="_blank" rel="noreferrer">{reference.label}</a></li>
+      ))}
+    </ul>
+  </section>
+
+  <section class="section" id="reading-and-listening" aria-labelledby="reading-and-listening-title">
+    <h2 id="reading-and-listening-title">{readingAndListening.title}</h2>
+    <ul class="prose">
+      {readingAndListening.items.map((item) => (
+        <li><a href={item.url} target="_blank" rel="noreferrer">{item.label}</a> · {item.description}</li>
       ))}
     </ul>
   </section>

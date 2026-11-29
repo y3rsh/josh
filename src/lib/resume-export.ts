@@ -105,7 +105,15 @@ export function buildResumeMarkdown(): string {
       'Applied AI experience',
       `AI and agentic experience since ${resumeFacts.agenticAiSince}.\n\n${aiSection.tooling}\n\n${bulletList(resumeFacts.aiPractice)}`,
     ),
-    section('Current learning and engineering interests', aiSection.learning.join('\n\n')),
+    section(
+      'Current learning and engineering interests',
+      [
+        aiSection.verification,
+        `${aiSection.verificationReference.context} [${aiSection.verificationReference.label}](${aiSection.verificationReference.url})`,
+        ...aiSection.learning,
+        'I follow The Pragmatic Engineer newsletter and podcast for professional development.',
+      ].join('\n\n'),
+    ),
     section(
       'Canonical URLs',
       keyValueList({

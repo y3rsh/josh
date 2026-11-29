@@ -5,8 +5,8 @@ const opentrons = resumeFacts.experience[0];
 
 export const hero = {
   eyebrow: site.professionalHeadline,
-  headline: 'I build systems that help engineering teams ship reliable software.',
-  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At Opentrons, I lead quality engineering for robot software and mentor engineers. I also build CI/CD pipelines and developer tools, own full-stack applications through production, and build and evaluate AI systems.`,
+  headline: 'I build verification into software for the agentic era.',
+  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At Opentrons, I lead quality engineering for robot software and own systems through production. I want teams to be able to verify what they ship, with tests and production monitoring that give engineers and agents useful feedback.`,
   resumeLabel: 'Download resume (PDF)',
 } as const;
 
@@ -141,7 +141,15 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
 
 export const aiSection = {
   title: 'Engineering with AI',
-  intro: `I’ve worked with AI and agents since ${resumeFacts.agenticAiSince}. My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls. The same quality engineering questions apply to coding agents: what behavior matters, what can we verify deterministically, and what evidence should a reviewer see before accepting a change?`,
+  intro: `I’ve worked with AI and agents since ${resumeFacts.agenticAiSince}. My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls.`,
+  verification:
+    'As agents write more code, I see verification as central to quality engineering. Define what correct behavior looks like, check it in CI, and monitor it in production. Failing tests, measurable regressions, and production alerts give agents evidence to investigate and use when proposing fixes. Engineers can review the changes against the same evidence and use what they learn to improve the checks.',
+  verificationReference: {
+    context:
+      'Anthropic’s Messages API migration to Rust is one example. The team compared the new implementation against the existing production API and turned observed differences into feedback Claude could act on.',
+    label: 'Migrating our Messages API to Rust',
+    url: 'https://www.anthropic.com/research/migrating-api-to-rust',
+  },
   tooling:
     'I started with GitHub Copilot and later switched to Cursor. Today I use Cursor, OpenAI Codex, and Claude Code at work and on personal projects.',
   learning: [
@@ -156,6 +164,37 @@ export const aiSection = {
     {
       label: 'Matteo Vaccari on tests as data',
       url: 'https://martinfowler.com/articles/tests-as-data.html',
+    },
+  ],
+} as const;
+
+export const readingAndListening = {
+  title: 'What I read and listen to',
+  items: [
+    {
+      label: 'The Pragmatic Engineer Newsletter',
+      url: 'https://newsletter.pragmaticengineer.com/',
+      description: 'Gergely Orosz on software engineering and engineering leadership.',
+    },
+    {
+      label: 'The Pragmatic Engineer Podcast',
+      url: 'https://newsletter.pragmaticengineer.com/podcast',
+      description: 'Gergely Orosz in conversation with engineers and engineering leaders.',
+    },
+    {
+      label: 'Machine Gods',
+      url: 'https://machinegods.beehiiv.com/',
+      description: 'Kevin Roose and Casey Newton on AI, in partnership with NPR.',
+    },
+    {
+      label: 'Pivot',
+      url: 'https://podcasting.voxmedia.com/show/pivot',
+      description: 'Kara Swisher and Scott Galloway on technology, business, and politics.',
+    },
+    {
+      label: 'NPR',
+      url: 'https://www.npr.org/',
+      description: 'News and reporting on technology and public life.',
     },
   ],
 } as const;

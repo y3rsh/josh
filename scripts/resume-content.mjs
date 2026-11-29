@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on software development engineer in test (SDET IV) and technical lead with 25 years of professional experience across engineering, consulting, and operations. I lead quality practices, mentor engineers, build test infrastructure and CI/CD tooling, and own full-stack applications from discovery through production. My AI and agentic work dates to 2023 and includes orchestration, evaluation, and validation. I build relationships with customers and teammates face to face and welcome occasional business travel.',
+    'Hands-on software development engineer in test (SDET IV) and technical lead with 25 years of professional experience across engineering, consulting, and operations. I build verification into software from design through production with automated tests, CI checks, and production monitoring. I mentor engineers and own full-stack applications through production. My AI work dates to 2023 and includes orchestration, evaluation, and validation. I welcome occasional business travel and value time with customers and teammates.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -126,6 +126,6 @@ export const resume = {
     },
   ],
   professionalDevelopment:
-    'DataCamp AI engineering coursework in progress. Exploring tests as data, deterministic validation, and cost-effective agent-assisted software delivery.',
+    'DataCamp AI engineering coursework in progress. Exploring tests as data, deterministic validation, and how test results and production telemetry can guide agents in proposing fixes for engineer review. I follow The Pragmatic Engineer newsletter and podcast.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };
