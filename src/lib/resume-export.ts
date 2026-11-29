@@ -82,7 +82,10 @@ export function buildResumeMarkdown(): string {
     section('Contact', contact),
     section('Headline', resumeFacts.headline),
     section('Summary', bulletList(resumeFacts.summary)),
-    section('Target roles', bulletList(resumeFacts.targetRoles)),
+    section(
+      'Target roles',
+      `${resumeFacts.roleInterests}\n\n${bulletList(resumeFacts.targetRoles)}`,
+    ),
     section('Availability', `${resumeFacts.availability}\n\n${resumeFacts.workStyle}`),
     section('Skills', skills),
     section('Experience', experience),
@@ -118,7 +121,7 @@ export function buildResumeMarkdown(): string {
       'Canonical URLs',
       keyValueList({
         home: site.url,
-        'Opentrons pull requests': `${site.url}/#opentrons-prs`,
+        [`${site.employer} pull requests`]: `${site.url}/#opentrons-prs`,
         'resume pdf': `${site.url}${site.resumePdf}`,
         'resume markdown': `${site.url}/resume.md`,
         'resume plain text': `${site.url}/resume.txt`,
@@ -147,6 +150,8 @@ export function buildLlmsTxt(): string {
     '',
     `> ${resumeFacts.summary.join(' ')}`,
     '',
+    resumeFacts.roleInterests,
+    '',
     resumeFacts.availability,
     '',
     resumeFacts.workStyle,
@@ -162,7 +167,7 @@ export function buildLlmsTxt(): string {
     '',
     '## Optional',
     '',
-    `- [Public Opentrons pull requests](${base}/#opentrons-prs): Visible contributions to Opentrons repositories.`,
+    `- [Public ${site.employer} pull requests](${base}/#opentrons-prs): Contributions to public repositories.`,
     `- [GitHub](${site.github}): GitHub profile.`,
     `- [LinkedIn](${site.linkedin}): Professional profile.`,
   ).trim();

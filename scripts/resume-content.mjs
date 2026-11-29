@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on software development engineer in test (SDET IV) and technical lead with 25 years of professional experience across engineering, consulting, and operations. I build verification into software from design through production with automated tests, CI checks, and production monitoring. I mentor engineers and own full-stack applications through production. My AI work dates to 2023 and includes orchestration, evaluation, and validation. I welcome occasional business travel and value time with customers and teammates.',
+    'Hands-on software development engineer in test (SDET IV) and technical lead with 25 years of professional experience across engineering, consulting, and operations. I start with business needs and user workflows, then build verification from design through production using tests, CI checks, and monitoring. I mentor engineers and own full-stack applications. My AI work dates to 2023 and includes orchestration and evaluation. I’m open to product engineering, developer experience, and staff-level verification roles, including work guiding agents with test and production feedback. I welcome occasional business travel and value time with customers and teammates.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -52,7 +52,7 @@ export const resume = {
   ],
   experience: [
     {
-      company: 'Opentrons Labworks',
+      company: 'OpenTrons Robotics',
       location: 'Remote (HQ: Long Island City, NY)',
       title: 'Software Development Engineer in Test IV (SDET IV)',
       period: 'Company tenure: Jun 2021 to present',

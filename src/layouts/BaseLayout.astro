@@ -10,6 +10,10 @@ const personJsonLd = {
   url: site.url,
   email: site.email,
   jobTitle: resumeFacts.experience[0].title,
+  worksFor: {
+    '@type': 'Organization',
+    name: site.employer,
+  },
   description: site.description,
   address: {
     '@type': 'PostalAddress',
@@ -31,7 +35,7 @@ const nav = [
   { href: '#good-at', label: 'Strengths' },
   { href: '#selected-work', label: 'Selected work' },
   { href: '#experience', label: 'Experience' },
-  { href: '#opentrons-prs', label: 'Opentrons PRs' },
+  { href: '#opentrons-prs', label: `${site.employer} PRs` },
   { href: '#ai', label: 'Engineering with AI' },
   { href: '#contact', label: 'Contact' },
 ] as const;

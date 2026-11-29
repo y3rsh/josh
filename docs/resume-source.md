@@ -283,6 +283,16 @@ References for tests as data:
 
 ## Portfolio refinement brief
 
+Use **OpenTrons Robotics** as Josh's employer name in public portfolio and
+résumé copy to make its robotics focus clear. Keep official product names,
+such as **Opentrons AI** and **Opentrons Accounts**, and GitHub identifiers as
+published. Earlier excerpts preserve the wording of their original sources.
+
+Josh takes a whole-system approach that starts with understanding what the
+business needs and how people use the software. He draws on experience building,
+testing, and running software to find ways to work with AI agents, verify their
+work, and use signals from tests and production to improve what teams build.
+
 Josh wants the portfolio to emphasize verification in the agentic era, from
 defining expected behavior and building checks in CI through observing systems
 in production. He is interested in how test results, regressions, and telemetry
@@ -298,26 +308,26 @@ and [podcast](https://newsletter.pragmaticengineer.com/podcast). He also follows
 Josh uses **SDET IV | Full-Stack Engineering, DevOps, Developer Experience &
 Technical Leadership** as his professional headline and describes his career
 as **25 years of professional experience**
-across engineering, consulting, and operations. His formal Opentrons title
-is SDET IV. Staff engineering remains among his target roles.
+across engineering, consulting, and operations. His formal title at OpenTrons
+Robotics is SDET IV. Staff engineering remains among his target roles.
 
 Josh confirmed continuous CI/CD and infrastructure experience from 2013 to
 the present.
 
-Most of Josh's current day-to-day Opentrons work is in private repositories.
-His public portfolio highlights visible Opentrons pull requests and omits
-the personal open-source showcase.
+Most of Josh's current day-to-day work at OpenTrons Robotics is in private
+repositories. His public portfolio highlights visible OpenTrons Robotics pull
+requests and omits the personal open-source showcase.
 
-Josh joined Opentrons in June 2021 as Software Development Engineer in Test III
-(SDET III) and confirmed his promotion to Software Development Engineer in Test IV
-(SDET IV) in February 2024. The archived LinkedIn export dates the Build & Release
-Manager functional leadership assignment to February 2024. The titles in that
-export are historical profile wording.
+Josh joined OpenTrons Robotics in June 2021 as Software Development Engineer in
+Test III (SDET III) and confirmed his promotion to Software Development Engineer
+in Test IV (SDET IV) in February 2024. The archived LinkedIn export dates the
+Build & Release Manager functional leadership assignment to February 2024. The
+titles in that export are historical profile wording.
 
-Josh confirmed that he began managing one direct report at Opentrons in 2025.
+Josh confirmed that he began managing one direct report at OpenTrons Robotics in 2025.
 
-Quality engineering has been foundational throughout his Opentrons tenure. Josh
-establishes testing practices, architects and implements automated testing, and
+Quality engineering has been foundational throughout his time at OpenTrons
+Robotics. Josh establishes testing practices, architects and implements automated testing, and
 guides SDETs and QA engineers across the robot software stack. He owns release
 pipelines for two robot operating systems and the application suite, and owns
 full-stack work on Protocol Library from architecture and implementation through
@@ -350,3 +360,8 @@ enjoys working face to face with customers and teammates to understand their
 needs, solve problems together, and build working relationships.
 Travel-intensive and field deployment positions are outside his search.
 Target levels remain senior, staff, principal, and hands-on technical lead.
+Josh is open to emerging job titles, especially hands-on product engineering,
+developer experience, and staff-level product verification. He is interested
+in helping teams build software factories where engineers guide agents with
+acceptance criteria, tests, and production feedback, and review the evidence
+before shipping changes.

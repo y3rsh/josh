@@ -6,14 +6,13 @@ const opentrons = resumeFacts.experience[0];
 export const hero = {
   eyebrow: site.professionalHeadline,
   headline: 'I build verification into software for the agentic era.',
-  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At Opentrons, I lead quality engineering for robot software and own systems through production. I want teams to be able to verify what they ship, with tests and production monitoring that give engineers and agents useful feedback.`,
+  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I lead quality engineering for robot software and own systems through production. I want teams to be able to verify what they ship, with tests and production monitoring that give engineers and agents useful feedback.`,
   resumeLabel: 'Download resume (PDF)',
 } as const;
 
 export const facets = {
   title: 'What I bring',
-  intro:
-    'I connect product purpose, people, and engineering. Understanding the business and the people using the software shapes what I build, how I test it, and how I get it into use.',
+  intro: resumeFacts.engineeringApproach,
   items: [
     {
       id: 'product-purpose',
@@ -61,7 +60,7 @@ export const selectedWork = {
       heading: 'Test architecture & robot software delivery',
       body: 'Robot software releases need feedback from hardware, desktop, and API tests. I built automated frameworks that shortened release cycles and own the pipelines for two robot operating systems and the application suite. I also built agentic release tooling so more colleagues can run releases.',
       link: {
-        label: 'Public Opentrons contributions',
+        label: `Public ${opentrons.company} contributions`,
         url: '#opentrons-prs',
       },
     },
@@ -77,9 +76,8 @@ export const selectedWork = {
 } as const;
 
 export const publicContributions = {
-  title: 'Public work at Opentrons',
-  intro:
-    'These pull requests show my contributions to public Opentrons repositories. Most of my day-to-day work now takes place in private repositories.',
+  title: `Public work at ${opentrons.company}`,
+  intro: `These pull requests show my contributions to public ${opentrons.company} repositories. Most of my day-to-day work now takes place in private repositories.`,
 } as const;
 
 export type ExperienceRole = {
@@ -96,7 +94,7 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
   title: 'Experience',
   roles: [
     {
-      company: 'Opentrons Labworks',
+      company: opentrons.company,
       title: opentrons.title,
       period: 'Company tenure: Jun 2021 to present',
       accent: '#3b82f6',
@@ -202,6 +200,7 @@ export const readingAndListening = {
 export const contactSection = {
   title: 'Let’s talk',
   intro:
-    'I’m based in Lawrence, Kansas, and interested in senior, staff, and principal engineering roles, including hands-on technical leadership. My focus is quality engineering, test infrastructure, DevOps, developer productivity, platform engineering, and applied AI evaluation and reliability.',
+    'I’m based in Lawrence, Kansas, and interested in senior, staff, and principal engineering roles, including hands-on technical leadership.',
+  roleInterests: resumeFacts.roleInterests,
   availability: `${resumeFacts.availability} ${resumeFacts.workStyle}`,
 } as const;

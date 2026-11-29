@@ -1,6 +1,8 @@
 import { site } from '../site';
 
 const ciCdInfrastructureSince = 2013;
+const engineeringApproach =
+  'I take a whole-system approach to engineering, starting with a deep understanding of what the business needs and how people actually use the software. I draw on years of building, testing, and running software to find creative ways to work with AI agents, verify their work, and turn signals from tests and production into feedback that helps us improve what we build.';
 
 /** Structured resume facts for machine-readable exports (resume.txt, llms.txt). */
 export const resumeFacts = {
@@ -15,15 +17,20 @@ export const resumeFacts = {
     website: site.url,
   },
   headline: site.professionalHeadline,
+  engineeringApproach,
   summary: [
-    `Hands-on software development engineer in test (SDET IV) and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I build verification into software from design through production, using automated tests, CI checks, and production monitoring. I mentor engineers and own full-stack applications through production. My AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
+    `Hands-on software development engineer in test (SDET IV) and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I mentor engineers and own full-stack applications through production. My AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
+    engineeringApproach,
   ],
   availability:
     'Open to full-time onsite or hybrid roles in Lawrence, Topeka, and greater Kansas City, and full-time, fully remote roles throughout the US. Occasional business travel is welcome.',
   workStyle:
     'I enjoy meeting customers and teammates face to face to understand their needs, solve problems together, and build relationships.',
+  roleInterests:
+    'I’m open to emerging job titles where I can build products hands-on, improve developer experience, or lead product verification at staff level. I’m interested in helping teams build software factories where engineers guide agents with acceptance criteria, tests, and production feedback, then review the evidence before shipping changes.',
   targetRoles: [
     'Senior, staff, and principal software engineering and hands-on technical leadership',
+    'Hands-on product engineering, developer experience, and staff-level product verification',
     'Quality engineering, test architecture, automation, and test infrastructure',
     'DevOps, CI/CD, build and release, platform engineering, and developer productivity',
     'Applied AI, agentic software engineering, evaluation, validation, and reliability',
@@ -96,7 +103,7 @@ export const resumeFacts = {
   },
   experience: [
     {
-      company: 'Opentrons Labworks Inc.',
+      company: site.employer,
       title: 'Software Development Engineer in Test IV (SDET IV)',
       previousTitle: 'Software Development Engineer in Test III (SDET III)',
       promotedIn: 'February 2024',
