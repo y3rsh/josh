@@ -1,7 +1,6 @@
 import { resumeFacts } from '../content/resume-facts';
 import { aiSection, hero } from '../content/site-copy';
 import { site } from '../site';
-import { getGitHubProjects } from './github-projects';
 
 function periodLabel(start: string, end: string | null): string {
   return end ? `${start} to ${end}` : `${start} to present`;
@@ -26,7 +25,6 @@ function keyValueList(entries: Record<string, string>): string {
 }
 
 export function buildResumeMarkdown(): string {
-  const projects = getGitHubProjects();
   const { person } = resumeFacts;
 
   const contact = keyValueList({
@@ -68,13 +66,6 @@ export function buildResumeMarkdown(): string {
     .map(([group, items]) => `### ${group}\n${items.join(', ')}`)
     .join('\n\n');
 
-  const projectBlock = projects
-    .map((p) => {
-      const desc = p.description ?? 'Open-source tooling';
-      return `- ${p.title} (${p.language ?? 'n/a'}): ${desc}. ${p.url}`;
-    })
-    .join('\n');
-
   const operations = resumeFacts.operations
     .map(
       ({ organization, role, period, description }) =>
@@ -115,11 +106,11 @@ export function buildResumeMarkdown(): string {
       `AI and agentic experience since ${resumeFacts.agenticAiSince}.\n\n${aiSection.tooling}\n\n${bulletList(resumeFacts.aiPractice)}`,
     ),
     section('Current learning and engineering interests', aiSection.learning.join('\n\n')),
-    section('Selected open source (github.com/y3rsh)', projectBlock),
     section(
       'Canonical URLs',
       keyValueList({
         home: site.url,
+        'Opentrons pull requests': `${site.url}/#opentrons-prs`,
         'resume pdf': `${site.url}${site.resumePdf}`,
         'resume markdown': `${site.url}/resume.md`,
         'resume plain text': `${site.url}/resume.txt`,
@@ -163,7 +154,8 @@ export function buildLlmsTxt(): string {
     '',
     '## Optional',
     '',
-    `- [GitHub](${site.github}): Source code and open-source projects.`,
+    `- [Public Opentrons pull requests](${base}/#opentrons-prs): Visible contributions to Opentrons repositories.`,
+    `- [GitHub](${site.github}): GitHub profile.`,
     `- [LinkedIn](${site.linkedin}): Professional profile.`,
   ).trim();
 }

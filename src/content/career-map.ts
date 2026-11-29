@@ -1,7 +1,8 @@
+import { site } from '../site';
 import { resumeFacts } from './resume-facts';
 
 export const careerMap = {
-  title: '20+ years of overlapping experience',
+  title: site.professionalExperience,
   intro:
     'Distribution operations and consulting shaped how I lead teams and work with customers. Software engineering, quality, and delivery often overlapped in the same job. Applied AI builds on those foundations.',
   startYear: 2000,

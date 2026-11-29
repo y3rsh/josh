@@ -8,6 +8,7 @@ import {
   experience,
   facets,
   hero,
+  publicContributions,
   selectedWork,
 } from '../content/site-copy';
 import resumePdfMetadata from '../data/resume-pdf.json';
@@ -54,7 +55,14 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
         <article class="facet">
           <h3>{item.heading}</h3>
           <p>{item.body}</p>
-          {item.link && <a class="work-link" href={item.link.url} target="_blank" rel="noreferrer">{item.link.label}</a>}
+          {item.link && (
+            <a
+              class="work-link"
+              href={item.link.url}
+              target={item.link.url.startsWith('#') ? undefined : '_blank'}
+              rel="noreferrer"
+            >{item.link.label}</a>
+          )}
         </article>
       ))}
     </div>
@@ -126,10 +134,8 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
   </section>
 
   <section class="section" id="opentrons-prs" aria-labelledby="prs-title">
-    <h2 id="prs-title">Public work at Opentrons</h2>
-    <p class="section-intro">
-      A periodically refreshed snapshot of my pull requests across public Opentrons repositories.
-    </p>
+    <h2 id="prs-title">{publicContributions.title}</h2>
+    <p class="section-intro">{publicContributions.intro}</p>
     <ul class="pr-stats">
       <li><span class="pr-stat-num">{prs.summary.total}</span> pull requests</li>
       <li><span class="pr-stat-num">{prs.summary.merged}</span> merged</li>

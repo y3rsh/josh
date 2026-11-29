@@ -1,11 +1,12 @@
+import { site } from '../site';
 import { resumeFacts } from './resume-facts';
 
 const opentrons = resumeFacts.experience[0];
 
 export const hero = {
-  eyebrow: 'Software Engineering Lead',
+  eyebrow: site.professionalTitle,
   headline: 'I build systems that help engineering teams ship reliable software.',
-  lede: 'With 15+ years in software, I build test infrastructure, CI/CD pipelines, and developer tools that give teams faster feedback and more confidence in releases. At Opentrons, I lead quality engineering for robot software, own full-stack applications through production, and build and evaluate AI systems.',
+  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At Opentrons, I lead quality engineering for robot software, build CI/CD pipelines and developer tools, own full-stack applications through production, and build and evaluate AI systems.`,
   resumeLabel: 'Download resume (PDF)',
 } as const;
 
@@ -61,7 +62,7 @@ export const selectedWork = {
       body: 'Robot software releases need feedback from hardware, desktop, and API tests. I built automated frameworks that shortened release cycles and own the pipelines for two robot operating systems and the application suite. I also built agentic release tooling so more colleagues can run releases.',
       link: {
         label: 'Public Opentrons contributions',
-        url: 'https://github.com/pulls?q=is%3Apr+author%3Ay3rsh+org%3AOpentrons',
+        url: '#opentrons-prs',
       },
     },
     {
@@ -72,12 +73,13 @@ export const selectedWork = {
         url: 'https://github.com/Opentrons/opentrons/pull/22474',
       },
     },
-    {
-      heading: 'flex-talk | Open-source developer tooling',
-      body: 'I built a typed TypeScript SDK for the Opentrons Flex HTTP API and reusable, framework-independent tools for robot discovery and diagnostics. It’s a personal project exploring how the same interfaces can serve developers and coding agents.',
-      link: { label: 'View flex-talk on GitHub', url: 'https://github.com/y3rsh/flex-talk' },
-    },
   ],
+} as const;
+
+export const publicContributions = {
+  title: 'Public work at Opentrons',
+  intro:
+    'These pull requests show my contributions to public Opentrons repositories. Most of my day-to-day work now takes place in private repositories.',
 } as const;
 
 export type ExperienceRole = {

@@ -283,6 +283,15 @@ References for tests as data:
 
 ## Portfolio refinement brief
 
+Josh uses **Lead Software Engineer** as his professional headline and describes
+his career as **25 years of professional experience** across engineering,
+consulting, and operations. His formal Opentrons title is SDET IV. Staff
+engineering remains among his target roles.
+
+Most of Josh's current day-to-day Opentrons work is in private repositories.
+His public portfolio highlights visible Opentrons pull requests and omits
+the personal open-source showcase.
+
 Josh joined Opentrons in June 2021 as Software Development Engineer in Test III
 (SDET III) and confirmed his promotion to Software Development Engineer in Test IV
 (SDET IV) in February 2024. The archived LinkedIn export dates the Build & Release

@@ -30,8 +30,9 @@ pages ([src/pages/index.astro](src/pages/index.astro)) just render them.
 
 ## Positioning conventions (keep consistent everywhere)
 
-- Lead with hands-on software engineering, quality engineering, CI/CD, and
-  developer experience. Keep Lead SDET, Test Architect, and hardware-in-the-loop
+- Use **Lead Software Engineer** as the professional headline, with emphasis
+  on quality engineering, CI/CD, and developer experience. Keep Lead SDET,
+  Test Architect, and hardware-in-the-loop
   testing visible as established capabilities. Show the February 2024 SDET III
   to SDET IV promotion and the Build & Release Manager functional assignment,
   which the archived profile also dates to February 2024. Josh has managed one
@@ -43,13 +44,8 @@ pages ([src/pages/index.astro](src/pages/index.astro)) just render them.
 - Target full-time onsite or hybrid roles in Lawrence, Topeka, or greater
   Kansas City and fully remote US roles. Josh welcomes occasional business travel
   and values face-to-face time with customers and teammates.
-- Number style is a **numeral + "+"** ("20+ years"), never spelled out ("twenty").
-  Two intentional numbers, do not "reconcile" them:
-  - **"20+ years"** — full career (2000–present), used everywhere: resume,
-    career map, experience summaries.
-  - **"15+ years in software"** — the hero lede only
-    ([site-copy.ts](src/content/site-copy.ts)), a deliberate software-specific
-    tenure distinct from the full-career figure.
+- Use **25 years of professional experience** for Josh's career across
+  engineering, consulting, and operations.
 - Name capitalization is **McVey** (not "Mcvey").
 - Opentrons HQ is **Long Island City, NY** (the old LinkedIn PDF said "Queens").
 - Josh is remote from **Lawrence, KS**.
@@ -147,7 +143,7 @@ Data-driven section listing Josh's public pull requests in the Opentrons org.
   recent PRs to `src/data/opentrons-prs.json`. On API failure it keeps the
   existing JSON so a flaky API never breaks the build.
 - **Loader** — [src/lib/opentrons-prs.ts](src/lib/opentrons-prs.ts) reads the
-  JSON (typed), mirroring `github-projects.ts`.
+  cached JSON.
 - **Render** — the `#opentrons-prs` section in
   [src/pages/index.astro](src/pages/index.astro); styles are the `.pr-*` rules
   in [src/styles/global.css](src/styles/global.css). Nav link is in
@@ -156,10 +152,8 @@ Data-driven section listing Josh's public pull requests in the Opentrons org.
   runs `sync:prs` on a cron, commits the JSON if it changed, and pushes to
   `main` (which triggers a Cloudflare rebuild). No secrets needed; the built-in
   `GITHUB_TOKEN` only raises the public rate limit.
-- **Private repos are excluded by design.** The GitHub search API returns only
-  public repos, so work in Protocol Library and the new Opentrons AI (private)
-  never appears here — the section copy says "public" and points to Experience
-  for the rest. Keep it that way.
+- The PR list shows public Opentrons repositories. The section explains that
+  most of Josh's current day-to-day work takes place in private repositories.
 
 ## Build/lint notes
 

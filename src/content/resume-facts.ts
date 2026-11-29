@@ -11,9 +11,9 @@ export const resumeFacts = {
     github: site.github,
     website: site.url,
   },
-  headline: 'Software Engineering Lead | Quality, DevOps & Developer Experience',
+  headline: site.professionalHeadline,
   summary: [
-    'Hands-on software engineering lead with 20+ years across engineering, consulting, and operations. I design test infrastructure, build CI/CD pipelines and developer tools, and own applications from architecture through production support. I apply the same approach to AI applications, pairing tool orchestration and retrieval with evaluations and regression checks.',
+    `Hands-on lead software engineer with ${site.professionalExperience} across engineering, consulting, and operations. I design test infrastructure, build CI/CD pipelines and developer tools, and own applications from architecture through production support. I apply the same approach to AI applications, pairing tool orchestration and retrieval with evaluations and regression checks.`,
   ],
   availability:
     'Open to full-time onsite or hybrid roles in Lawrence, Topeka, and greater Kansas City, and full-time, fully remote roles throughout the US. Occasional business travel is welcome.',
@@ -199,7 +199,6 @@ export const resumeFacts = {
     'Implemented bounded LLM tool orchestration in Opentrons AI v1 with regression tests for chained and parallel tool calls.',
     'Improved Opentrons AI v1 retrieval context with version-pinned documentation, curated routing metadata, and CI coverage checks.',
     'Builds reusable agent skills for protocol authoring and verification, plus agentic release workflows.',
-    'Built flex-talk, a personal TypeScript robot SDK and portable agent-tool project for discovery, diagnostics, and protocol execution.',
   ],
 } as const;
 
