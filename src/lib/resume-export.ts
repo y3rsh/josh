@@ -114,7 +114,7 @@ export function buildResumeMarkdown(): string {
         aiSection.verification,
         `${aiSection.verificationReference.context} [${aiSection.verificationReference.label}](${aiSection.verificationReference.url})`,
         ...aiSection.learning,
-        'I follow The Pragmatic Engineer newsletter and podcast for professional development.',
+        'I follow The Pragmatic Engineer newsletter and podcast and read Simon Willison’s Weblog for professional development.',
       ].join('\n\n'),
     ),
     section(

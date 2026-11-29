@@ -127,6 +127,6 @@ export const resume = {
     },
   ],
   professionalDevelopment:
-    'DataCamp AI engineering coursework in progress. Exploring tests as data, deterministic validation, and how test results and production telemetry can guide agents in proposing fixes for engineer review. I follow The Pragmatic Engineer newsletter and podcast.',
+    'DataCamp AI engineering coursework in progress. Exploring tests as data, deterministic validation, and how test results and production telemetry can guide agents in proposing fixes for engineer review. I follow The Pragmatic Engineer newsletter and podcast and read Simon Willison’s Weblog.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };

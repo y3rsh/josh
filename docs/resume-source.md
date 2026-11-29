@@ -301,7 +301,8 @@ human review. One example he follows is
 [Anthropic's Messages API migration to Rust](https://www.anthropic.com/research/migrating-api-to-rust).
 
 Josh follows Gergely Orosz's [The Pragmatic Engineer newsletter](https://newsletter.pragmaticengineer.com/)
-and [podcast](https://newsletter.pragmaticengineer.com/podcast). He also follows
+and [podcast](https://newsletter.pragmaticengineer.com/podcast) and reads
+[Simon Willison’s Weblog](https://simonwillison.net/). He also follows
 [Machine Gods](https://machinegods.beehiiv.com/), a podcast made in partnership
 with NPR, and [Pivot](https://podcasting.voxmedia.com/show/pivot).
 

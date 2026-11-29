@@ -180,6 +180,11 @@ export const readingAndListening = {
       description: 'Gergely Orosz in conversation with engineers and engineering leaders.',
     },
     {
+      label: 'Simon Willison’s Weblog',
+      url: 'https://simonwillison.net/',
+      description: 'Writing on large language models, coding agents, and AI security.',
+    },
+    {
       label: 'Machine Gods',
       url: 'https://machinegods.beehiiv.com/',
       description: 'Kevin Roose and Casey Newton on AI, in partnership with NPR.',
