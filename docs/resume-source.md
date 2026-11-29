@@ -283,10 +283,14 @@ References for tests as data:
 
 ## Portfolio refinement brief
 
-Josh uses **Lead Software Engineer** as his professional headline and describes
-his career as **25 years of professional experience** across engineering,
-consulting, and operations. His formal Opentrons title is SDET IV. Staff
-engineering remains among his target roles.
+Josh uses **SDET IV | Full-Stack Engineering, DevOps, Developer Experience &
+Technical Leadership** as his professional headline and describes his career
+as **25 years of professional experience**
+across engineering, consulting, and operations. His formal Opentrons title
+is SDET IV. Staff engineering remains among his target roles.
+
+Josh confirmed continuous CI/CD and infrastructure experience from 2013 to
+the present.
 
 Most of Josh's current day-to-day Opentrons work is in private repositories.
 His public portfolio highlights visible Opentrons pull requests and omits

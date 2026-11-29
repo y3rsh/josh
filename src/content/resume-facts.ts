@@ -1,8 +1,11 @@
 import { site } from '../site';
 
+const ciCdInfrastructureSince = 2013;
+
 /** Structured resume facts for machine-readable exports (resume.txt, llms.txt). */
 export const resumeFacts = {
   agenticAiSince: 2023,
+  ciCdInfrastructureSince,
   person: {
     name: site.name,
     location: 'Lawrence, Kansas, United States',
@@ -13,7 +16,7 @@ export const resumeFacts = {
   },
   headline: site.professionalHeadline,
   summary: [
-    `Hands-on lead software engineer with ${site.professionalExperience} across engineering, consulting, and operations. I design test infrastructure, build CI/CD pipelines and developer tools, and own applications from architecture through production support. I apply the same approach to AI applications, pairing tool orchestration and retrieval with evaluations and regression checks.`,
+    `Hands-on software development engineer in test (SDET IV) and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I mentor engineers, design test infrastructure, build CI/CD pipelines and developer tools, and own applications from architecture through production support. I apply the same approach to AI applications, pairing tool orchestration and retrieval with evaluations and regression checks.`,
   ],
   availability:
     'Open to full-time onsite or hybrid roles in Lawrence, Topeka, and greater Kansas City, and full-time, fully remote roles throughout the US. Occasional business travel is welcome.',
@@ -34,7 +37,7 @@ export const resumeFacts = {
       'Cross-team troubleshooting',
     ],
     delivery: [
-      'CI/CD',
+      `CI/CD and infrastructure (since ${ciCdInfrastructureSince})`,
       'GitHub Actions',
       'AWS ECS',
       'OIDC npm publishing',

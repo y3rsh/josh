@@ -1,7 +1,7 @@
 // Curated resume; career evidence is archived in docs/resume-source.md.
 export const resume = {
   name: 'Josh McVey',
-  title: 'Lead Software Engineer | Quality, DevOps & Developer Experience',
+  title: 'SDET IV | Full-Stack Engineering, DevOps, Developer Experience & Technical Leadership',
   location: 'Lawrence, KS',
   links: [
     {
@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on lead software engineer with 25 years of professional experience across engineering, consulting, and operations. I lead quality practices, build test infrastructure and CI/CD tooling, and own full-stack applications from discovery through production. My AI and agentic work dates to 2023 and includes orchestration, evaluation, and validation. I build relationships with customers and teammates face to face and welcome occasional business travel.',
+    'Hands-on software development engineer in test (SDET IV) and technical lead with 25 years of professional experience across engineering, consulting, and operations. I lead quality practices, mentor engineers, build test infrastructure and CI/CD tooling, and own full-stack applications from discovery through production. My AI and agentic work dates to 2023 and includes orchestration, evaluation, and validation. I build relationships with customers and teammates face to face and welcome occasional business travel.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -37,7 +37,7 @@ export const resume = {
     {
       group: 'Platform & Delivery',
       items:
-        'AWS ECS, GitHub Actions, CI/CD, Docker, Kubernetes / OpenShift, Helm, Datadog; release orchestration, OIDC npm publishing, robot diagnostics',
+        'CI/CD and infrastructure (since 2013), AWS ECS, GitHub Actions, Docker, Kubernetes / OpenShift, Helm, Datadog; release orchestration, OIDC npm publishing, robot diagnostics',
     },
     {
       group: 'AI & Technical Practice',

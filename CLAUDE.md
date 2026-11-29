@@ -30,13 +30,14 @@ pages ([src/pages/index.astro](src/pages/index.astro)) just render them.
 
 ## Positioning conventions (keep consistent everywhere)
 
-- Use **Lead Software Engineer** as the professional headline, with emphasis
-  on quality engineering, CI/CD, and developer experience. Keep Lead SDET,
-  Test Architect, and hardware-in-the-loop
-  testing visible as established capabilities. Show the February 2024 SDET III
+- Use **SDET IV | Full-Stack Engineering, DevOps, Developer Experience &
+  Technical Leadership** as the professional headline. Keep Lead SDET,
+  Test Architect, and hardware-in-the-loop testing
+  visible as established capabilities. Show the February 2024 SDET III
   to SDET IV promotion and the Build & Release Manager functional assignment,
   which the archived profile also dates to February 2024. Josh has managed one
   direct report since 2025.
+- Show continuous CI/CD and infrastructure experience from 2013 to the present.
 - Describe current lead-level development on the **Opentrons AI platform** and
   keep documented v1 details attached to **Opentrons AI v1**. Keep coursework
   and exploration distinct from applied experience. Josh dates his broader AI

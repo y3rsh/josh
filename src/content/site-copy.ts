@@ -4,9 +4,9 @@ import { resumeFacts } from './resume-facts';
 const opentrons = resumeFacts.experience[0];
 
 export const hero = {
-  eyebrow: site.professionalTitle,
+  eyebrow: site.professionalHeadline,
   headline: 'I build systems that help engineering teams ship reliable software.',
-  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At Opentrons, I lead quality engineering for robot software, build CI/CD pipelines and developer tools, own full-stack applications through production, and build and evaluate AI systems.`,
+  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At Opentrons, I lead quality engineering for robot software and mentor engineers. I also build CI/CD pipelines and developer tools, own full-stack applications through production, and build and evaluate AI systems.`,
   resumeLabel: 'Download resume (PDF)',
 } as const;
 

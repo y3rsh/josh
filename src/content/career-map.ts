@@ -46,12 +46,9 @@ export const careerMap = {
     },
     {
       id: 'build-release',
-      label: 'CI/CD, platform & tooling',
+      label: 'CI/CD & infrastructure',
       color: '#6366f1',
-      spans: [
-        { start: 2016, end: 2019 },
-        { start: 2021, end: null },
-      ],
+      spans: [{ start: resumeFacts.ciCdInfrastructureSince, end: null }],
     },
     {
       id: 'distribution',
