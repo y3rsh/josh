@@ -385,3 +385,35 @@ developer experience, and staff-level product verification. He is interested
 in helping teams build software factories where engineers guide agents with
 acceptance criteria, tests, and production feedback, and review the evidence
 before shipping changes.
+
+## Product ownership and hands-on product building
+
+Josh gives equal weight to software engineering and technical leadership
+(including quality architecture, DevOps, platform engineering, and developer
+experience), applied AI engineering, and technical product ownership and product
+engineering. He is open to Technical Product Owner, Technical Product Manager,
+AI Product Manager, Product Engineer, AI Product Builder, and hybrid roles.
+He particularly values the autonomy to understand a customer or business
+problem and design, build, validate, and deliver a solution. He is also open to
+dedicated technical product management and ownership roles. These are career
+interests. His formal employment titles are recorded above.
+
+- Protocol Library: as its full-stack owner, Josh understands user and business
+  needs, prioritizes improvements, chooses technical approaches, implements
+  changes, and maintains the product in production.
+- Opentrons AI: Josh translates scientific workflows and customer intent into
+  requirements, acceptance criteria, and measurable outcomes. He assesses
+  feasibility and architectural options, weighs usability, reliability,
+  accuracy, engineering effort, and operating cost, and uses evaluation results
+  and feedback to guide iteration.
+- Internal engineering products: Josh identifies developer pain points, sets
+  priorities, builds and supports tooling, helps colleagues adopt it, and
+  assesses reliability and business impact. Existing examples include agentic
+  release tooling, shorter release cycles, and documented AWS savings.
+- Consulting and about six years in warehouse and distribution operations,
+  including three years of operational leadership at Target, inform how Josh
+  interprets business constraints and delivers practical improvements.
+- At work, in personal experiments, and through ongoing DataCamp AI engineering
+  coursework, Josh is developing ways to use AI across discovery, requirements,
+  prototyping, implementation, and validation so useful solutions reach
+  production sooner.

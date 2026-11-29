@@ -6,7 +6,7 @@ const opentrons = resumeFacts.experience[0];
 export const hero = {
   eyebrow: site.professionalHeadline,
   headline: 'I build verification into software for the AI era.',
-  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I lead quality engineering for robot software and own systems through production. I want teams to be able to verify what they ship, with tests and production monitoring that give engineers and agents useful feedback.`,
+  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I lead quality engineering for robot software, build AI applications, and own full-stack products from understanding user needs through running them in production. I want teams to be able to verify what they ship, with tests and production monitoring that give engineers and agents useful feedback.`,
   resumeLabel: 'Download resume (PDF)',
 } as const;
 
@@ -16,13 +16,13 @@ export const facets = {
   items: [
     {
       id: 'product-purpose',
-      heading: 'Product & business understanding',
-      body: 'I work to understand the whole product: its primary users, their workflows, the business objectives behind it, and the job the software needs to do. I use that context to question assumptions, clarify requirements, and make engineering tradeoffs that support the intended outcome.',
+      heading: 'Product ownership & engineering',
+      body: 'I use customer workflows and business goals to clarify requirements, prioritize improvements, and decide how to validate them. Consulting and about six years in distribution operations, including three years leading a team at Target, taught me to account for how people work and the constraints they face.',
     },
     {
       id: 'stakeholders',
       heading: 'Technical ownership & mentorship',
-      body: 'My consulting and distribution operations background helps me turn loosely defined problems into work a team can deliver. I take ownership from discovery and architecture through implementation, testing, release, and production support. I work independently when a system needs a clear owner and collaborate across teams when delivery depends on shared decisions.',
+      body: 'I take ownership from discovery and architecture through implementation, testing, release, and production support. I work independently when a system needs a clear owner and collaborate across teams when delivery depends on shared decisions.',
     },
     {
       id: 'test-architecture',
@@ -53,12 +53,12 @@ export const selectedWork = {
   items: [
     {
       heading: 'Cloud applications & identity',
-      body: 'I own Protocol Library and Opentrons Accounts from architecture through production, along with authentication and authorization across web products. I proposed and architected changes to our AWS build systems and helped my team implement them. The changes saved $60,000 in 2026, with projected savings of $100,000 annually. I also led improvements to AWS operations reporting.',
+      body: 'I own Protocol Library as a full-stack developer. I use what users and the business need to prioritize improvements, choose technical approaches, build features, and keep it running in production. I also own Opentrons Accounts and authentication and authorization across web products.',
       link: { label: 'Explore Protocol Library', url: 'https://library.opentrons.com' },
     },
     {
       heading: 'Test architecture & robot software delivery',
-      body: 'Robot software releases need feedback from hardware, desktop, and API tests. I built automated frameworks that shortened release cycles and own the pipelines for two robot operating systems and the application suite. I also built agentic release tooling so more colleagues can run releases.',
+      body: 'Robot software releases need feedback from hardware, desktop, and API tests. I built automated frameworks that shortened release cycles and own the pipelines for two robot operating systems and the application suite. I treat developers as customers of these systems. I prioritize improvements around their release pain points and help colleagues adopt agentic tooling that lets more of them run releases. AWS build changes I proposed and helped implement saved $60,000 in 2026, with projected annual savings of $100,000. I also led improvements to AWS operations reporting.',
       link: {
         label: `Public ${opentrons.company} contributions`,
         url: '#opentrons-prs',
@@ -66,7 +66,7 @@ export const selectedWork = {
     },
     {
       heading: 'AI applications, tooling & infrastructure',
-      body: 'I’m a lead software developer on the team building the Opentrons AI platform. I also maintain Opentrons AI v1, including model/API upgrades, evaluations, and retrieval-augmented generation (RAG). In v1, I implemented bounded, multi-step LLM tool execution for protocol generation and simulation, and improved retrieval context with version-pinned API docs, curated routing metadata, and CI coverage checks. I maintain the v1 infrastructure and application framework using AWS ECS, Amazon Bedrock, and direct model APIs.',
+      body: 'I’m a lead software developer on the team building the Opentrons AI platform. I turn scientific workflows and customer intent into requirements, acceptance criteria, and measurable outcomes. I compare technical approaches and weigh usability, accuracy, reliability, engineering effort, and operating cost, and use evaluations and feedback to guide iteration. I also maintain Opentrons AI v1, including model/API upgrades, evaluations, and retrieval-augmented generation (RAG). In v1, I implemented bounded, multi-step LLM tool execution for protocol generation and simulation, and improved retrieval context with version-pinned API docs, curated routing metadata, and CI coverage checks. I maintain the v1 infrastructure and application framework using AWS ECS, Amazon Bedrock, and direct model APIs.',
       link: {
         label: 'LLM tool orchestration implementation',
         url: 'https://github.com/Opentrons/opentrons/pull/22474',
@@ -153,7 +153,7 @@ export const aiSection = {
   learning: [
     'I’m exploring tests as data: humans define expected behavior as structured examples, and a separate harness executes them. The examples give reviewers an executable contract they can inspect and protect when agents change the implementation. I’m interested in where this makes acceptance tests easier to review, generate, and maintain.',
     'I’m taking DataCamp courses in AI engineering and experimenting with agent-assisted test design, code review, and reusable agent skills. For measurable goals, I’m interested in hill-climbing loops that try a change, measure the result, and keep improvements. When the goal is still taking shape, I’m interested in open-ended exploration with human review.',
-    'I want to compare these workflows on real work and see what improves quality and delivery time at a reasonable cost. As teams build software factories, the work includes defining product behavior, shaping how the stack supports it, and deciding what evidence is needed to ship. My experience building products, verifying software, and running production systems helps me connect those decisions.',
+    'At work and in personal experiments, I’m exploring where AI helps me move from understanding a problem and defining requirements to prototyping, implementation, and validation. I want to shorten the time it takes to deliver a reliable solution and measure what changes in quality, delivery time, and cost.',
   ],
   references: [
     {
@@ -201,7 +201,7 @@ export const readingAndListening = {
 export const contactSection = {
   title: 'Let’s talk',
   intro:
-    'I’m based in Lawrence, Kansas, and interested in senior, staff, and principal engineering roles, including hands-on technical leadership.',
+    'I’m based in Lawrence, Kansas. I’m open to roles such as Technical Product Owner, Technical Product Manager, AI Product Manager, Product Engineer, and AI Product Builder.',
   roleInterests: resumeFacts.roleInterests,
   availability: `${resumeFacts.availability} ${resumeFacts.workStyle}`,
 } as const;

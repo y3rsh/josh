@@ -4,7 +4,7 @@ import { resumeFacts } from './resume-facts';
 export const careerMap = {
   title: site.professionalExperience,
   intro:
-    'Distribution operations and consulting shaped how I lead teams and work with customers. Software engineering, quality, and delivery often overlapped in the same job. Applied AI builds on those foundations.',
+    'Distribution operations and consulting shaped how I lead teams and work with customers. Software engineering, quality, and delivery often overlapped in the same job. Applied AI builds on those foundations. My work on Protocol Library and internal release tooling shows how product ownership overlaps with hands-on engineering and production support.',
   startYear: 2000,
   endYear: new Date().getFullYear(),
   lanes: [

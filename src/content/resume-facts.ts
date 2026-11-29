@@ -19,7 +19,7 @@ export const resumeFacts = {
   headline: site.professionalHeadline,
   engineeringApproach,
   summary: [
-    `Hands-on software development engineer in test (SDET IV) and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I mentor engineers and own full-stack applications through production. My AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
+    `Hands-on software development engineer in test (SDET IV) and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I mentor engineers and own full-stack products from understanding user and business needs through delivery and production support. My AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
     engineeringApproach,
   ],
   availability:
@@ -27,15 +27,23 @@ export const resumeFacts = {
   workStyle:
     'I enjoy meeting customers and teammates face to face to understand their needs, solve problems together, and build relationships.',
   roleInterests:
-    'I’m open to emerging job titles where I can build products hands-on, improve developer experience, or lead product verification at staff level. I’m interested in helping teams build software factories where engineers guide agents with acceptance criteria, tests, and production feedback, then review the evidence before shipping changes.',
+    'I’m equally interested in hands-on technical leadership, applied AI engineering, and technical product ownership. I especially value the autonomy to understand customer and business needs and carry a solution through design, implementation, validation, and delivery. I’m also open to dedicated technical product management and product ownership roles.',
   targetRoles: [
     'Senior, staff, and principal software engineering and hands-on technical leadership',
-    'Hands-on product engineering, developer experience, and staff-level product verification',
-    'Quality engineering, test architecture, automation, and test infrastructure',
-    'DevOps, CI/CD, build and release, platform engineering, and developer productivity',
-    'Applied AI, agentic software engineering, evaluation, validation, and reliability',
+    'Quality engineering, test architecture, staff-level product verification, and test infrastructure',
+    'DevOps, CI/CD, build and release, platform engineering, and developer experience',
+    'Applied AI engineering, agentic systems, AI applications, evaluations, reliability, and AI-enabled engineering workflows',
+    'Technical Product Owner, Technical Product Manager, AI Product Manager, Product Engineer, AI Product Builder, and hybrid engineering and product ownership roles',
   ],
   skills: {
+    product: [
+      'User workflows and business requirements',
+      'Prioritization',
+      'Acceptance criteria and measurable outcomes',
+      'Feasibility and tradeoff analysis',
+      'Evaluation-driven iteration',
+      'Developer tooling adoption',
+    ],
     technicalPractice: [
       'Architecture',
       'Code review',
@@ -116,12 +124,12 @@ export const resumeFacts = {
       highlights: [
         'Establish quality engineering practices and mentor SDETs and QA engineers across the robot software stack. Design and implement automated test frameworks that shortened robot software release cycles.',
         'Architect hardware-in-the-loop, pytest, Playwright, and Applitools verification across on-robot systems, desktop applications, APIs, and packaged JavaScript.',
-        'Own CI/CD for two robot operating systems and the application suite. Built GitHub Actions and AWS pipelines and agentic tooling so more colleagues can run releases.',
+        'Own CI/CD for two robot operating systems and the application suite. Built GitHub Actions and AWS pipelines and agentic release tooling. Treat developers as customers of internal tooling. Identify release pain points, prioritize improvements, and help colleagues adopt tooling that lets more of them run releases.',
         'Improved release security by moving AWS deployment jobs and publishing workflows for four npm packages to short-lived credentials through OIDC.',
         'Proposed and architected changes to AWS build systems and helped my team implement them. The changes saved $60,000 in 2026, with projected savings of $100,000 annually. Led improvements to AWS operations reporting.',
-        'Own Protocol Library (https://library.opentrons.com) from full-stack architecture and implementation through deployment, maintenance, and production operations. Build and operate Opentrons Accounts and implement Datadog monitoring and incident detection.',
+        'Own Protocol Library (https://library.opentrons.com) as its full-stack developer. Prioritize improvements based on user and business needs, choose technical approaches, build features, and operate the product in production. Build and operate Opentrons Accounts and implement Datadog monitoring and incident detection.',
         'Own OAuth/OIDC authentication and authorization across web products.',
-        'Lead software development on the team building the Opentrons AI platform. Maintain and evaluate Opentrons AI v1 on AWS ECS with Amazon Bedrock and direct model APIs.',
+        'Lead software development on the team building the Opentrons AI platform. Translate scientific workflows and customer intent into requirements, acceptance criteria, and measurable outcomes. Compare approaches for usability, accuracy, reliability, effort, and cost, and use evaluations and feedback to guide iteration. Maintain and evaluate Opentrons AI v1 on AWS ECS with Amazon Bedrock and direct model APIs.',
         'Implemented bounded LLM tool loops, version-pinned retrieval context, regression tests, and CI coverage checks for Opentrons AI v1.',
         'Built asynchronous protocol analysis and simulation services; extended robot tooling with serial diagnostics and diagnostic-log archives.',
       ],

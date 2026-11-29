@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'SDET IV and hands-on technical lead with 25 years of professional experience across engineering, consulting, and operations. I use business needs and user workflows to guide verification from design through production. I mentor engineers, own full-stack applications, and have built and evaluated AI systems since 2023. Open to product engineering, developer experience, and staff-level verification roles guiding agents with test and production feedback. I welcome occasional business travel and value time with customers and teammates.',
+    'SDET IV and hands-on technical lead with 25 years of professional experience across engineering, consulting, and operations. I build and verify products from user needs through production. Open to staff and principal engineering, technical leadership, applied AI, technical product ownership and management, and hands-on product engineering. I value time with customers and teammates and welcome occasional travel.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -45,9 +45,13 @@ export const resume = {
         'LLM tool orchestration, Anthropic APIs, AI evaluations, retrieval-augmented generation (RAG), Amazon Bedrock, agent skills and release tooling; code review and mentoring',
     },
     {
-      group: 'AI Coding Tools',
+      group: 'Product Practice',
       items:
-        'Work and personal projects: Cursor, OpenAI Codex, Claude Code. Prior experience: GitHub Copilot.',
+        'User workflows and business requirements, prioritization, acceptance criteria, feasibility and tradeoff analysis, evaluation-driven iteration, developer tooling adoption',
+    },
+    {
+      group: 'AI Coding Tools',
+      items: 'Cursor, OpenAI Codex, Claude Code. Prior: GitHub Copilot.',
     },
   ],
   experience: [
@@ -60,11 +64,11 @@ export const resume = {
         'Promoted from Software Development Engineer in Test III (SDET III) in February 2024. Build & Release Manager functional leadership assignment since February 2024.',
         'Manage one direct report (since 2025). Establish quality practices and mentor SDETs and QA engineers across the robot software stack. Built test frameworks that shortened robot software release cycles.',
         'Architect hardware-in-the-loop, pytest, Playwright, and Applitools verification across on-robot systems, desktop applications, APIs, and packaged JavaScript.',
-        'Own CI/CD for two robot operating systems and the application suite. Secured AWS deployments and publishing for four npm packages with short-lived OIDC credentials. Built agentic release tooling for colleagues.',
+        'Own CI/CD for two robot operating systems and the application suite. Secured AWS deployments and publishing for four npm packages with short-lived OIDC credentials. Built agentic tooling so more engineers can run releases.',
         'Proposed and architected AWS build system changes my team and I implemented. Saved $60,000 in 2026, with projected annual savings of $100,000. Led AWS operations reporting improvements.',
-        'Own Protocol Library from full-stack architecture and implementation through deployment, maintenance, and production operations. Build and operate Opentrons Accounts with Datadog monitoring.',
+        'Own Protocol Library as its full-stack developer, prioritizing improvements based on user and business needs, building features, and operating it in production. Build and operate Opentrons Accounts with Datadog monitoring.',
         'Own OAuth/OIDC authentication and authorization across web products. Built asynchronous protocol analysis and simulation services.',
-        'Lead development on the Opentrons AI platform team. Maintain and evaluate Opentrons AI v1 on AWS ECS with Bedrock and direct model APIs. Built bounded tool loops, version-pinned retrieval, and regression checks.',
+        'Lead development on the Opentrons AI platform team. Define acceptance criteria from scientific workflows and use evaluations to weigh usability, accuracy, reliability, and cost. Maintain Opentrons AI v1 on AWS ECS with Bedrock and direct model APIs. Built bounded tool loops, version-pinned retrieval, and regression checks.',
       ],
     },
     {
@@ -112,7 +116,7 @@ export const resume = {
     },
   ],
   operationsSummary:
-    'About six years in warehouse and distribution operations, including three in management.',
+    'About six years in warehouse and distribution operations, including three in operational leadership at Target.',
   operations: [
     'Target Distribution Center | Group Leader | April 2006 to April 2009. Managed hiring, coaching, and performance in a Topeka facility with more than 500 associates. Led the team from last to first in the department on adjusted productivity and quality.',
     'Food Service Warehouse | Warehouse operations | 2000 to 2003. Selected orders and loaded trucks.',
@@ -127,6 +131,6 @@ export const resume = {
     },
   ],
   professionalDevelopment:
-    'DataCamp AI engineering coursework in progress. Exploring tests as data and using review, automated checks, and production signals to guide measured iteration and open-ended agent workflows. Interested in comparing quality, delivery time, and cost. I follow The Pragmatic Engineer newsletter and podcast and read Simon Willison’s Weblog.',
+    'Applied AI and agentic experience since 2023. DataCamp AI engineering coursework in progress. Exploring AI-assisted discovery, prototyping, and validation, including tests as data and using production feedback to guide iteration. Interested in comparing quality, delivery time, and cost. I follow The Pragmatic Engineer newsletter and podcast and read Simon Willison’s Weblog.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };

@@ -25,18 +25,18 @@ const MUTED = '#5b6472';
 const ACCENT = '#4f46e5';
 const RULE = '#d4d8e0';
 
-const PAGE = { size: 'LETTER', margins: { top: 54, bottom: 54, left: 56, right: 56 } };
+const PAGE = { size: 'LETTER', margins: { top: 48, bottom: 48, left: 56, right: 56 } };
 
 const doc = new PDFDocument({
   ...PAGE,
   bufferPages: true,
   info: {
-    Title: `${resume.name} — Resume ${timestamp.slice(0, 10)}`,
+    Title: `${resume.name} | Resume ${timestamp.slice(0, 10)}`,
     Author: resume.name,
     Subject: resume.title,
     CreationDate: generatedAt,
     Keywords:
-      'Software Engineering, Quality Engineering, Test Architecture, DevOps, CI/CD, Developer Experience, Platform Engineering, Applied AI, AI Evaluation, Robotics Software, Python, TypeScript',
+      'Software Engineering, Quality Engineering, Test Architecture, DevOps, CI/CD, Developer Experience, Platform Engineering, Applied AI, AI Evaluation, Technical Product Ownership, Product Engineering, Robotics Software, Python, TypeScript',
   },
 });
 const stream = createWriteStream(OUTPUT);
@@ -120,7 +120,7 @@ doc
 // ---- Core Skills ----
 sectionHeading('Core Skills');
 for (const s of resume.skills) {
-  const labelWidth = 150;
+  const labelWidth = 118;
   const valueX = left + labelWidth;
   const valueWidth = contentWidth - labelWidth;
   const needed = doc.heightOfString(s.items, { width: valueWidth, lineGap: 1.5 }) + 3;
