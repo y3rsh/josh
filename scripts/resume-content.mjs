@@ -1,8 +1,8 @@
 // Curated resume; career evidence is archived in docs/resume-source.md.
 export const resume = {
   name: 'Josh McVey',
-  title: 'Software Engineer · Lead SDET & Test Architect · Build & Release',
-  location: 'Lawrence, KS · Remote',
+  title: 'Software Engineering Lead | Quality, DevOps & Developer Experience',
+  location: 'Lawrence, KS',
   links: [
     {
       label: 'joshmcvey.com',
@@ -22,12 +22,12 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on software engineer, Lead SDET, and Test Architect with 15+ years in software, spanning AI applications, robot software testing, and build and release. At Opentrons, I’m a lead software developer on the AI platform team and own release pipelines for two robot operating systems and the application suite. I work on hardware-in-the-loop testing, robot APIs, and test automation across on-robot systems, desktop applications, and cloud services. I connect product purpose, user workflows, and business goals to implementation, verification, and delivery. Interested in customer-facing work where software and physical systems meet. Lawrence, Kansas; open to remote roles with approximately 15–40% travel.',
+    'Hands-on software engineering lead with 20+ years across engineering, consulting, and operations. I design test infrastructure, build CI/CD pipelines and developer tools, and own applications through production. I pair AI tool orchestration and retrieval with evaluations and regression checks. Open to senior, staff, principal, and hands-on technical lead roles in the Kansas City area (hybrid or select onsite) or fully remote in the US.',
   skills: [
     {
-      group: 'Product & Stakeholders',
+      group: 'Quality & Reliability',
       items:
-        'User workflows, business and software objectives, requirements clarification, stakeholder alignment, acceptance criteria, engineering tradeoffs, delivery outcomes',
+        'Lead SDET, test architecture, hardware-in-the-loop (HIL) testing, shift-left testing, testability, test framework design, API, integration, acceptance, and system testing, pytest, Playwright/Puppeteer, Applitools, Selenium, consumer-package testing, BDD/TDD, UAT automation',
     },
     {
       group: 'Software & Integration',
@@ -38,11 +38,6 @@ export const resume = {
       group: 'Platform & Delivery',
       items:
         'AWS ECS, GitHub Actions, CI/CD, Docker, Kubernetes / OpenShift, Helm, Datadog; release orchestration, OIDC npm publishing, robot diagnostics',
-    },
-    {
-      group: 'Quality & Reliability',
-      items:
-        'Lead SDET, test architecture, hardware-in-the-loop (HIL) testing, shift-left testing, testability, test framework design, API testing, pytest, Playwright/Puppeteer, Applitools, Selenium, consumer-package testing, BDD/TDD, UAT automation',
     },
     {
       group: 'AI & Technical Practice',
@@ -57,9 +52,9 @@ export const resume = {
       title: 'Lead Software Engineer & Build & Release Manager',
       period: 'Feb 2024 – Present',
       bullets: [
-        'Own release pipelines for two robot operating systems and the application suite; built agentic tooling that enables colleagues with less technical experience to conduct releases.',
-        'Lead software developer on the team building the Opentrons AI platform; build AI applications and tooling.',
-        'Maintain Opentrons AI v1 on AWS ECS with Bedrock and direct model APIs; implemented bounded LLM tool loops and version-pinned retrieval context with regression tests and CI coverage checks.',
+        'Own release pipelines for two robot operating systems and the application suite; built agentic tooling that lets more team members run releases.',
+        'Lead software developer on the team building the Opentrons AI platform.',
+        'Maintain and evaluate Opentrons AI v1 on AWS ECS with Bedrock and direct model APIs. Implemented bounded LLM tool loops and version-pinned retrieval context with regression tests and CI coverage checks.',
         'Own OAuth/OIDC authentication across web products; developed robot-interaction clients, agent skills, and asynchronous protocol analysis and simulation services.',
         'Added build and release responsibilities in February 2024 while continuing the software development and SDET work below.',
       ],
@@ -71,7 +66,7 @@ export const resume = {
       period: 'Jun 2021 – Present',
       bullets: [
         'Architect, build, and operate Protocol Library (library.opentrons.com) and Opentrons Accounts, from application design through implementation.',
-        'Built GitHub Actions/AWS delivery pipelines, OIDC npm publishing, and test frameworks that shortened robot software release cycles.',
+        'Shortened robot software release cycles with automated test frameworks. Built GitHub Actions and AWS delivery pipelines and enabled OIDC publishing for four npm packages.',
         'Implemented Datadog monitoring and proactive incident detection across cloud services.',
         'Work on hardware-in-the-loop testing and architect pytest/Playwright and Applitools verification across robot APIs, web apps, and packed JavaScript packages; extend serial/log diagnostics and mentor engineers in testing.',
       ],
@@ -127,5 +122,7 @@ export const resume = {
       period: '1996 – 2003',
     },
   ],
+  professionalDevelopment:
+    'DataCamp AI engineering coursework in progress. Exploring tests as data and deterministic acceptance checks for agent-assisted software delivery.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };

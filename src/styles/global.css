@@ -191,6 +191,7 @@ main {
 }
 
 .career-section {
+  min-width: 0;
   padding: 1.5rem;
   border-radius: calc(var(--radius) * 1.1);
   border: 1px solid var(--border);
@@ -242,7 +243,12 @@ main {
   flex-shrink: 0;
 }
 
+.career-map-scroll {
+  overflow-x: auto;
+}
+
 .career-map-svg {
+  min-width: 620px;
   width: 100%;
   height: auto;
   display: block;

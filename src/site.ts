@@ -1,8 +1,8 @@
 export const site = {
   name: 'Josh McVey',
-  title: 'Josh McVey · Software Engineer, Lead SDET & Test Architect',
+  title: 'Josh McVey · Software Engineering Lead | Quality, DevOps & Developer Experience',
   description:
-    'Software engineer, Lead SDET, and Test Architect at Opentrons: AI applications, robot software and hardware-in-the-loop testing, and build and release.',
+    'Josh McVey builds test infrastructure, CI/CD pipelines, developer tools, and applied AI systems. Hands-on software engineering lead based in Lawrence, Kansas.',
   url: 'https://joshmcvey.com',
   email: 'yersh13@gmail.com',
   github: 'https://github.com/y3rsh',

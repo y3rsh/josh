@@ -24,27 +24,25 @@ All human-facing copy is data, not markup. Edit the data files; the Astro
 pages ([src/pages/index.astro](src/pages/index.astro)) just render them.
 
 - [src/content/site-copy.ts](src/content/site-copy.ts) — hero, facets ("what I'm good at"), experience timeline, AI section, contact.
-- [src/content/career-map.ts](src/content/career-map.ts) — the four-lane career timeline (Consulting / Leadership / Test architecture / Build & Release).
+- [src/content/career-map.ts](src/content/career-map.ts) — the overlapping career timeline.
 - [src/content/resume-facts.ts](src/content/resume-facts.ts) — structured facts that feed the machine-readable exports (`/resume.txt`, `/resume.md`, `/llms.txt`) via [src/lib/resume-export.ts](src/lib/resume-export.ts).
 - [src/site.ts](src/site.ts) — name, page `<title>`, meta description, canonical links, email.
 
 ## Positioning conventions (keep consistent everywhere)
 
-- Give **AI application engineering, robot software testing, and build and
-  release** comparable prominence in top-line positioning. Include
-  **hardware-in-the-loop testing** explicitly. Josh is also a lead software
-  developer on the team building the **Opentrons AI platform**; use that product
-  wording without a version number. Describe the platform as active development
-  and keep documented v1 implementation details attached to v1.
-- Josh's two lead capabilities are **Lead SDET** *and* **Test Architect** —
-  keep both visible together in top-line positioning (site eyebrow, page title,
-  facet heading, resume title + summary). Don't let "Test Architect" collapse
-  into just a past job title.
+- Lead with hands-on software engineering, quality engineering, CI/CD, and
+  developer experience. Keep Lead SDET, Test Architect, and hardware-in-the-loop
+  testing visible as established capabilities. Use official titles in experience.
+- Describe current lead-level development on the **Opentrons AI platform** and
+  keep documented v1 details attached to **Opentrons AI v1**. Keep coursework
+  and exploration distinct from applied experience.
+- Target Kansas City-area hybrid and fully remote US roles. An exceptional
+  Kansas City metro onsite opportunity is also in scope.
 - Number style is a **numeral + "+"** ("20+ years"), never spelled out ("twenty").
   Two intentional numbers, do not "reconcile" them:
   - **"20+ years"** — full career (2003–present), used everywhere: resume,
     career map, experience summaries.
-  - **"15+ years in software"** — the hero headline only
+  - **"15+ years in software"** — the hero lede only
     ([site-copy.ts](src/content/site-copy.ts)), a deliberate software-specific
     tenure distinct from the full-career figure.
 - Name capitalization is **McVey** (not "Mcvey").

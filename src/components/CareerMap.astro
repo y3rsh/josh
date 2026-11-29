@@ -1,14 +1,14 @@
 ---
 import { careerMap } from '../content/career-map';
 
-const currentYear = new Date().getFullYear();
-const endYear = Math.max(careerMap.endYear, currentYear);
+const currentYear = careerMap.endYear;
+const endYear = currentYear + 1;
 const startYear = careerMap.startYear;
 const span = endYear - startYear;
 const chartWidth = 640;
 const laneHeight = 36;
 const laneGap = 10;
-const labelWidth = 168;
+const labelWidth = 176;
 const chartHeight = careerMap.lanes.length * (laneHeight + laneGap) - laneGap;
 const totalHeight = chartHeight + 36;
 
@@ -21,12 +21,20 @@ function barWidth(start: number, end: number): number {
 }
 
 const tickYears = Array.from(
-  { length: Math.floor(span / 5) + 1 },
+  { length: Math.floor((currentYear - startYear) / 5) + 1 },
   (_, i) => startYear + i * 5,
-).filter((y) => y <= endYear);
-if (tickYears[tickYears.length - 1] !== endYear) {
-  tickYears.push(endYear);
+);
+if (tickYears[tickYears.length - 1] !== currentYear) {
+  if (currentYear - tickYears[tickYears.length - 1] === 1) tickYears.pop();
+  tickYears.push(currentYear);
 }
+
+const timelineDescription = careerMap.lanes
+  .map((lane) => {
+    const periods = lane.spans.map(({ start, end }) => `${start} to ${end ?? 'present'}`);
+    return `${lane.label}: ${periods.join(', ')}.`;
+  })
+  .join(' ');
 ---
 
 <figure class="career-map" aria-labelledby="career-map-title">
@@ -43,59 +51,65 @@ if (tickYears[tickYears.length - 1] !== endYear) {
       }
     </span>
   </figcaption>
-  <svg
-    class="career-map-svg"
-    viewBox={`0 0 ${labelWidth + chartWidth + 16} ${totalHeight}`}
-    role="img"
-    aria-label={`Career timeline from ${startYear} to ${currentYear} across consulting, leadership, test architecture, and build and release work`}
-  >
-    <title>Career lanes from {startYear} to {currentYear}</title>
-    {
-      tickYears.map((year) => (
-        <g>
-          <line
-            x1={yearX(year)}
-            y1={0}
-            x2={yearX(year)}
-            y2={chartHeight}
-            class="career-map-grid"
-          />
-          <text x={yearX(year)} y={totalHeight - 6} class="career-map-tick" text-anchor="middle">
-            {year}
-          </text>
-        </g>
-      ))
-    }
-    {
-      careerMap.lanes.map((lane, index) => {
-        const y = index * (laneHeight + laneGap);
-        return (
+  <div class="career-map-scroll" tabindex="0" role="region" aria-label="Career timeline chart">
+    <svg
+      class="career-map-svg"
+      viewBox={`0 0 ${labelWidth + chartWidth + 16} ${totalHeight}`}
+      role="img"
+      aria-label={`Career timeline from ${startYear} to ${currentYear}`}
+      aria-describedby="career-map-details"
+    >
+      <title>Career lanes from {startYear} to {currentYear}</title>
+      <desc id="career-map-details">{timelineDescription}</desc>
+      {
+        tickYears.map((year) => (
           <g>
-            <text x={0} y={y + laneHeight / 2 + 4} class="career-map-label">
-              {lane.label}
-            </text>
-            <rect
-              x={labelWidth}
-              y={y}
-              width={chartWidth}
-              height={laneHeight}
-              rx={6}
-              class="career-map-track"
+            <line
+              x1={yearX(year)}
+              y1={0}
+              x2={yearX(year)}
+              y2={chartHeight}
+              class="career-map-grid"
             />
-            {lane.spans.map((segment) => (
-              <rect
-                x={yearX(segment.start)}
-                y={y + 5}
-                width={barWidth(segment.start, segment.end)}
-                height={laneHeight - 10}
-                rx={4}
-                fill={lane.color}
-                class="career-map-bar"
-              />
-            ))}
+            <text x={yearX(year)} y={totalHeight - 6} class="career-map-tick" text-anchor="middle">
+              {year}
+            </text>
           </g>
-        );
-      })
-    }
-  </svg>
+        ))
+      }
+      {
+        careerMap.lanes.map((lane, index) => {
+          const y = index * (laneHeight + laneGap);
+          return (
+            <g>
+              <text x={0} y={y + laneHeight / 2 + 4} class="career-map-label">
+                {lane.label}
+              </text>
+              <rect
+                x={labelWidth}
+                y={y}
+                width={chartWidth}
+                height={laneHeight}
+                rx={6}
+                class="career-map-track"
+              />
+              {lane.spans.map((segment) => (
+                <rect
+                  x={yearX(segment.start)}
+                  y={y + 5}
+                  width={barWidth(segment.start, segment.end ?? endYear)}
+                  height={laneHeight - 10}
+                  rx={4}
+                  fill={lane.color}
+                  class="career-map-bar"
+                >
+                  <title>{lane.label}: {segment.start} to {segment.end ?? 'present'}</title>
+                </rect>
+              ))}
+            </g>
+          );
+        })
+      }
+    </svg>
+  </div>
 </figure>

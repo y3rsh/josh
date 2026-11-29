@@ -1,7 +1,7 @@
 export const hero = {
-  eyebrow: 'Software Engineering · Lead SDET & Test Architect · Build & Release',
-  headline: 'I build AI applications, test robot software, and deliver reliable releases.',
-  lede: 'My work at Opentrons spans AI application development, hardware-in-the-loop testing, and build and release for two robot operating systems and the application suite. I’m a lead software developer on the Opentrons AI platform team and bring deep test architecture experience across robot software, desktop applications, and APIs. With 15+ years in software, I connect product and user needs to implementation, troubleshooting, and delivery. I’m especially drawn to customer-facing work where software and physical systems meet.',
+  eyebrow: 'Software Engineering Lead',
+  headline: 'I build systems that help engineering teams ship reliable software.',
+  lede: 'With 15+ years in software, I build test infrastructure, CI/CD pipelines, and developer tools that give teams faster feedback and more confidence in releases. At Opentrons, I lead hands-on work across robot software delivery and applied AI, and take projects from design through production support.',
   resumeLabel: 'Download resume (PDF)',
 } as const;
 
@@ -17,13 +17,13 @@ export const facets = {
     },
     {
       id: 'stakeholders',
-      heading: 'Customer collaboration & implementation',
-      body: 'My consulting background shapes how I work: understand the workflow, clarify constraints, and stay hands-on through implementation and troubleshooting. I’m eager to work directly with customer teams, become a technical expert in the product they rely on, and connect what happens in the field with the hardware and software teams building it.',
+      heading: 'Technical ownership & mentorship',
+      body: 'My consulting background helps me turn loosely defined problems into work a team can deliver. I clarify the workflow and constraints, make tradeoffs about reliability and maintenance, and stay hands-on through implementation and troubleshooting. I mentor engineers and share the tools and practices that help them own the work.',
     },
     {
       id: 'test-architecture',
       heading: 'Lead SDET & Test Architect',
-      body: 'Quality starts before the code is written. I bring testability and failure modes into design, build automation into development, and carry verification through integration, release, and production. I build pytest/Playwright frameworks, visual regression checks with Applitools, and tests that verify packages as external consumers install them. I mentor engineers in testing so we can tell whether the system actually works.',
+      body: 'Quality starts before the code is written. I bring testability and failure modes into design, build automation into development, and carry verification through integration, release, and production. I build pytest/Playwright frameworks, visual regression checks with Applitools, and tests that verify packages as external consumers install them. I focus coverage on software behavior and failure modes that matter to users, so developers get evidence they can act on.',
     },
     {
       id: 'integration',
@@ -45,17 +45,16 @@ export const facets = {
 
 export const selectedWork = {
   title: 'Selected engineering work',
-  intro:
-    'Examples from my work at Opentrons, spanning AI applications, robot software testing, and build and release.',
+  intro: 'Test infrastructure, release tooling, and applications I’ve built.',
   items: [
     {
       heading: 'Cloud applications & identity',
-      body: 'Protocol Library and Opentrons Accounts need application ownership from architecture through operation. I build and operate these services and own OAuth/OIDC authentication and authorization across web products.',
+      body: 'I architect, build, and operate Protocol Library and Opentrons Accounts. I own OAuth/OIDC authentication and authorization across web products and use Datadog to detect incidents in the services I support.',
       link: { label: 'Explore Protocol Library', url: 'https://library.opentrons.com' },
     },
     {
       heading: 'Test architecture & robot software delivery',
-      body: 'I combine hardware-in-the-loop testing with test automation across on-robot systems, desktop applications, and HTTP APIs. I built frameworks that shortened robot software release cycles. I own the pipelines that deliver two robot operating systems and the application suite, and built agentic tooling that enables colleagues with less technical experience to run the release process.',
+      body: 'Robot software releases need feedback from hardware, desktop, and API tests. I built automated frameworks that shortened release cycles and own the pipelines for two robot operating systems and the application suite. I also built agentic release tooling so more colleagues can run releases.',
       link: {
         label: 'Public Opentrons contributions',
         url: 'https://github.com/pulls?q=is%3Apr+author%3Ay3rsh+org%3AOpentrons',
@@ -63,11 +62,16 @@ export const selectedWork = {
     },
     {
       heading: 'AI applications, tooling & infrastructure',
-      body: 'I’m a lead software developer on the team building the Opentrons AI platform. I also maintain Opentrons AI v1, including model/API upgrades, evaluations, and retrieval-augmented generation (RAG). In v1, I implemented bounded, multi-step LLM tool execution for protocol generation and simulation, and improved retrieval context with version-pinned API docs, curated routing metadata, and CI coverage checks. I provide its infrastructure and application framework using AWS ECS, Amazon Bedrock, and direct model APIs.',
+      body: 'I’m a lead software developer on the team building the Opentrons AI platform. I also maintain Opentrons AI v1, including model/API upgrades, evaluations, and retrieval-augmented generation (RAG). In v1, I implemented bounded, multi-step LLM tool execution for protocol generation and simulation, and improved retrieval context with version-pinned API docs, curated routing metadata, and CI coverage checks. I maintain the v1 infrastructure and application framework using AWS ECS, Amazon Bedrock, and direct model APIs.',
       link: {
         label: 'LLM tool orchestration implementation',
         url: 'https://github.com/Opentrons/opentrons/pull/22474',
       },
+    },
+    {
+      heading: 'flex-talk | Open-source developer tooling',
+      body: 'I built a typed TypeScript SDK for the Opentrons Flex HTTP API and reusable, framework-independent tools for robot discovery and diagnostics. It’s a personal project exploring how the same interfaces can serve developers and coding agents.',
+      link: { label: 'View flex-talk on GitHub', url: 'https://github.com/y3rsh/flex-talk' },
     },
   ],
 } as const;
@@ -138,16 +142,27 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
 };
 
 export const aiSection = {
-  title: 'AI that connects to the physical world',
-  paragraphs: [
-    'I build AI applications and tooling, including as a lead software developer on the team building the Opentrons AI platform. I’m especially interested in AI that helps people do work in the physical world. I also maintain Opentrons AI v1, where I implemented bounded LLM tool execution for lab protocol generation and simulation. My v1 work includes model and API upgrades, evaluations, retrieval-augmented generation (RAG), regression tests, version-pinned API documentation, and CI coverage checks, using AWS ECS, Amazon Bedrock, and direct model APIs.',
-    'I built agentic tooling that makes our robot software and operating-system release pipelines accessible to a broader team. It enables colleagues with less technical experience to conduct releases, so the process can be delegated beyond the engineers who maintain the pipelines.',
-    'I build reusable agent skills for protocol authoring and verification. My public flex-talk project pairs a typed TypeScript robot SDK with portable agent tools for discovery, hardware inspection, image capture, and protocol execution. I also built a FastAPI service for asynchronous protocol analysis and simulation in version-specific Python environments. Code review, test automation, and production monitoring remain part of how I build and deliver software.',
+  title: 'Engineering with AI',
+  intro:
+    'My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls. The same quality engineering questions apply to coding agents: what behavior matters, what can we verify deterministically, and what evidence should a reviewer see before accepting a change?',
+  learning: [
+    'I’m exploring tests as data: humans define expected behavior as structured examples, and a separate harness executes them. The examples give reviewers an executable contract they can inspect and protect when agents change the implementation. I’m interested in where this makes acceptance tests easier to review, generate, and maintain.',
+    'I’m taking DataCamp courses in AI engineering and experimenting with agent-assisted test design, code review, and reusable agent skills. I’m interested in how context, model choice, and token budgets affect the cost and maintenance of these workflows. I judge them by the value and reliability of the software they help teams deliver.',
+  ],
+  references: [
+    {
+      label: 'Thoughtworks Technology Radar on tests as data',
+      url: 'https://www.thoughtworks.com/en-us/radar/techniques/tests-as-data-over-tests-as-code',
+    },
+    {
+      label: 'Matteo Vaccari on tests as data',
+      url: 'https://martinfowler.com/articles/tests-as-data.html',
+    },
   ],
 } as const;
 
 export const contactSection = {
   title: 'Let’s talk',
   intro:
-    'Selectively open to senior, staff, and principal individual-contributor roles across software engineering, test architecture, systems integration, and build and release. I’m especially interested in customer-facing implementation, forward-deployed, field applications, and solutions engineering: integrating a product into customer workflows, troubleshooting across hardware and software, and helping teams use it well. Based in Lawrence, Kansas; interested in remote work with approximately 15–40% travel.',
+    'I’m based in Lawrence, Kansas, and interested in senior, staff, and principal engineering roles, including hands-on technical leadership. I’m looking for Kansas City-area hybrid or fully remote roles across the US and would consider an exceptional onsite role in the Kansas City metro. My focus is quality engineering, test infrastructure, DevOps, developer productivity, platform engineering, and applied AI evaluation and reliability.',
 } as const;

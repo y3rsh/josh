@@ -250,3 +250,33 @@ Evidence and claim boundaries are recorded in [the public contribution review](p
 - Personal project flex-talk provides a typed TypeScript robot SDK, portable agent tools with JSON-schema inputs, and reusable agent skills. Do not imply company-wide adoption or a current MCP implementation.
 
 The streaming PR (#20908) closed without merging; the Golden Studio harness (#22535) is an informational prototype. Neither is presented as a shipped production accomplishment. Existing AWS ECS, Bedrock, and agentic release-tooling claims remain based on Josh's earlier confirmation.
+
+## November 29, 2026 career direction
+
+This update supersedes earlier targeting and travel preferences. Josh targets
+senior, staff, principal, and hands-on technical lead roles in quality engineering,
+test architecture and infrastructure, DevOps and release engineering, developer
+experience, platform engineering, and applied AI and its evaluation and reliability.
+Based in Lawrence, he prioritizes Kansas City-area hybrid and fully remote US roles
+and would consider an exceptional onsite role in the Kansas City metro. Field
+deployment, extensive travel, and physical equipment servicing are outside his
+current search.
+
+Lead with hands-on software engineering and ownership through production. Quality
+engineering, automation, release systems, and developer productivity are the
+foundation. Keep official titles and overlapping Opentrons dates as recorded.
+Lead SDET, test architecture, and hardware-in-the-loop testing remain demonstrated
+capabilities. Applied AI experience includes active development on the Opentrons
+AI platform, evaluations and retrieval for v1, and agentic release tooling.
+
+DataCamp AI engineering coursework is in progress. Current exploration includes
+tests as data, human-owned acceptance criteria, deterministic verification,
+agent-assisted test design and review, reusable skills, context and model selection,
+and the economics of agent-assisted delivery. Software factories and multi-agent
+architectures are areas of interest. The brief supplies no specific course titles,
+completed credentials, or verified cost and productivity figures.
+
+References for tests as data:
+
+- [Thoughtworks Technology Radar](https://www.thoughtworks.com/en-us/radar/techniques/tests-as-data-over-tests-as-code)
+- [Matteo Vaccari, Tests as data](https://martinfowler.com/articles/tests-as-data.html)

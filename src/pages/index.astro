@@ -103,8 +103,7 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
   <section class="section" id="opentrons-prs" aria-labelledby="prs-title">
     <h2 id="prs-title">Public work at Opentrons</h2>
     <p class="section-intro">
-      A periodically refreshed snapshot of my pull requests across public Opentrons repositories. Work in private
-      repos (Protocol Library, Opentrons AI) isn't listed here — see Experience for that.
+      A periodically refreshed snapshot of my pull requests across public Opentrons repositories.
     </p>
     <ul class="pr-stats">
       <li><span class="pr-stat-num">{prs.summary.total}</span> pull requests</li>
@@ -136,11 +135,17 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
 
   <section class="section" id="ai" aria-labelledby="ai-title">
     <h2 id="ai-title">{aiSection.title}</h2>
+    <p class="prose">{aiSection.intro}</p>
     {
-      aiSection.paragraphs.map((paragraph) => (
+      aiSection.learning.map((paragraph) => (
         <p class="prose">{paragraph}</p>
       ))
     }
+    <ul class="contact-list">
+      {aiSection.references.map((reference) => (
+        <li><a href={reference.url} target="_blank" rel="noreferrer">{reference.label}</a></li>
+      ))}
+    </ul>
   </section>
 
   <section class="section contact-section" id="contact" aria-labelledby="contact-title">
@@ -159,6 +164,8 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
       <li>
         <a href={site.resumePdf} download={resumeDownloadName}>Resume (PDF)</a>
       </li>
+      <li><a href="/resume.txt">Resume (text)</a></li>
+      <li><a href="/resume.md">Resume (Markdown)</a></li>
     </ul>
   </section>
 </BaseLayout>

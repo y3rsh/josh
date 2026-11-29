@@ -30,7 +30,7 @@ const doc = new PDFDocument({
     Author: resume.name,
     Subject: resume.title,
     Keywords:
-      'Software Engineering, Systems Integration, Robotics Software, Platform, Full-Stack, CI/CD, Test Architecture, Python, TypeScript',
+      'Software Engineering, Quality Engineering, Test Architecture, DevOps, CI/CD, Developer Experience, Platform Engineering, Applied AI, AI Evaluation, Robotics Software, Python, TypeScript',
   },
 });
 const stream = createWriteStream(OUTPUT);
@@ -208,6 +208,9 @@ for (const ed of resume.education) {
 for (const cert of resume.certifications) {
   bullet(cert);
 }
+
+sectionHeading('Professional Development');
+bullet(resume.professionalDevelopment);
 
 // ---- Footer on every page ----
 const range = doc.bufferedPageRange();

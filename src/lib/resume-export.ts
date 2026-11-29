@@ -1,5 +1,5 @@
 import { resumeFacts } from '../content/resume-facts';
-import { aiSection, facets, hero } from '../content/site-copy';
+import { aiSection, hero } from '../content/site-copy';
 import { site } from '../site';
 import { getGitHubProjects } from './github-projects';
 
@@ -57,8 +57,6 @@ export function buildResumeMarkdown(): string {
     })
     .join('\n');
 
-  const facetsBlock = facets.items.map((f) => `### ${f.heading}\n${f.body}`).join('\n\n');
-
   return lines(
     `# ${person.name}`,
     '',
@@ -68,8 +66,6 @@ export function buildResumeMarkdown(): string {
     section('Headline', resumeFacts.headline),
     section('Summary', bulletList(resumeFacts.summary)),
     section('Target roles', bulletList(resumeFacts.targetRoles)),
-    section('Good fit', bulletList(resumeFacts.goodFit)),
-    section('Strengths (human site)', facetsBlock),
     section('Skills', skills),
     section('Experience', experience),
     section(
@@ -79,7 +75,8 @@ export function buildResumeMarkdown(): string {
         .join('\n'),
     ),
     section('Certifications', bulletList(resumeFacts.certifications)),
-    section('How I work with AI', bulletList([...aiSection.paragraphs, ...resumeFacts.aiPractice])),
+    section('Applied AI experience', bulletList(resumeFacts.aiPractice)),
+    section('Current learning and engineering interests', aiSection.learning.join('\n\n')),
     section('Selected open source (github.com/y3rsh)', projectBlock),
     section(
       'Canonical URLs',
@@ -111,7 +108,7 @@ export function buildLlmsTxt(): string {
   return lines(
     `# ${site.name}`,
     '',
-    `> ${hero.lede}`,
+    `> ${resumeFacts.summary.join(' ')}`,
     '',
     'Machine-readable profile for recruiters, hiring managers, and AI agents. Prefer `/resume.txt` or `/resume.md` over scraping HTML.',
     '',
