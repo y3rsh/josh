@@ -32,12 +32,16 @@ pages ([src/pages/index.astro](src/pages/index.astro)) just render them.
 
 - Lead with hands-on software engineering, quality engineering, CI/CD, and
   developer experience. Keep Lead SDET, Test Architect, and hardware-in-the-loop
-  testing visible as established capabilities. Use official titles in experience.
+  testing visible as established capabilities. Show the February 2024 SDET III
+  to SDET IV promotion and the Build & Release Manager functional assignment,
+  which the archived profile also dates to February 2024. Josh has managed one
+  direct report since 2025.
 - Describe current lead-level development on the **Opentrons AI platform** and
   keep documented v1 details attached to **Opentrons AI v1**. Keep coursework
   and exploration distinct from applied experience.
-- Target Kansas City-area hybrid and fully remote US roles. An exceptional
-  Kansas City metro onsite opportunity is also in scope.
+- Target full-time onsite or hybrid roles in Lawrence, Topeka, or greater
+  Kansas City and fully remote US roles. Josh welcomes occasional business travel
+  and values face-to-face time with customers and teammates.
 - Number style is a **numeral + "+"** ("20+ years"), never spelled out ("twenty").
   Two intentional numbers, do not "reconcile" them:
   - **"20+ years"** — full career (2003–present), used everywhere: resume,

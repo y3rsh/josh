@@ -1,6 +1,7 @@
 ---
 import CareerMap from '../components/CareerMap.astro';
 import { careerMap } from '../content/career-map';
+import { resumeFacts } from '../content/resume-facts';
 import {
   aiSection,
   contactSection,
@@ -93,11 +94,35 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
                 )
               }
             </div>
+            {role.progression && <p class="timeline-summary">{role.progression}</p>}
             <p class="timeline-summary">{role.summary}</p>
           </li>
         ))
       }
     </ol>
+  </section>
+
+  <section class="section" id="operations" aria-labelledby="operations-title">
+    <h2 id="operations-title">Warehouse & distribution operations</h2>
+    <p class="section-intro">{resumeFacts.operationsSummary}</p>
+    <div class="facet-grid">
+      {resumeFacts.operations.map((entry) => (
+        <article class="facet">
+          <h3>{entry.organization}</h3>
+          <p class="timeline-meta">{entry.role} · {entry.period}</p>
+          <p>{entry.description}</p>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <section class="section" id="community" aria-labelledby="community-title">
+    <h2 id="community-title">Community leadership</h2>
+    <article class="facet">
+      <h3>{resumeFacts.community.organization}</h3>
+      <p class="timeline-meta">{resumeFacts.community.role} · {resumeFacts.community.period}</p>
+      <p>{resumeFacts.community.description}</p>
+    </article>
   </section>
 
   <section class="section" id="opentrons-prs" aria-labelledby="prs-title">
@@ -151,6 +176,7 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
   <section class="section contact-section" id="contact" aria-labelledby="contact-title">
     <h2 id="contact-title">{contactSection.title}</h2>
     <p class="section-intro">{contactSection.intro}</p>
+    <p class="prose">{contactSection.availability}</p>
     <ul class="contact-list">
       <li>
         <a href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>

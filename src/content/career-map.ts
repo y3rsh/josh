@@ -1,7 +1,7 @@
 export const careerMap = {
   title: '20+ years of overlapping experience',
   intro:
-    'The timeline shows when I worked in each area. The overlap reflects how often writing software, testing it, and getting it into production were part of the same job. Applied AI is the newest area.',
+    'Distribution operations and consulting shaped how I lead teams and work with customers. Software engineering, quality, and delivery often overlapped in the same job. Applied AI builds on those foundations.',
   startYear: 2003,
   endYear: new Date().getFullYear(),
   lanes: [
@@ -49,6 +49,12 @@ export const careerMap = {
         { start: 2016, end: 2019 },
         { start: 2021, end: null },
       ],
+    },
+    {
+      id: 'distribution',
+      label: 'Distribution operations',
+      color: '#64748b',
+      spans: [{ start: 2006, end: 2009 }],
     },
     {
       id: 'applied-ai',

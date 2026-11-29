@@ -185,6 +185,16 @@ for (const role of resume.experience) {
   doc.moveDown(0.3);
 }
 
+sectionHeading('Warehouse & Distribution Operations');
+doc.font('Helvetica').fontSize(9.5).fillColor(INK).text(resume.operationsSummary, left);
+doc.moveDown(0.3);
+for (const entry of resume.operations) {
+  bullet(entry);
+}
+
+sectionHeading('Community Leadership');
+bullet(resume.community);
+
 // ---- Education & Certifications ----
 sectionHeading('Education & Certifications');
 for (const ed of resume.education) {

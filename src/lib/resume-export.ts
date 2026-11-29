@@ -40,8 +40,26 @@ export function buildResumeMarkdown(): string {
 
   const experience = resumeFacts.experience
     .map((role) => {
-      const header = `### ${role.company} | ${role.title} | ${periodLabel(role.start, role.end)}`;
+      const period = periodLabel(role.start, role.end);
       const meta = `location: ${role.location}`;
+      if ('previousTitle' in role) {
+        return [
+          `### ${role.company} | ${period}`,
+          meta,
+          '',
+          bulletList([
+            `Current formal title: ${role.title} (promoted in ${role.promotedIn})`,
+            `Previous formal title: ${role.previousTitle}`,
+            `Functional leadership assignment: ${role.assignment} since ${role.assignmentSince}`,
+          ]),
+          '',
+          bulletList([
+            `Manage one direct report (since ${role.directReportSince}).`,
+            ...role.highlights,
+          ]),
+        ].join('\n');
+      }
+      const header = `### ${role.company} | ${role.title} | ${period}`;
       return lines(header, meta, '', bulletList(role.highlights));
     })
     .join('\n\n');
@@ -57,6 +75,14 @@ export function buildResumeMarkdown(): string {
     })
     .join('\n');
 
+  const operations = resumeFacts.operations
+    .map(
+      ({ organization, role, period, description }) =>
+        `### ${organization} | ${role} | ${period}\n\n${description}`,
+    )
+    .join('\n\n');
+  const community = resumeFacts.community;
+
   return lines(
     `# ${person.name}`,
     '',
@@ -66,8 +92,17 @@ export function buildResumeMarkdown(): string {
     section('Headline', resumeFacts.headline),
     section('Summary', bulletList(resumeFacts.summary)),
     section('Target roles', bulletList(resumeFacts.targetRoles)),
+    section('Availability', `${resumeFacts.availability}\n\n${resumeFacts.workStyle}`),
     section('Skills', skills),
     section('Experience', experience),
+    section(
+      'Warehouse and distribution operations',
+      `${resumeFacts.operationsSummary}\n\n${operations}`,
+    ),
+    section(
+      'Community leadership',
+      `### ${community.organization} | ${community.role} | ${community.period}\n\n${community.description}`,
+    ),
     section(
       'Education',
       resumeFacts.education
@@ -109,6 +144,10 @@ export function buildLlmsTxt(): string {
     `# ${site.name}`,
     '',
     `> ${resumeFacts.summary.join(' ')}`,
+    '',
+    resumeFacts.availability,
+    '',
+    resumeFacts.workStyle,
     '',
     'Machine-readable profile for recruiters, hiring managers, and AI agents. Prefer `/resume.txt` or `/resume.md` over scraping HTML.',
     '',

@@ -280,3 +280,41 @@ References for tests as data:
 
 - [Thoughtworks Technology Radar](https://www.thoughtworks.com/en-us/radar/techniques/tests-as-data-over-tests-as-code)
 - [Matteo Vaccari, Tests as data](https://martinfowler.com/articles/tests-as-data.html)
+
+## Portfolio refinement brief
+
+Josh joined Opentrons in June 2021 as Software Development Engineer in Test III
+(SDET III) and confirmed his promotion to Software Development Engineer in Test IV
+(SDET IV) in February 2024. The archived LinkedIn export dates the Build & Release
+Manager functional leadership assignment to February 2024. The titles in that
+export are historical profile wording.
+
+Josh confirmed that he began managing one direct report at Opentrons in 2025.
+
+Quality engineering has been foundational throughout his Opentrons tenure. Josh
+establishes testing practices, architects and implements automated testing, and
+guides SDETs and QA engineers across the robot software stack. He owns release
+pipelines for two robot operating systems and the application suite, and owns
+full-stack work on Protocol Library from architecture and implementation through
+deployment, maintenance, and production operations. His scope also includes
+OAuth/OIDC authentication and authorization and applied AI engineering.
+
+Josh worked as a Group Leader at the Target Distribution Center in Topeka from
+April 2006 to April 2009. The archived export documents hiring, coaching,
+performance management, and improvements in team productivity and quality.
+Josh also confirmed approximately three years at Food Service Warehouse doing
+order selection and truck loading. Exact Food Service Warehouse dates and formal
+title are unverified. Together these roles represent about six years in warehouse
+and distribution operations, including three in management.
+
+Josh has served as Treasurer and Board Member of the Lawrence Trail Hawks since
+2016, providing volunteer financial stewardship and governance for the local
+nonprofit trail running organization.
+
+Current search preferences supersede those above. Josh is open to full-time
+onsite or hybrid roles in Lawrence, Topeka, and greater Kansas City, plus
+full-time, fully remote US roles. Occasional business travel is welcome. Josh
+enjoys working face to face with customers and teammates to understand their
+needs, solve problems together, and build working relationships.
+Travel-intensive and field deployment positions are outside his search.
+Target levels remain senior, staff, principal, and hands-on technical lead.

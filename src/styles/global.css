@@ -331,6 +331,11 @@ main {
   color: var(--text-muted);
 }
 
+.facet .timeline-meta {
+  margin-bottom: 0.5rem;
+  font-size: 0.82rem;
+}
+
 .timeline-company {
   font-weight: 600;
   color: color-mix(in srgb, var(--role-accent) 70%, var(--text));
@@ -550,7 +555,8 @@ a:focus-visible {
 }
 
 @media (min-width: 900px) {
-  #good-at .facet-grid {
+  #good-at .facet-grid,
+  #operations .facet-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }

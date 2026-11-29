@@ -1,7 +1,11 @@
+import { resumeFacts } from './resume-facts';
+
+const opentrons = resumeFacts.experience[0];
+
 export const hero = {
   eyebrow: 'Software Engineering Lead',
   headline: 'I build systems that help engineering teams ship reliable software.',
-  lede: 'With 15+ years in software, I build test infrastructure, CI/CD pipelines, and developer tools that give teams faster feedback and more confidence in releases. At Opentrons, I lead hands-on work across robot software delivery and applied AI, and take projects from design through production support.',
+  lede: 'With 15+ years in software, I build test infrastructure, CI/CD pipelines, and developer tools that give teams faster feedback and more confidence in releases. At Opentrons, I lead quality engineering for robot software, own full-stack applications through production, and build and evaluate AI systems.',
   resumeLabel: 'Download resume (PDF)',
 } as const;
 
@@ -18,12 +22,12 @@ export const facets = {
     {
       id: 'stakeholders',
       heading: 'Technical ownership & mentorship',
-      body: 'My consulting background helps me turn loosely defined problems into work a team can deliver. I clarify the workflow and constraints, make tradeoffs about reliability and maintenance, and stay hands-on through implementation and troubleshooting. I mentor engineers and share the tools and practices that help them own the work.',
+      body: 'My consulting and distribution operations background helps me turn loosely defined problems into work a team can deliver. I take ownership from discovery and architecture through implementation, testing, release, and production support. I work independently when a system needs a clear owner and collaborate across teams when delivery depends on shared decisions.',
     },
     {
       id: 'test-architecture',
       heading: 'Lead SDET & Test Architect',
-      body: 'Quality starts before the code is written. I bring testability and failure modes into design, build automation into development, and carry verification through integration, release, and production. I build pytest/Playwright frameworks, visual regression checks with Applitools, and tests that verify packages as external consumers install them. I focus coverage on software behavior and failure modes that matter to users, so developers get evidence they can act on.',
+      body: 'I establish quality practices and mentor SDETs and QA engineers across the robot software stack. I design and build pytest and Playwright frameworks, Applitools visual checks, and tests for packages as consumers install them. The goal is actionable feedback throughout development and greater confidence in each release.',
     },
     {
       id: 'integration',
@@ -49,7 +53,7 @@ export const selectedWork = {
   items: [
     {
       heading: 'Cloud applications & identity',
-      body: 'I architect, build, and operate Protocol Library and Opentrons Accounts. I own OAuth/OIDC authentication and authorization across web products and use Datadog to detect incidents in the services I support.',
+      body: 'I own Protocol Library from full-stack architecture and implementation through deployment, maintenance, and production operations. I also build and operate Opentrons Accounts, own OAuth/OIDC authentication and authorization across web products, and use Datadog to detect incidents.',
       link: { label: 'Explore Protocol Library', url: 'https://library.opentrons.com' },
     },
     {
@@ -81,6 +85,7 @@ export type ExperienceRole = {
   title: string;
   period: string;
   accent: string;
+  progression?: string;
   summary: string;
   links?: { label: string; url: string }[];
 };
@@ -90,20 +95,11 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
   roles: [
     {
       company: 'Opentrons Labworks',
-      title: 'Lead Software Engineer and Build & Release Manager',
-      period: 'Feb 2024 to present',
-      accent: '#6366f1',
-      summary:
-        'Own build and release pipelines for two robot operating systems and the application suite, alongside lead-level software development on the Opentrons AI platform. Maintain Opentrons AI v1 and own OAuth/OIDC authentication. Added release ownership in February 2024 while continuing the engineering and testing role below.',
-      links: [{ label: 'Protocol Library', url: 'https://library.opentrons.com' }],
-    },
-    {
-      company: 'Opentrons Labworks',
-      title: 'Senior Developer and SDET',
-      period: 'Jun 2021 to present',
+      title: opentrons.title,
+      period: 'Company tenure: Jun 2021 to present',
       accent: '#3b82f6',
-      summary:
-        'Work on hardware-in-the-loop testing and architect test automation across on-robot systems, desktop applications, and HTTP APIs; mentor engineers in testing. Build and operate Protocol Library and Opentrons Accounts, with GitHub Actions/AWS CI/CD and Datadog monitoring. Test frameworks shortened robot software release cycles.',
+      progression: `Promoted from ${opentrons.previousTitle} in ${opentrons.promotedIn}. Took on the ${opentrons.assignment} functional leadership assignment in ${opentrons.assignmentSince}.`,
+      summary: `I’ve managed one direct report since ${opentrons.directReportSince}. I mentor SDETs and QA engineers across the robot software stack and built test frameworks that shortened robot software release cycles. I own CI/CD for two robot operating systems and the application suite, run Protocol Library in production, own OAuth/OIDC authentication and authorization, and lead development work on the Opentrons AI platform.`,
       links: [{ label: 'Protocol Library', url: 'https://library.opentrons.com' }],
     },
     {
@@ -132,11 +128,11 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
     },
     {
       company: 'Earlier roles',
-      title: 'Epiq Systems, Standard Beverage, Target, independent IT work',
+      title: 'Epiq Systems, Standard Beverage, independent IT work',
       period: '2003 to 2013',
       accent: '#64748b',
       summary:
-        'Automation in C# and Selenium, QA leadership for enterprise web and ETL, retail operations leadership, and nonprofit web and AV implementation. 20+ years across engineering, consulting, and operations.',
+        'Built C# test automation, developed applications and reporting tools for business operations, and implemented web and AV systems for nonprofits.',
     },
   ],
 };
@@ -147,7 +143,7 @@ export const aiSection = {
     'My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls. The same quality engineering questions apply to coding agents: what behavior matters, what can we verify deterministically, and what evidence should a reviewer see before accepting a change?',
   learning: [
     'I’m exploring tests as data: humans define expected behavior as structured examples, and a separate harness executes them. The examples give reviewers an executable contract they can inspect and protect when agents change the implementation. I’m interested in where this makes acceptance tests easier to review, generate, and maintain.',
-    'I’m taking DataCamp courses in AI engineering and experimenting with agent-assisted test design, code review, and reusable agent skills. I’m interested in how context, model choice, and token budgets affect the cost and maintenance of these workflows. I judge them by the value and reliability of the software they help teams deliver.',
+    'I’m taking DataCamp courses in AI engineering and experimenting with agent-assisted test design, code review, and reusable agent skills. I’m exploring software factory practices that combine agent workflows with human review and automated checks. I look at how context, model choice, and token budgets affect workflow costs and the reliability of the resulting software.',
   ],
   references: [
     {
@@ -164,5 +160,6 @@ export const aiSection = {
 export const contactSection = {
   title: 'Let’s talk',
   intro:
-    'I’m based in Lawrence, Kansas, and interested in senior, staff, and principal engineering roles, including hands-on technical leadership. I’m looking for Kansas City-area hybrid or fully remote roles across the US and would consider an exceptional onsite role in the Kansas City metro. My focus is quality engineering, test infrastructure, DevOps, developer productivity, platform engineering, and applied AI evaluation and reliability.',
+    'I’m based in Lawrence, Kansas, and interested in senior, staff, and principal engineering roles, including hands-on technical leadership. My focus is quality engineering, test infrastructure, DevOps, developer productivity, platform engineering, and applied AI evaluation and reliability.',
+  availability: `${resumeFacts.availability} ${resumeFacts.workStyle}`,
 } as const;

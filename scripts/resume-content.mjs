@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on software engineering lead with 20+ years across engineering, consulting, and operations. I design test infrastructure, build CI/CD pipelines and developer tools, and own applications through production. I pair AI tool orchestration and retrieval with evaluations and regression checks. Open to senior, staff, principal, and hands-on technical lead roles in the Kansas City area (hybrid or select onsite) or fully remote in the US.',
+    'Hands-on software engineer and technical lead with 20+ years across engineering, consulting, and operations. I lead quality practices, build test infrastructure and CI/CD tooling, and own full-stack applications from discovery through production. I apply the same practices to AI orchestration, evaluation, and validation. I build relationships with customers and teammates face to face and welcome occasional business travel.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -49,32 +49,22 @@ export const resume = {
     {
       company: 'Opentrons Labworks',
       location: 'Remote (HQ: Long Island City, NY)',
-      title: 'Lead Software Engineer & Build & Release Manager',
-      period: 'Feb 2024 – Present',
+      title: 'Software Development Engineer in Test IV (SDET IV)',
+      period: 'Company tenure: Jun 2021 to present',
       bullets: [
-        'Own release pipelines for two robot operating systems and the application suite; built agentic tooling that lets more team members run releases.',
-        'Lead software developer on the team building the Opentrons AI platform.',
-        'Maintain and evaluate Opentrons AI v1 on AWS ECS with Bedrock and direct model APIs. Implemented bounded LLM tool loops and version-pinned retrieval context with regression tests and CI coverage checks.',
-        'Own OAuth/OIDC authentication across web products; developed robot-interaction clients, agent skills, and asynchronous protocol analysis and simulation services.',
-        'Added build and release responsibilities in February 2024 while continuing the software development and SDET work below.',
-      ],
-    },
-    {
-      company: 'Opentrons Labworks',
-      location: 'Remote (HQ: Long Island City, NY)',
-      title: 'Senior Developer & SDET',
-      period: 'Jun 2021 – Present',
-      bullets: [
-        'Architect, build, and operate Protocol Library (library.opentrons.com) and Opentrons Accounts, from application design through implementation.',
-        'Shortened robot software release cycles with automated test frameworks. Built GitHub Actions and AWS delivery pipelines and enabled OIDC publishing for four npm packages.',
-        'Implemented Datadog monitoring and proactive incident detection across cloud services.',
-        'Work on hardware-in-the-loop testing and architect pytest/Playwright and Applitools verification across robot APIs, web apps, and packed JavaScript packages; extend serial/log diagnostics and mentor engineers in testing.',
+        'Promoted from Software Development Engineer in Test III (SDET III) in February 2024. Build & Release Manager functional leadership assignment since February 2024.',
+        'Manage one direct report (since 2025). Establish quality practices and mentor SDETs and QA engineers across the robot software stack. Built test frameworks that shortened robot software release cycles.',
+        'Architect hardware-in-the-loop, pytest, Playwright, and Applitools verification across on-robot systems, desktop applications, APIs, and packaged JavaScript.',
+        'Own CI/CD for two robot operating systems and the application suite. Built GitHub Actions and AWS pipelines, enabled OIDC publishing for four npm packages, and built agentic tooling so more colleagues can run releases.',
+        'Own Protocol Library from full-stack architecture and implementation through deployment, maintenance, and production operations. Build and operate Opentrons Accounts with Datadog monitoring.',
+        'Own OAuth/OIDC authentication and authorization across web products. Built asynchronous protocol analysis and simulation services.',
+        'Lead development on the Opentrons AI platform team. Maintain and evaluate Opentrons AI v1 on AWS ECS with Bedrock and direct model APIs. Built bounded tool loops and version-pinned retrieval with regression tests and CI coverage checks.',
       ],
     },
     {
       company: 'TEKsystems',
       location: 'Remote',
-      title: 'Test Automation Architect — Continuous Testing Practice',
+      title: 'Test Automation Architect, Continuous Testing Practice',
       period: 'Aug 2019 – Jun 2021',
       bullets: [
         'Practice architect for continuous testing across client engagements.',
@@ -106,15 +96,23 @@ export const resume = {
     {
       company: 'Earlier roles',
       location: 'Kansas / Nebraska',
-      title: 'Epiq Systems · Standard Beverage · Target · Independent IT',
+      title: 'Epiq Systems · Standard Beverage · Independent IT',
       period: '2003 – 2013',
       bullets: [
         'Epiq Systems (2012–2013): C# unit-test and coded-UI automation for web and desktop applications.',
         'Standard Beverage (2009): ASP.NET/VB.NET applications, operations dashboards, and DB2 / SQL Server database design.',
-        'Earlier work: operations at Target; nonprofit websites, networks, databases, AV implementation, and end-user training.',
+        'Independent IT: nonprofit websites, networks, databases, AV implementation, and end-user training.',
       ],
     },
   ],
+  operationsSummary:
+    'About six years in warehouse and distribution operations, including three in management.',
+  operations: [
+    'Target Distribution Center | Group Leader | April 2006 to April 2009. Managed hiring, coaching, and performance in a Topeka facility with more than 500 associates. Led the team from last to first in the department on adjusted productivity and quality.',
+    'Food Service Warehouse | Warehouse operations | About three years. Selected orders and loaded trucks.',
+  ],
+  community:
+    'Lawrence Trail Hawks | Treasurer and Board Member | 2016 to present. Provide volunteer financial stewardship and governance for a local nonprofit trail running organization.',
   education: [
     {
       school: 'Kansas State University',
@@ -123,6 +121,6 @@ export const resume = {
     },
   ],
   professionalDevelopment:
-    'DataCamp AI engineering coursework in progress. Exploring tests as data and deterministic acceptance checks for agent-assisted software delivery.',
+    'DataCamp AI engineering coursework in progress. Exploring tests as data, deterministic validation, and cost-effective agent-assisted software delivery.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };
