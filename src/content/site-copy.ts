@@ -42,7 +42,7 @@ export const facets = {
     {
       id: 'platform',
       heading: 'Build, release & platform',
-      body: 'I own build and release pipelines for two robot operating systems and the application suite. That includes CI/CD, monitoring, and developer tooling, plus OIDC-based npm publishing without long-lived publish tokens. I work hands-on with engineers across teams to diagnose issues and get software into use.',
+      body: 'I own build and release pipelines for two robot operating systems and the application suite. I improved security in the AWS deployment and npm publishing workflows I own by moving them to short-lived credentials through OIDC. I work with engineers across teams to diagnose release issues.',
     },
   ],
 } as const;
@@ -53,7 +53,7 @@ export const selectedWork = {
   items: [
     {
       heading: 'Cloud applications & identity',
-      body: 'I own Protocol Library from full-stack architecture and implementation through deployment, maintenance, and production operations. I also build and operate Opentrons Accounts, own OAuth/OIDC authentication and authorization across web products, and use Datadog to detect incidents.',
+      body: 'I own Protocol Library and Opentrons Accounts from architecture through production, along with authentication and authorization across web products. I proposed and architected changes to our AWS build systems and helped my team implement them. The changes saved $60,000 in 2026, with projected savings of $100,000 annually. I also led improvements to AWS operations reporting.',
       link: { label: 'Explore Protocol Library', url: 'https://library.opentrons.com' },
     },
     {

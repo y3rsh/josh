@@ -326,6 +326,15 @@ titles in that export are historical profile wording.
 
 Josh confirmed that he began managing one direct report at Opentrons Robotics in 2025.
 
+Josh owns AWS deployment and npm publishing workflows and improved their
+security by moving them to short-lived credentials through OIDC. The npm work
+covered four packages.
+
+Josh proposed and architected changes to the AWS build systems and helped his
+team implement them. The changes saved $60,000 in 2026, with projected savings
+of $100,000 annually. Josh also led improvements to AWS operations
+reporting.
+
 Quality engineering has been foundational throughout his time at Opentrons
 Robotics. Josh establishes testing practices, architects and implements automated testing, and
 guides SDETs and QA engineers across the robot software stack. He owns release

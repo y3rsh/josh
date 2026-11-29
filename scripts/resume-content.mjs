@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on software development engineer in test (SDET IV) and technical lead with 25 years of professional experience across engineering, consulting, and operations. I start with business needs and user workflows, then build verification from design through production using tests, CI checks, and monitoring. I mentor engineers and own full-stack applications. My AI work dates to 2023 and includes orchestration and evaluation. I’m open to product engineering, developer experience, and staff-level verification roles, including work guiding agents with test and production feedback. I welcome occasional business travel and value time with customers and teammates.',
+    'SDET IV and hands-on technical lead with 25 years of professional experience across engineering, consulting, and operations. I use business needs and user workflows to guide verification from design through production. I mentor engineers, own full-stack applications, and have built and evaluated AI systems since 2023. Open to product engineering, developer experience, and staff-level verification roles guiding agents with test and production feedback. I welcome occasional business travel and value time with customers and teammates.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -37,7 +37,7 @@ export const resume = {
     {
       group: 'Platform & Delivery',
       items:
-        'CI/CD and infrastructure (since 2013), AWS ECS, GitHub Actions, Docker, Kubernetes / OpenShift, Helm, Datadog; release orchestration, OIDC npm publishing, robot diagnostics',
+        'CI/CD and infrastructure (since 2013), AWS ECS, GitHub Actions, Docker, Kubernetes / OpenShift, Helm, Datadog; release orchestration, OIDC for AWS and npm, robot diagnostics',
     },
     {
       group: 'AI & Technical Practice',
@@ -60,10 +60,11 @@ export const resume = {
         'Promoted from Software Development Engineer in Test III (SDET III) in February 2024. Build & Release Manager functional leadership assignment since February 2024.',
         'Manage one direct report (since 2025). Establish quality practices and mentor SDETs and QA engineers across the robot software stack. Built test frameworks that shortened robot software release cycles.',
         'Architect hardware-in-the-loop, pytest, Playwright, and Applitools verification across on-robot systems, desktop applications, APIs, and packaged JavaScript.',
-        'Own CI/CD for two robot operating systems and the application suite. Built GitHub Actions and AWS pipelines, enabled OIDC publishing for four npm packages, and built agentic tooling so more colleagues can run releases.',
+        'Own CI/CD for two robot operating systems and the application suite. Secured AWS deployments and publishing for four npm packages with short-lived OIDC credentials. Built agentic release tooling for colleagues.',
+        'Proposed and architected AWS build system changes my team and I implemented. Saved $60,000 in 2026, with projected annual savings of $100,000. Led AWS operations reporting improvements.',
         'Own Protocol Library from full-stack architecture and implementation through deployment, maintenance, and production operations. Build and operate Opentrons Accounts with Datadog monitoring.',
         'Own OAuth/OIDC authentication and authorization across web products. Built asynchronous protocol analysis and simulation services.',
-        'Lead development on the Opentrons AI platform team. Maintain and evaluate Opentrons AI v1 on AWS ECS with Bedrock and direct model APIs. Built bounded tool loops and version-pinned retrieval with regression tests and CI coverage checks.',
+        'Lead development on the Opentrons AI platform team. Maintain and evaluate Opentrons AI v1 on AWS ECS with Bedrock and direct model APIs. Built bounded tool loops, version-pinned retrieval, and regression checks.',
       ],
     },
     {

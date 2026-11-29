@@ -47,7 +47,7 @@ export const resumeFacts = {
       `CI/CD and infrastructure (since ${ciCdInfrastructureSince})`,
       'GitHub Actions',
       'AWS ECS',
-      'OIDC npm publishing',
+      'OIDC for AWS deployments and npm publishing',
       'Release orchestration',
     ],
     engineering: [
@@ -116,7 +116,9 @@ export const resumeFacts = {
       highlights: [
         'Establish quality engineering practices and mentor SDETs and QA engineers across the robot software stack. Design and implement automated test frameworks that shortened robot software release cycles.',
         'Architect hardware-in-the-loop, pytest, Playwright, and Applitools verification across on-robot systems, desktop applications, APIs, and packaged JavaScript.',
-        'Own the CI/CD pipelines for two robot operating systems and the application suite. Built GitHub Actions and AWS pipelines, enabled OIDC publishing for four npm packages, and built agentic tooling so more colleagues can run releases.',
+        'Own CI/CD for two robot operating systems and the application suite. Built GitHub Actions and AWS pipelines and agentic tooling so more colleagues can run releases.',
+        'Improved release security by moving AWS deployment jobs and publishing workflows for four npm packages to short-lived credentials through OIDC.',
+        'Proposed and architected changes to AWS build systems and helped my team implement them. The changes saved $60,000 in 2026, with projected savings of $100,000 annually. Led improvements to AWS operations reporting.',
         'Own Protocol Library (https://library.opentrons.com) from full-stack architecture and implementation through deployment, maintenance, and production operations. Build and operate Opentrons Accounts and implement Datadog monitoring and incident detection.',
         'Own OAuth/OIDC authentication and authorization across web products.',
         'Lead software development on the team building the Opentrons AI platform. Maintain and evaluate Opentrons AI v1 on AWS ECS with Amazon Bedrock and direct model APIs.',
