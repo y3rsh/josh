@@ -5,7 +5,7 @@ const opentrons = resumeFacts.experience[0];
 
 export const hero = {
   eyebrow: site.professionalHeadline,
-  headline: 'I build verification into software for the agentic era.',
+  headline: 'I build verification into software for the AI era.',
   lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I lead quality engineering for robot software and own systems through production. I want teams to be able to verify what they ship, with tests and production monitoring that give engineers and agents useful feedback.`,
   resumeLabel: 'Download resume (PDF)',
 } as const;
@@ -141,7 +141,7 @@ export const aiSection = {
   title: 'Engineering with AI',
   intro: `I’ve worked with AI and agents since ${resumeFacts.agenticAiSince}. My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls.`,
   verification:
-    'As agents write more code, I see verification as central to quality engineering. Define what correct behavior looks like, check it in CI, and monitor it in production. Failing tests, measurable regressions, and production alerts give agents evidence to investigate and use when proposing fixes. Engineers can review the changes against the same evidence and use what they learn to improve the checks.',
+    'As agents make code cheaper to write, I focus on specifying the behavior we want and giving agents clear constraints for how their code should fit the system. Acceptance tests, code review, and production telemetry help us see whether a change does what we intended. They also give agents concrete feedback to act on in the next pass.',
   verificationReference: {
     context:
       'Anthropic’s Messages API migration to Rust is one example. The team compared the new implementation against the existing production API and turned observed differences into feedback Claude could act on.',
@@ -152,7 +152,8 @@ export const aiSection = {
     'I started with GitHub Copilot and later switched to Cursor. Today I use Cursor, OpenAI Codex, and Claude Code at work and on personal projects.',
   learning: [
     'I’m exploring tests as data: humans define expected behavior as structured examples, and a separate harness executes them. The examples give reviewers an executable contract they can inspect and protect when agents change the implementation. I’m interested in where this makes acceptance tests easier to review, generate, and maintain.',
-    'I’m taking DataCamp courses in AI engineering and experimenting with agent-assisted test design, code review, and reusable agent skills. I’m exploring software factory practices that combine agent workflows with human review and automated checks. I look at how context, model choice, and token budgets affect workflow costs and the reliability of the resulting software.',
+    'I’m taking DataCamp courses in AI engineering and experimenting with agent-assisted test design, code review, and reusable agent skills. For measurable goals, I’m interested in hill-climbing loops that try a change, measure the result, and keep improvements. When the goal is still taking shape, I’m interested in open-ended exploration with human review.',
+    'I want to compare these workflows on real work and see what improves quality and delivery time at a reasonable cost. As teams build software factories, the work includes defining product behavior, shaping how the stack supports it, and deciding what evidence is needed to ship. My experience building products, verifying software, and running production systems helps me connect those decisions.',
   ],
   references: [
     {

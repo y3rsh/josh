@@ -293,12 +293,22 @@ business needs and how people use the software. He draws on experience building,
 testing, and running software to find ways to work with AI agents, verify their
 work, and use signals from tests and production to improve what teams build.
 
-Josh wants the portfolio to emphasize verification in the agentic era, from
-defining expected behavior and building checks in CI through observing systems
-in production. He is interested in how test results, regressions, and telemetry
+Josh wants the portfolio to emphasize verification in the AI era. As AI lets
+teams work at higher levels of abstraction, he wants them to consider what they
+can verify, what they can observe in production, and what the system costs to
+build and run. He is interested in how test results, regressions, and telemetry
 can guide agents as they investigate problems and propose improvements for
 human review. One example he follows is
 [Anthropic's Messages API migration to Rust](https://www.anthropic.com/research/migrating-api-to-rust).
+
+As agents make code cheaper to write, Josh wants to focus on specifying product
+behavior and engineering constraints, then verifying the result with tests,
+review, and production signals. He is interested in experimenting with both
+hill-climbing loops for measurable goals and open-ended exploration for problems
+that are still taking shape. He wants to compare workflows on quality, delivery
+time, and cost. His experience building products, verifying software, and running
+production systems helps him work across product and stack decisions as teams
+adopt software factories.
 
 Josh follows Gergely Orosz's [The Pragmatic Engineer newsletter](https://newsletter.pragmaticengineer.com/)
 and [podcast](https://newsletter.pragmaticengineer.com/podcast) and reads
