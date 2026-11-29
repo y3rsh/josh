@@ -10,12 +10,12 @@ import {
   hero,
   selectedWork,
 } from '../content/site-copy';
+import resumePdfMetadata from '../data/resume-pdf.json';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getOpentronsPrs } from '../lib/opentrons-prs';
 import { site } from '../site';
 
-// Download filename carries the current year, resolved at site build time.
-const resumeDownloadName = `JoshMcVeyResume${new Date().getFullYear()}.pdf`;
+const resumeDownloadName = `JoshMcVeyResume-${resumePdfMetadata.generatedAt.replaceAll(':', '-')}.pdf`;
 
 // Public Opentrons PRs, refreshed at build (see scripts/sync-opentrons-prs.mjs).
 const prs = getOpentronsPrs();
@@ -161,6 +161,7 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
   <section class="section" id="ai" aria-labelledby="ai-title">
     <h2 id="ai-title">{aiSection.title}</h2>
     <p class="prose">{aiSection.intro}</p>
+    <p class="prose">{aiSection.tooling}</p>
     {
       aiSection.learning.map((paragraph) => (
         <p class="prose">{paragraph}</p>

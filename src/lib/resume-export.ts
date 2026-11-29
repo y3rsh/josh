@@ -110,7 +110,10 @@ export function buildResumeMarkdown(): string {
         .join('\n'),
     ),
     section('Certifications', bulletList(resumeFacts.certifications)),
-    section('Applied AI experience', bulletList(resumeFacts.aiPractice)),
+    section(
+      'Applied AI experience',
+      `AI and agentic experience since ${resumeFacts.agenticAiSince}.\n\n${aiSection.tooling}\n\n${bulletList(resumeFacts.aiPractice)}`,
+    ),
     section('Current learning and engineering interests', aiSection.learning.join('\n\n')),
     section('Selected open source (github.com/y3rsh)', projectBlock),
     section(

@@ -6,13 +6,18 @@
  * Run: pnpm resume:pdf
  */
 import { createWriteStream } from 'node:fs';
+import { writeFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
+import { finished } from 'node:stream/promises';
 import { fileURLToPath } from 'node:url';
 import PDFDocument from 'pdfkit';
 import { resume } from './resume-content.mjs';
 
-const OUTPUT = join(dirname(fileURLToPath(import.meta.url)), '../public/resume.pdf');
-const YEAR = new Date().getFullYear();
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
+const OUTPUT = join(ROOT, 'public/resume.pdf');
+const METADATA = join(ROOT, 'src/data/resume-pdf.json');
+const generatedAt = new Date();
+const timestamp = generatedAt.toISOString().replace(/\.\d{3}Z$/, 'Z');
 
 // Palette
 const INK = '#1a2230';
@@ -26,9 +31,10 @@ const doc = new PDFDocument({
   ...PAGE,
   bufferPages: true,
   info: {
-    Title: `${resume.name} — Resume ${YEAR}`,
+    Title: `${resume.name} — Resume ${timestamp.slice(0, 10)}`,
     Author: resume.name,
     Subject: resume.title,
+    CreationDate: generatedAt,
     Keywords:
       'Software Engineering, Quality Engineering, Test Architecture, DevOps, CI/CD, Developer Experience, Platform Engineering, Applied AI, AI Evaluation, Robotics Software, Python, TypeScript',
   },
@@ -244,7 +250,8 @@ for (let i = range.start; i < range.start + range.count; i++) {
   doc.page.margins.bottom = savedBottom;
 }
 
+const written = finished(stream);
 doc.end();
-stream.on('finish', () => {
-  console.log(`Wrote resume PDF (${range.count} page${range.count === 1 ? '' : 's'}) to ${OUTPUT}`);
-});
+await written;
+await writeFile(METADATA, `${JSON.stringify({ generatedAt: timestamp }, null, 2)}\n`);
+console.log(`Wrote resume PDF (${range.count} page${range.count === 1 ? '' : 's'}) to ${OUTPUT}`);

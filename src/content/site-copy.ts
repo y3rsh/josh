@@ -139,8 +139,9 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
 
 export const aiSection = {
   title: 'Engineering with AI',
-  intro:
-    'My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls. The same quality engineering questions apply to coding agents: what behavior matters, what can we verify deterministically, and what evidence should a reviewer see before accepting a change?',
+  intro: `I’ve worked with AI and agents since ${resumeFacts.agenticAiSince}. My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls. The same quality engineering questions apply to coding agents: what behavior matters, what can we verify deterministically, and what evidence should a reviewer see before accepting a change?`,
+  tooling:
+    'I started with GitHub Copilot and later switched to Cursor. Today I use Cursor, OpenAI Codex, and Claude Code at work and on personal projects.',
   learning: [
     'I’m exploring tests as data: humans define expected behavior as structured examples, and a separate harness executes them. The examples give reviewers an executable contract they can inspect and protect when agents change the implementation. I’m interested in where this makes acceptance tests easier to review, generate, and maintain.',
     'I’m taking DataCamp courses in AI engineering and experimenting with agent-assisted test design, code review, and reusable agent skills. I’m exploring software factory practices that combine agent workflows with human review and automated checks. I look at how context, model choice, and token budgets affect workflow costs and the reliability of the resulting software.',

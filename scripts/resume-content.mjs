@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on software engineer and technical lead with 20+ years across engineering, consulting, and operations. I lead quality practices, build test infrastructure and CI/CD tooling, and own full-stack applications from discovery through production. I apply the same practices to AI orchestration, evaluation, and validation. I build relationships with customers and teammates face to face and welcome occasional business travel.',
+    'Hands-on software engineer and technical lead with 20+ years across engineering, consulting, and operations. I lead quality practices, build test infrastructure and CI/CD tooling, and own full-stack applications from discovery through production. My AI and agentic work dates to 2023 and includes orchestration, evaluation, and validation. I build relationships with customers and teammates face to face and welcome occasional business travel.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -43,6 +43,11 @@ export const resume = {
       group: 'AI & Technical Practice',
       items:
         'LLM tool orchestration, Anthropic APIs, AI evaluations, retrieval-augmented generation (RAG), Amazon Bedrock, agent skills and release tooling; code review and mentoring',
+    },
+    {
+      group: 'AI Coding Tools',
+      items:
+        'Work and personal projects: Cursor, OpenAI Codex, Claude Code. Prior experience: GitHub Copilot.',
     },
   ],
   experience: [
@@ -109,7 +114,7 @@ export const resume = {
     'About six years in warehouse and distribution operations, including three in management.',
   operations: [
     'Target Distribution Center | Group Leader | April 2006 to April 2009. Managed hiring, coaching, and performance in a Topeka facility with more than 500 associates. Led the team from last to first in the department on adjusted productivity and quality.',
-    'Food Service Warehouse | Warehouse operations | About three years. Selected orders and loaded trucks.',
+    'Food Service Warehouse | Warehouse operations | 2000 to 2003. Selected orders and loaded trucks.',
   ],
   community:
     'Lawrence Trail Hawks | Treasurer and Board Member | 2016 to present. Provide volunteer financial stewardship and governance for a local nonprofit trail running organization.',

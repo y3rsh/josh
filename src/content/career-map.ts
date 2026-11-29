@@ -1,8 +1,10 @@
+import { resumeFacts } from './resume-facts';
+
 export const careerMap = {
   title: '20+ years of overlapping experience',
   intro:
     'Distribution operations and consulting shaped how I lead teams and work with customers. Software engineering, quality, and delivery often overlapped in the same job. Applied AI builds on those foundations.',
-  startYear: 2003,
+  startYear: 2000,
   endYear: new Date().getFullYear(),
   lanes: [
     {
@@ -54,13 +56,16 @@ export const careerMap = {
       id: 'distribution',
       label: 'Distribution operations',
       color: '#64748b',
-      spans: [{ start: 2006, end: 2009 }],
+      spans: [
+        { start: 2000, end: 2003 },
+        { start: 2006, end: 2009 },
+      ],
     },
     {
       id: 'applied-ai',
       label: 'Applied AI & agents',
       color: '#a855f7',
-      spans: [{ start: 2026, end: null }],
+      spans: [{ start: resumeFacts.agenticAiSince, end: null }],
     },
   ],
 } as const;

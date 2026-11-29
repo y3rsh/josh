@@ -17,8 +17,9 @@ experience, or role preferences change anywhere in this repo:
 4. Run `pnpm resume:pdf` to regenerate `public/resume.pdf`. Never hand-edit it.
 5. Verify extractable text, the two-page layout, and the updated content; run
    `pnpm build` before committing.
-6. Include the PDF content source and regenerated PDF with the corresponding
-   website changes in the same commit when a commit is requested.
+6. Include the PDF content source, regenerated PDF, and generated
+   `src/data/resume-pdf.json` with the corresponding website changes in the
+   same commit when a commit is requested.
 
 Check this synchronization on every task. Do not wait for a separate request to
 update the PDF. `pnpm build` does not regenerate it.

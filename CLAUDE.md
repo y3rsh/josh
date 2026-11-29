@@ -38,13 +38,14 @@ pages ([src/pages/index.astro](src/pages/index.astro)) just render them.
   direct report since 2025.
 - Describe current lead-level development on the **Opentrons AI platform** and
   keep documented v1 details attached to **Opentrons AI v1**. Keep coursework
-  and exploration distinct from applied experience.
+  and exploration distinct from applied experience. Josh dates his broader AI
+  and agentic experience to 2023.
 - Target full-time onsite or hybrid roles in Lawrence, Topeka, or greater
   Kansas City and fully remote US roles. Josh welcomes occasional business travel
   and values face-to-face time with customers and teammates.
 - Number style is a **numeral + "+"** ("20+ years"), never spelled out ("twenty").
   Two intentional numbers, do not "reconcile" them:
-  - **"20+ years"** — full career (2003–present), used everywhere: resume,
+  - **"20+ years"** — full career (2000–present), used everywhere: resume,
     career map, experience summaries.
   - **"15+ years in software"** — the hero lede only
     ([site-copy.ts](src/content/site-copy.ts)), a deliberate software-specific
@@ -88,8 +89,8 @@ See [AGENTS.md](AGENTS.md) for the shared synchronization checklist.
 2. Edit [scripts/resume-content.mjs](scripts/resume-content.mjs) for what
    actually appears on the PDF.
 3. Run `pnpm resume:pdf` to regenerate `public/resume.pdf`.
-4. Commit the regenerated `public/resume.pdf` (it is served statically; the PDF
-   is NOT built during `astro build`, so it must be committed).
+4. Commit the regenerated `public/resume.pdf` and `src/data/resume-pdf.json`.
+   Astro serves the PDF statically and uses the JSON for the download filename.
 
 **Never hand-edit `public/resume.pdf`.** It is generated. A PreToolUse hook in
 [.claude/settings.json](.claude/settings.json) blocks Write/Edit on that path and
@@ -98,11 +99,11 @@ is unaffected.
 
 ### Download filename
 
-The download name is `JoshMcVeyResume<year>.pdf`, with the year resolved at
-**site build time** in [src/pages/index.astro](src/pages/index.astro)
-(`new Date().getFullYear()`). The served file stays `public/resume.pdf`; the
-`download` attribute renames it on save. The PDF's internal Title metadata also
-carries the year (set in the generator via `YEAR`).
+Both homepage links suggest a name like `JoshMcVeyResume-2026-11-29T18-30-00Z.pdf`.
+`pnpm resume:pdf` records the generation timestamp in UTC in
+`src/data/resume-pdf.json` and the PDF creation metadata. The homepage replaces
+the clock's colons with hyphens for filename compatibility. The public URL is
+`/resume.pdf`, and the timestamp stays the same across site-only rebuilds.
 
 ### Verifying the PDF (recommended after any layout change)
 

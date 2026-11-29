@@ -299,13 +299,20 @@ full-stack work on Protocol Library from architecture and implementation through
 deployment, maintenance, and production operations. His scope also includes
 OAuth/OIDC authentication and authorization and applied AI engineering.
 
+Josh dates his broader AI and agentic experience to 2023. The dated Opentrons
+AI examples above document specific work within that broader experience.
+He started with GitHub Copilot, then adopted Cursor and later added OpenAI
+Codex and Claude Code. He currently uses Cursor, OpenAI Codex, and Claude Code
+at work and on personal projects. GitHub Copilot is prior experience.
+
 Josh worked as a Group Leader at the Target Distribution Center in Topeka from
 April 2006 to April 2009. The archived export documents hiring, coaching,
 performance management, and improvements in team productivity and quality.
-Josh also confirmed approximately three years at Food Service Warehouse doing
-order selection and truck loading. Exact Food Service Warehouse dates and formal
-title are unverified. Together these roles represent about six years in warehouse
-and distribution operations, including three in management.
+Josh confirmed distribution operations experience from 2000 to 2003. This
+corresponds to the approximately three years previously recorded at Food Service
+Warehouse, where he selected orders and loaded trucks. The exact months and
+formal title are unverified. Together these roles represent about six years in
+warehouse and distribution operations, including three in management.
 
 Josh has served as Treasurer and Board Member of the Lawrence Trail Hawks since
 2016, providing volunteer financial stewardship and governance for the local

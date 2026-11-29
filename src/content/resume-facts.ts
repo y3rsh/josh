@@ -2,6 +2,7 @@ import { site } from '../site';
 
 /** Structured resume facts for machine-readable exports (resume.txt, llms.txt). */
 export const resumeFacts = {
+  agenticAiSince: 2023,
   person: {
     name: site.name,
     location: 'Lawrence, Kansas, United States',
@@ -82,6 +83,12 @@ export const resumeFacts = {
       'Direct model APIs',
       'Agent skill authoring',
       'Agentic release tooling',
+    ],
+    'AI Coding Tools': [
+      'Cursor',
+      'OpenAI Codex',
+      'Claude Code',
+      'GitHub Copilot (prior experience)',
     ],
   },
   experience: [
@@ -167,7 +174,7 @@ export const resumeFacts = {
     {
       organization: 'Food Service Warehouse',
       role: 'Warehouse operations',
-      period: 'About three years',
+      period: '2000 to 2003',
       description: 'Selected orders and loaded trucks.',
     },
   ],
