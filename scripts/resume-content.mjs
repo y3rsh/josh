@@ -52,7 +52,7 @@ export const resume = {
   ],
   experience: [
     {
-      company: 'OpenTrons Robotics',
+      company: 'Opentrons Robotics',
       location: 'Remote (HQ: Long Island City, NY)',
       title: 'Software Development Engineer in Test IV (SDET IV)',
       period: 'Company tenure: Jun 2021 to present',

@@ -283,7 +283,7 @@ References for tests as data:
 
 ## Portfolio refinement brief
 
-Use **OpenTrons Robotics** as Josh's employer name in public portfolio and
+Use **Opentrons Robotics** as Josh's employer name in public portfolio and
 résumé copy to make its robotics focus clear. Keep official product names,
 such as **Opentrons AI** and **Opentrons Accounts**, and GitHub identifiers as
 published. Earlier excerpts preserve the wording of their original sources.
@@ -302,31 +302,31 @@ human review. One example he follows is
 
 Josh follows Gergely Orosz's [The Pragmatic Engineer newsletter](https://newsletter.pragmaticengineer.com/)
 and [podcast](https://newsletter.pragmaticengineer.com/podcast). He also follows
-[Machine Gods](https://machinegods.beehiiv.com/) in partnership with
-[NPR](https://www.npr.org/), and [Pivot](https://podcasting.voxmedia.com/show/pivot).
+[Machine Gods](https://machinegods.beehiiv.com/), a podcast made in partnership
+with NPR, and [Pivot](https://podcasting.voxmedia.com/show/pivot).
 
 Josh uses **SDET IV | Full-Stack Engineering, DevOps, Developer Experience &
 Technical Leadership** as his professional headline and describes his career
 as **25 years of professional experience**
-across engineering, consulting, and operations. His formal title at OpenTrons
+across engineering, consulting, and operations. His formal title at Opentrons
 Robotics is SDET IV. Staff engineering remains among his target roles.
 
 Josh confirmed continuous CI/CD and infrastructure experience from 2013 to
 the present.
 
-Most of Josh's current day-to-day work at OpenTrons Robotics is in private
-repositories. His public portfolio highlights visible OpenTrons Robotics pull
+Most of Josh's current day-to-day work at Opentrons Robotics is in private
+repositories. His public portfolio highlights visible Opentrons Robotics pull
 requests and omits the personal open-source showcase.
 
-Josh joined OpenTrons Robotics in June 2021 as Software Development Engineer in
+Josh joined Opentrons Robotics in June 2021 as Software Development Engineer in
 Test III (SDET III) and confirmed his promotion to Software Development Engineer
 in Test IV (SDET IV) in February 2024. The archived LinkedIn export dates the
 Build & Release Manager functional leadership assignment to February 2024. The
 titles in that export are historical profile wording.
 
-Josh confirmed that he began managing one direct report at OpenTrons Robotics in 2025.
+Josh confirmed that he began managing one direct report at Opentrons Robotics in 2025.
 
-Quality engineering has been foundational throughout his time at OpenTrons
+Quality engineering has been foundational throughout his time at Opentrons
 Robotics. Josh establishes testing practices, architects and implements automated testing, and
 guides SDETs and QA engineers across the robot software stack. He owns release
 pipelines for two robot operating systems and the application suite, and owns

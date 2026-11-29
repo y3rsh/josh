@@ -15,7 +15,7 @@ package manager is **pnpm**.
 | `pnpm lint` / `pnpm lint:fix` | Biome check / check with safe fixes |
 | `pnpm resume:pdf` | Regenerate `public/resume.pdf` from resume v2 content |
 | `pnpm sync:github` | Refresh `src/data/github-projects.json` from GitHub |
-| `pnpm sync:prs` | Refresh `src/data/opentrons-prs.json` (homepage "Public work at OpenTrons Robotics") |
+| `pnpm sync:prs` | Refresh `src/data/opentrons-prs.json` (homepage "Public work at Opentrons Robotics") |
 | `pnpm setup:redirects` | Cloudflare Page Rules for alternate-domain canonicalization |
 
 ## Where content lives
@@ -50,9 +50,9 @@ pages ([src/pages/index.astro](src/pages/index.astro)) just render them.
 - Use **25 years of professional experience** for Josh's career across
   engineering, consulting, and operations.
 - Name capitalization is **McVey** (not "Mcvey").
-- Use **OpenTrons Robotics** for the employer in public copy. Preserve official
+- Use **Opentrons Robotics** for the employer in public copy. Preserve official
   product names and GitHub identifiers.
-- OpenTrons Robotics HQ is **Long Island City, NY** (the old LinkedIn PDF said "Queens").
+- Opentrons Robotics HQ is **Long Island City, NY** (the old LinkedIn PDF said "Queens").
 - Josh is remote from **Lawrence, KS**.
 
 ## Resume system (the important part)
@@ -138,9 +138,9 @@ Import path for Node: `pdfjs-dist/legacy/build/pdf.mjs`. `page.render()` needs a
 - Keep the title to one line — it's rendered at 11.5pt; long titles wrap. The
   current title fits; adding words may not.
 
-## Live OpenTrons Robotics PRs (homepage "Public work at OpenTrons Robotics")
+## Live Opentrons Robotics PRs (homepage "Public work at Opentrons Robotics")
 
-Data-driven section listing Josh's public pull requests at OpenTrons Robotics.
+Data-driven section listing Josh's public pull requests at Opentrons Robotics.
 
 - **Fetcher** — [scripts/sync-opentrons-prs.mjs](scripts/sync-opentrons-prs.mjs)
   (`pnpm sync:prs`) queries the GitHub search API for
@@ -157,7 +157,7 @@ Data-driven section listing Josh's public pull requests at OpenTrons Robotics.
   runs `sync:prs` on a cron, commits the JSON if it changed, and pushes to
   `main` (which triggers a Cloudflare rebuild). No secrets needed; the built-in
   `GITHUB_TOKEN` only raises the public rate limit.
-- The PR list shows public OpenTrons Robotics repositories. The section explains that
+- The PR list shows public Opentrons Robotics repositories. The section explains that
   most of Josh's current day-to-day work takes place in private repositories.
 
 ## Build/lint notes

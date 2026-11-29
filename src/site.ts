@@ -1,7 +1,7 @@
 const professionalHeadline =
   'SDET IV | Full-Stack Engineering, DevOps, Developer Experience & Technical Leadership';
 const professionalExperience = '25 years of professional experience';
-const employer = 'OpenTrons Robotics';
+const employer = 'Opentrons Robotics';
 
 export const site = {
   name: 'Josh McVey',

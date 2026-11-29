@@ -189,11 +189,6 @@ export const readingAndListening = {
       url: 'https://podcasting.voxmedia.com/show/pivot',
       description: 'Kara Swisher and Scott Galloway on technology, business, and politics.',
     },
-    {
-      label: 'NPR',
-      url: 'https://www.npr.org/',
-      description: 'News and reporting on technology and public life.',
-    },
   ],
 } as const;
 
