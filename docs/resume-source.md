@@ -380,6 +380,8 @@ enjoys working face to face with customers and teammates to understand their
 needs, solve problems together, and build working relationships.
 Travel-intensive and field deployment positions are outside his search.
 Target levels remain senior, staff, principal, and hands-on technical lead.
+Josh is open to Senior / Staff Software Developer in Test (SDET) and Senior /
+Staff Developer Experience roles.
 Josh is open to emerging job titles, especially hands-on product engineering,
 developer experience, and staff-level product verification. He is interested
 in helping teams build software factories where engineers guide agents with

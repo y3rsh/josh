@@ -201,7 +201,7 @@ export const readingAndListening = {
 export const contactSection = {
   title: 'Let’s talk',
   intro:
-    'I’m based in Lawrence, Kansas. I’m open to roles such as Technical Product Owner, Technical Product Manager, AI Product Manager, Product Engineer, and AI Product Builder.',
+    'I’m based in Lawrence, Kansas. I’m open to roles such as Technical Product Owner, Technical Product Manager, AI Product Manager, Product Engineer, AI Product Builder, Senior / Staff Software Developer in Test (SDET), and Senior / Staff Developer Experience.',
   roleInterests: resumeFacts.roleInterests,
   availability: `${resumeFacts.availability} ${resumeFacts.workStyle}`,
 } as const;
