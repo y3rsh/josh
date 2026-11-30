@@ -313,8 +313,10 @@ adopt software factories.
 Josh follows Gergely Orosz's [The Pragmatic Engineer newsletter](https://newsletter.pragmaticengineer.com/)
 and [podcast](https://newsletter.pragmaticengineer.com/podcast) and reads
 [Simon Willison’s Weblog](https://simonwillison.net/). He also follows
-[Machine Gods](https://machinegods.beehiiv.com/), a podcast made in partnership
-with NPR, and [Pivot](https://podcasting.voxmedia.com/show/pivot).
+[Machine Gods](https://machinegods.beehiiv.com/),
+[Pivot](https://podcasting.voxmedia.com/show/pivot),
+[Python Bytes](https://pythonbytes.fm/), and
+[We Can Do Hard Things](https://wecandohardthingspodcast.com/).
 
 Josh uses **SDET IV | Full-Stack Engineering, DevOps, Developer Experience &
 Technical Leadership** as his professional headline and describes his career
@@ -379,9 +381,9 @@ full-time, fully remote US roles. Occasional business travel is welcome. Josh
 enjoys working face to face with customers and teammates to understand their
 needs, solve problems together, and build working relationships.
 Travel-intensive and field deployment positions are outside his search.
-Target levels remain senior, staff, principal, and hands-on technical lead.
-Josh is open to Senior / Staff Software Developer in Test (SDET) and Senior /
-Staff Developer Experience roles.
+Josh targets staff and principal engineering and hands-on technical leadership.
+For software testing and developer experience, he is targeting Staff Software
+Developer in Test (SDET) and Staff Developer Experience roles.
 Josh is open to emerging job titles, especially hands-on product engineering,
 developer experience, and staff-level product verification. He is interested
 in helping teams build software factories where engineers guide agents with

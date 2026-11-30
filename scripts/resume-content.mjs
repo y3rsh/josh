@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'SDET IV and hands-on technical lead with 25 years across engineering, consulting, and operations. I build and verify products from user needs through production. Open to Senior / Staff Software Developer in Test (SDET) and Senior / Staff Developer Experience roles, staff and principal engineering, technical leadership, applied AI, technical product ownership and management, and hands-on product engineering. I value time with customers and teammates and welcome occasional travel.',
+    'SDET IV and hands-on technical lead with 25 years across engineering, consulting, and operations. I build and verify products from user needs through production. Open to Staff Software Developer in Test (SDET) and Staff Developer Experience roles, staff and principal engineering, technical leadership, applied AI, technical product ownership and management, and hands-on product engineering. I value time with customers and teammates and welcome occasional travel.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -131,6 +131,6 @@ export const resume = {
     },
   ],
   professionalDevelopment:
-    'Applied AI and agentic experience since 2023. DataCamp AI engineering coursework in progress. Exploring AI-assisted discovery, prototyping, and validation, including tests as data and using production feedback to guide iteration. Interested in comparing quality, delivery time, and cost. I follow The Pragmatic Engineer newsletter and podcast and read Simon Willison’s Weblog.',
+    'Applied AI and agentic experience since 2023. DataCamp AI engineering coursework in progress. Exploring AI-assisted discovery, prototyping, and validation, including tests as data and using production feedback to guide iteration. Interested in comparing quality, delivery time, and cost. I follow The Pragmatic Engineer and Simon Willison’s Weblog and listen to Python Bytes and We Can Do Hard Things.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };

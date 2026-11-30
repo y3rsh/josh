@@ -9,7 +9,7 @@ export const site = {
   professionalHeadline,
   professionalExperience,
   employer,
-  description: `SDET IV and technical lead at ${employer} with ${professionalExperience}. Open to senior and staff Software Developer in Test and Developer Experience roles, technical product ownership, full-stack engineering, and applied AI.`,
+  description: `SDET IV and technical lead at ${employer} with ${professionalExperience}. Open to Staff Software Developer in Test and Staff Developer Experience roles, technical product ownership, full-stack engineering, and applied AI.`,
   url: 'https://joshmcvey.com',
   email: 'yersh13@gmail.com',
   github: 'https://github.com/y3rsh',

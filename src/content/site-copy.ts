@@ -188,12 +188,23 @@ export const readingAndListening = {
     {
       label: 'Machine Gods',
       url: 'https://machinegods.beehiiv.com/',
-      description: 'Kevin Roose and Casey Newton on AI, in partnership with NPR.',
+      description: 'Kevin Roose and Casey Newton on AI.',
     },
     {
       label: 'Pivot',
       url: 'https://podcasting.voxmedia.com/show/pivot',
       description: 'Kara Swisher and Scott Galloway on technology, business, and politics.',
+    },
+    {
+      label: 'Python Bytes',
+      url: 'https://pythonbytes.fm/',
+      description: 'Short episodes on Python news, packages, and developer tools.',
+    },
+    {
+      label: 'We Can Do Hard Things',
+      url: 'https://wecandohardthingspodcast.com/',
+      description:
+        'Glennon Doyle, Abby Wambach, and Amanda Doyle on relationships and everyday challenges.',
     },
   ],
 } as const;
@@ -201,7 +212,7 @@ export const readingAndListening = {
 export const contactSection = {
   title: 'Let’s talk',
   intro:
-    'I’m based in Lawrence, Kansas. I’m open to roles such as Technical Product Owner, Technical Product Manager, AI Product Manager, Product Engineer, AI Product Builder, Senior / Staff Software Developer in Test (SDET), and Senior / Staff Developer Experience.',
+    'I’m based in Lawrence, Kansas. I’m open to roles such as Technical Product Owner, Technical Product Manager, AI Product Manager, Product Engineer, AI Product Builder, Staff Software Developer in Test (SDET), and Staff Developer Experience.',
   roleInterests: resumeFacts.roleInterests,
   availability: `${resumeFacts.availability} ${resumeFacts.workStyle}`,
 } as const;

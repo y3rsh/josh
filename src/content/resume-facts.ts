@@ -29,9 +29,9 @@ export const resumeFacts = {
   roleInterests:
     'I’m equally interested in hands-on technical leadership, applied AI engineering, and technical product ownership. I especially value the autonomy to understand customer and business needs and carry a solution through design, implementation, validation, and delivery. I’m also open to dedicated technical product management and product ownership roles.',
   targetRoles: [
-    'Senior / Staff Software Developer in Test (SDET)',
-    'Senior / Staff Developer Experience',
-    'Senior, staff, and principal software engineering and hands-on technical leadership',
+    'Staff Software Developer in Test (SDET)',
+    'Staff Developer Experience',
+    'Staff and principal software engineering and hands-on technical leadership',
     'Quality engineering, test architecture, staff-level product verification, and test infrastructure',
     'DevOps, CI/CD, build and release, platform engineering, and developer experience',
     'Applied AI engineering, agentic systems, AI applications, evaluations, reliability, and AI-enabled engineering workflows',
