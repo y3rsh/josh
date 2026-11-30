@@ -536,10 +536,6 @@ main {
   margin: 0;
 }
 
-.resume-link {
-  font-weight: 600;
-  justify-self: start;
-}
 .work-link {
   display: inline-block;
   margin-top: 1rem;

@@ -1,0 +1,15 @@
+---
+import resumePdfMetadata from '../data/resume-pdf.json';
+import { site } from '../site';
+
+const resumeDownloadName = `JoshMcVeyResume-${resumePdfMetadata.generatedAt.replaceAll(':', '-')}.pdf`;
+---
+
+<ul class="contact-list">
+  <li><a href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn</a></li>
+  <li><a href={site.github} target="_blank" rel="noreferrer">GitHub</a></li>
+  <li><a href={`mailto:${site.email}`}>{site.email}</a></li>
+  <li><a href={site.resumePdf} download={resumeDownloadName}>Resume (PDF)</a></li>
+  <li><a href="/resume.txt">Resume (text)</a></li>
+  <li><a href="/resume.md">Resume (Markdown)</a></li>
+</ul>

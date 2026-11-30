@@ -7,7 +7,6 @@ export const hero = {
   eyebrow: site.professionalHeadline,
   headline: 'I build verification into software for the AI era.',
   lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I lead quality engineering for robot software, build AI applications, and own full-stack products from understanding user needs through running them in production. I want teams to be able to verify what they ship, with tests and production monitoring that give engineers and agents useful feedback.`,
-  resumeLabel: 'Download resume (PDF)',
 } as const;
 
 export const facets = {

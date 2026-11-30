@@ -1,5 +1,6 @@
 ---
 import CareerMap from '../components/CareerMap.astro';
+import ContactLinks from '../components/ContactLinks.astro';
 import { careerMap } from '../content/career-map';
 import { resumeFacts } from '../content/resume-facts';
 import {
@@ -12,12 +13,9 @@ import {
   readingAndListening,
   selectedWork,
 } from '../content/site-copy';
-import resumePdfMetadata from '../data/resume-pdf.json';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { getOpentronsPrs } from '../lib/opentrons-prs';
 import { site } from '../site';
-
-const resumeDownloadName = `JoshMcVeyResume-${resumePdfMetadata.generatedAt.replaceAll(':', '-')}.pdf`;
 
 // Public Opentrons PRs, refreshed at build (see scripts/sync-opentrons-prs.mjs).
 const prs = getOpentronsPrs();
@@ -31,8 +29,8 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
     <div class="hero-copy">
       <p class="eyebrow">{hero.eyebrow}</p>
       <h1>{hero.headline}</h1>
+      <ContactLinks />
       <p class="lede">{hero.lede}</p>
-      <a class="resume-link" href={site.resumePdf} download={resumeDownloadName}>{hero.resumeLabel}</a>
     </div>
   </section>
 
@@ -205,21 +203,6 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
     <p class="section-intro">{contactSection.intro}</p>
     <p class="prose">{contactSection.roleInterests}</p>
     <p class="prose">{contactSection.availability}</p>
-    <ul class="contact-list">
-      <li>
-        <a href={site.linkedin} target="_blank" rel="noreferrer">LinkedIn</a>
-      </li>
-      <li>
-        <a href={site.github} target="_blank" rel="noreferrer">GitHub</a>
-      </li>
-      <li>
-        <a href={`mailto:${site.email}`}>{site.email}</a>
-      </li>
-      <li>
-        <a href={site.resumePdf} download={resumeDownloadName}>Resume (PDF)</a>
-      </li>
-      <li><a href="/resume.txt">Resume (text)</a></li>
-      <li><a href="/resume.md">Resume (Markdown)</a></li>
-    </ul>
+    <ContactLinks />
   </section>
 </BaseLayout>
