@@ -74,7 +74,7 @@ change, update this file first, then reconcile `scripts/resume-content.mjs`.
 
 ### Career lanes (site career map, 2003–2026)
 - Consulting: 2003–2006, 2009–2016, 2019–2021
-- Leadership: 2006–2012, 2019–2021, 2024–2026
+- Leadership and mentoring: continuous from 2006 to the present, beginning in distribution operations and continuing through consulting and engineering.
 - Test architecture: 2009–2026
 - Build & Release / platform: 2016–2019, 2021–2026
 

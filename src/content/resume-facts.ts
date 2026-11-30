@@ -21,6 +21,7 @@ export const resumeFacts = {
   summary: [
     `Hands-on software development engineer in test (SDET IV) and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I mentor engineers and own full-stack products from understanding user and business needs through delivery and production support. My AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
     engineeringApproach,
+    `Leadership and mentoring since ${site.leadershipSince} across distribution operations, consulting, and engineering.`,
   ],
   availability:
     'Open to full-time onsite or hybrid roles in Lawrence, Topeka, and greater Kansas City, and full-time, fully remote roles throughout the US. Occasional business travel is welcome.',

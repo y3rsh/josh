@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'SDET IV and hands-on technical lead with 25 years across engineering, consulting, and operations. I build and verify products from user needs through production. Open to Staff Software Developer in Test (SDET) and Staff Developer Experience roles, staff and principal engineering, technical leadership, applied AI, technical product ownership and management, and hands-on product engineering. I value time with customers and teammates and welcome occasional travel.',
+    'SDET IV and hands-on technical lead with 25 years across engineering, consulting, and operations. Leadership and mentoring since 2006. I build and verify products from user needs through production. Open to Staff Software Developer in Test (SDET) and Staff Developer Experience roles, staff and principal engineering, technical leadership, applied AI, technical product ownership and management, and hands-on product engineering. I value time with customers and teammates and welcome occasional travel.',
   skills: [
     {
       group: 'Quality & Reliability',
