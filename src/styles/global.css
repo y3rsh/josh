@@ -111,12 +111,28 @@ main {
 
 .hero {
   display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: start;
   gap: 1.25rem;
   padding: 2.5rem;
   border: 1px solid var(--border);
   border-radius: calc(var(--radius) * 1.25);
   background: color-mix(in srgb, var(--bg-elevated) 88%, transparent);
   box-shadow: var(--shadow);
+}
+
+.hero-copy {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.hero-portrait {
+  grid-column: 2;
+  grid-row: 1;
+  width: clamp(8rem, 19vw, 13rem);
+  height: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
 }
 
 .eyebrow {
@@ -539,7 +555,11 @@ a:focus-visible {
     flex-direction: column;
   }
   .hero {
+    grid-template-columns: minmax(0, 1fr);
     padding: 1.5rem;
+  }
+  .hero-portrait {
+    grid-column: 1;
   }
   main {
     padding-top: 1.5rem;

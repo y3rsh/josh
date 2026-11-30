@@ -14,6 +14,7 @@ export const site = {
   email: 'yersh13@gmail.com',
   github: 'https://github.com/y3rsh',
   linkedin: 'https://www.linkedin.com/in/joshmcvey',
+  portrait: '/josh-mcvey.webp',
   resumePdf: '/resume.pdf',
 } as const;
 

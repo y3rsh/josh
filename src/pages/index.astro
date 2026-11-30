@@ -27,10 +27,13 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
 
 <BaseLayout>
   <section class="hero" id="top">
-    <p class="eyebrow">{hero.eyebrow}</p>
-    <h1>{hero.headline}</h1>
-    <p class="lede">{hero.lede}</p>
-    <a class="resume-link" href={site.resumePdf} download={resumeDownloadName}>{hero.resumeLabel}</a>
+    <img class="hero-portrait" src={site.portrait} alt={site.name} width="400" height="400" />
+    <div class="hero-copy">
+      <p class="eyebrow">{hero.eyebrow}</p>
+      <h1>{hero.headline}</h1>
+      <p class="lede">{hero.lede}</p>
+      <a class="resume-link" href={site.resumePdf} download={resumeDownloadName}>{hero.resumeLabel}</a>
+    </div>
   </section>
 
   <section class="section" id="good-at" aria-labelledby="good-at-title">
