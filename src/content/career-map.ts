@@ -24,10 +24,7 @@ export const careerMap = {
       id: 'test-architect',
       label: 'Quality & test automation',
       color: '#14b8a6',
-      spans: [
-        { start: 2009, end: 2021 },
-        { start: 2021, end: null },
-      ],
+      spans: [{ start: 2009, end: null }],
     },
     {
       id: 'build-release',
