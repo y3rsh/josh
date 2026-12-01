@@ -4,7 +4,7 @@ import { resumeFacts } from './resume-facts';
 export const careerMap = {
   title: site.professionalExperience,
   intro:
-    'Distribution operations and consulting shaped how I lead teams and work with customers. Software engineering, quality, and delivery often overlapped in the same job. Applied AI builds on those foundations. My work on Protocol Library and internal release tooling shows how product ownership overlaps with hands-on engineering and production support.',
+    'Distribution operations and consulting shaped how I lead teams and work with customers. Software engineering, quality, and delivery often overlapped in the same job. The internal applications lane highlights reporting and dashboards at Standard Beverage and release tooling at Opentrons Robotics. Applied AI builds on the same work of understanding workflows, engineering reliable systems, and supporting them in production.',
   startYear: 2000,
   endYear: new Date().getFullYear(),
   lanes: [
@@ -48,6 +48,15 @@ export const careerMap = {
       label: 'Applied AI & agents',
       color: '#a855f7',
       spans: [{ start: resumeFacts.agenticAiSince, end: null }],
+    },
+    {
+      id: 'internal-applications',
+      label: 'Internal applications & tools',
+      color: '#4d7c0f',
+      spans: [
+        { start: 2009, end: 2009 },
+        { start: 2024, end: null },
+      ],
     },
     {
       id: 'distribution',

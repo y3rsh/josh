@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'SDET IV and hands-on technical lead with 25 years across engineering, consulting, and operations. Leadership and mentoring since 2006. I build and verify products from user needs through production. Open to Staff Software Developer in Test (SDET) and Staff Developer Experience roles, staff and principal engineering, technical leadership, applied AI, technical product ownership and management, and hands-on product engineering. I value time with customers and teammates and welcome occasional travel.',
+    'SDET IV and hands-on technical lead with 25 years across engineering, consulting, and operations. Leadership and mentoring since 2006. I own full-stack products and internal tools from discovery through production. Open to Staff SDET and Staff Developer Experience roles, Staff or Principal engineering, technical product ownership, applied AI, and business systems engineering. I want to help businesses build internal applications, automate workflows, and adopt AI. Open to being the first dedicated software engineer.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -32,7 +32,7 @@ export const resume = {
     {
       group: 'Software & Integration',
       items:
-        'Python, TypeScript, JavaScript, Java, C#, Groovy; REST, GraphQL, OAuth/OIDC, PostgreSQL, Node, FastAPI, uv; typed robot SDKs and full-stack applications',
+        'Full-stack and internal applications, systems integration, REST, GraphQL, OAuth/OIDC, PostgreSQL, Node, FastAPI, uv, typed robot SDKs, Python, TypeScript, JavaScript, Java, C#, Groovy',
     },
     {
       group: 'Platform & Delivery',
@@ -45,9 +45,9 @@ export const resume = {
         'LLM tool orchestration, Anthropic APIs, AI evaluations, retrieval-augmented generation (RAG), Amazon Bedrock, agent skills and release tooling; code review and mentoring',
     },
     {
-      group: 'Product Practice',
+      group: 'Product & Operations',
       items:
-        'User workflows and business requirements, prioritization, acceptance criteria, feasibility and tradeoff analysis, evaluation-driven iteration, developer tooling adoption',
+        'Workflow discovery, business requirements, process improvement, dashboards and reporting, prioritization, acceptance criteria, feasibility, evaluation, and tooling adoption',
     },
     {
       group: 'AI Coding Tools',
@@ -64,7 +64,7 @@ export const resume = {
         'Promoted from Software Development Engineer in Test III (SDET III) in February 2024. Build & Release Manager functional leadership assignment since February 2024.',
         'Manage one direct report (since 2025). Establish quality practices and mentor SDETs and QA engineers across the robot software stack. Built test frameworks that shortened robot software release cycles.',
         'Architect hardware-in-the-loop, pytest, Playwright, and Applitools verification across on-robot systems, desktop applications, APIs, and packaged JavaScript.',
-        'Own CI/CD for two robot operating systems and the application suite. Secured AWS deployments and publishing for four npm packages with short-lived OIDC credentials. Built agentic tooling so more engineers can run releases.',
+        'Own CI/CD for two robot operating systems and the application suite. Built agentic release tooling and helped engineers adopt it. Secured AWS deployments and publishing for four npm packages with short-lived OIDC credentials.',
         'Proposed and architected AWS build system changes my team and I implemented. Saved $60,000 in 2026, with projected annual savings of $100,000. Led AWS operations reporting improvements.',
         'Own Protocol Library as its full-stack developer, prioritizing improvements based on user and business needs, building features, and operating it in production. Build and operate Opentrons Accounts with Datadog monitoring.',
         'Own OAuth/OIDC authentication and authorization across web products. Built asynchronous protocol analysis and simulation services.',
@@ -77,7 +77,7 @@ export const resume = {
       title: 'Test Automation Architect, Continuous Testing Practice',
       period: 'Aug 2019 – Jun 2021',
       bullets: [
-        'Practice architect for continuous testing across client engagements.',
+        'Practice architect for continuous testing. Adapted automation to client workflows and delivery systems.',
         'Led pytest feature automation for a gaming-engine team of 10 (Python) and browser UAT in Azure DevOps for an energy-sector website team of 5 (JavaScript/TypeScript).',
       ],
     },
@@ -98,7 +98,7 @@ export const resume = {
       title: 'Test Architect · Lead Automation Engineer · Automation Test Lead / Manager',
       period: '2009–2012; 2013–2016',
       bullets: [
-        'Hands-on QA strategy and automation consulting on long-term client engagements.',
+        'Delivered QA strategy and automation within existing systems on long-term client engagements.',
         'Built frameworks for web, APIs, ETL, mobile, and desktop; BDD/TDD with Cucumber-JVM, JUnit, TestNG, NUnit, and MSTest.',
         'Performance testing with LoadRunner and JMeter; mentored engineers on automation and testing.',
       ],
@@ -110,7 +110,7 @@ export const resume = {
       period: '2003 – 2013',
       bullets: [
         'Epiq Systems (2012–2013): C# unit-test and coded-UI automation for web and desktop applications.',
-        'Standard Beverage (2009): ASP.NET/VB.NET applications, operations dashboards, and DB2 / SQL Server database design.',
+        'Standard Beverage (2009): Worked with departments on internal ASP.NET/VB.NET apps and reporting. Built an operations dashboard with drilldowns and designed DB2 and SQL Server databases.',
         'Independent IT: nonprofit websites, networks, databases, AV implementation, and end-user training.',
       ],
     },
@@ -118,7 +118,7 @@ export const resume = {
   operationsSummary:
     'About six years in warehouse and distribution operations, including three in operational leadership at Target.',
   operations: [
-    'Target Distribution Center | Group Leader | April 2006 to April 2009. Managed hiring, coaching, and performance in a Topeka facility with more than 500 associates. Led the team from last to first in the department on adjusted productivity and quality.',
+    'Target Distribution Center | Group Leader | April 2006 to April 2009. Led frontline teams in a Topeka facility with more than 500 associates. Managed hiring, coaching, and payroll against plan. Rolled out inventory process changes and led the team from last to first in the department on adjusted productivity and quality.',
     'Food Service Warehouse | Warehouse operations | 2000 to 2003. Selected orders and loaded trucks.',
   ],
   community:
@@ -131,6 +131,6 @@ export const resume = {
     },
   ],
   professionalDevelopment:
-    'Applied AI and agentic experience since 2023. DataCamp AI engineering coursework in progress. Exploring AI-assisted discovery, prototyping, and validation, including tests as data and using production feedback to guide iteration. Interested in comparing quality, delivery time, and cost. I follow The Pragmatic Engineer and Simon Willison’s Weblog and listen to Python Bytes and We Can Do Hard Things.',
+    'Applied AI and agentic experience since 2023. DataCamp AI engineering coursework in progress. Develop reusable agent skills, instructions, and tools. Explore tests as data and production feedback to validate AI-assisted changes and measure quality, delivery time, and cost. I follow The Pragmatic Engineer and Simon Willison’s Weblog and listen to Python Bytes and We Can Do Hard Things.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };

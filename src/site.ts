@@ -11,7 +11,7 @@ export const site = {
   professionalExperience,
   leadershipSince,
   employer,
-  description: `SDET IV and technical lead at ${employer} with ${professionalExperience}. Leadership and mentoring since ${leadershipSince}. Open to Staff Software Developer in Test and Staff Developer Experience roles, technical product ownership, full-stack engineering, and applied AI.`,
+  description: `SDET IV and technical lead at ${employer}. Full-stack engineering, quality, DevOps, and product ownership. Interested in internal applications, business process automation, and practical AI adoption.`,
   url: 'https://joshmcvey.com',
   email: 'yersh13@gmail.com',
   github: 'https://github.com/y3rsh',

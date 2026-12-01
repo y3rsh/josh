@@ -2,7 +2,7 @@ import { site } from '../site';
 
 const ciCdInfrastructureSince = 2013;
 const engineeringApproach =
-  'I take a whole-system approach to engineering, starting with a deep understanding of what the business needs and how people actually use the software. I draw on years of building, testing, and running software to find creative ways to work with AI agents, verify their work, and turn signals from tests and production into feedback that helps us improve what we build.';
+  'I start by talking with the people who do the work and understanding what the business needs. I use that context to choose a solution, then build, test, and run it. I use feedback from users, tests, and production to see whether it made the work easier.';
 
 /** Structured resume facts for machine-readable exports (resume.txt, llms.txt). */
 export const resumeFacts = {
@@ -19,7 +19,7 @@ export const resumeFacts = {
   headline: site.professionalHeadline,
   engineeringApproach,
   summary: [
-    `Hands-on software development engineer in test (SDET IV) and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I mentor engineers and own full-stack products from understanding user and business needs through delivery and production support. My AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
+    `Hands-on software development engineer in test (SDET IV) and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I own full-stack products and internal tools from discovery through production support. My applied AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
     engineeringApproach,
     `Leadership and mentoring since ${site.leadershipSince} across distribution operations, consulting, and engineering.`,
   ],
@@ -28,15 +28,22 @@ export const resumeFacts = {
   workStyle:
     'I enjoy meeting customers and teammates face to face to understand their needs, solve problems together, and build relationships.',
   roleInterests:
-    'I’m equally interested in hands-on technical leadership, applied AI engineering, and technical product ownership. I especially value the autonomy to understand customer and business needs and carry a solution through design, implementation, validation, and delivery. I’m also open to dedicated technical product management and product ownership roles.',
+    'I’m interested in hands-on Staff or Principal engineering, applied AI, technical product ownership, and business systems engineering. I’m open to established or newly created roles where I can make decisions about what to build and own the result in production.',
+  businessTechnology: [
+    'I want to work directly with owners and operations teams to build custom internal applications and dashboards, connect existing systems and data, and automate repetitive work such as document processing and reporting. AI-assisted development gives smaller teams more room to build around workflows that rely on spreadsheets, manual handoffs, or costly SaaS. I choose tools based on what will improve the work and measure the result in time, cost, or service quality.',
+    'I’m open to being the first dedicated software engineer, joining a small technical team, or owning a portfolio of internal systems. I’m interested in small and midsize, family-owned, and regional businesses, including manufacturing, distribution, construction, engineering, healthcare, professional services, insurance, finance, agriculture, retail, and other service industries. I’m also open to nonprofits and other mission-driven organizations.',
+  ],
   targetRoles: [
     'Staff Software Developer in Test (SDET)',
     'Staff Developer Experience',
-    'Staff and principal software engineering and hands-on technical leadership',
+    'Staff and principal software engineering, software engineering generalist roles, and hands-on technical leadership',
     'Quality engineering, test architecture, staff-level product verification, and test infrastructure',
     'DevOps, CI/CD, build and release, platform engineering, and developer experience',
     'Applied AI engineering, agentic systems, AI applications, evaluations, reliability, and AI-enabled engineering workflows',
     'Technical Product Owner, Technical Product Manager, AI Product Manager, Product Engineer, AI Product Builder, and hybrid engineering and product ownership roles',
+    'Business Systems Engineering, internal tools and applications, systems integration, and business process automation',
+    'AI Solutions Engineering, intelligent automation, and AI enablement and adoption',
+    'Technology innovation and digital transformation roles focused on operational efficiency',
   ],
   skills: {
     product: [
@@ -46,6 +53,7 @@ export const resumeFacts = {
       'Feasibility and tradeoff analysis',
       'Evaluation-driven iteration',
       'Developer tooling adoption',
+      'Internal workflow discovery and process improvement',
     ],
     technicalPractice: [
       'Architecture',
@@ -71,6 +79,8 @@ export const resumeFacts = {
       'Typed robot SDKs',
       'OAuth/OIDC',
       'GraphQL',
+      'Systems integration across APIs, data, and identity',
+      'Internal applications, dashboards, and reporting',
       'Docker',
       'Kubernetes/OpenShift',
       'Helm',
@@ -144,7 +154,7 @@ export const resumeFacts = {
       end: '2021-06',
       location: 'Remote',
       highlights: [
-        'Led pytest automation for a gaming engine team of 10.',
+        'Adapted testing and automation to client workflows and delivery systems. Led pytest automation for a gaming engine team of 10.',
         'Led browser UAT in Azure DevOps for energy-sector .com testing with a team of 5.',
       ],
     },
@@ -180,19 +190,20 @@ export const resumeFacts = {
       location: 'Kansas / Nebraska / remote',
       highlights: [
         'C# and Selenium automation, QA leadership for enterprise web and ETL.',
+        'At Standard Beverage in 2009, worked with departments on reporting and internal web applications. Built an operations dashboard with drilldowns for executives and operations managers.',
         'Nonprofit web, AV, and database work as independent contractor.',
       ],
     },
   ],
   operationsSummary:
-    'About six years in warehouse and distribution operations, including three in management.',
+    'About six years in warehouse and distribution operations, including three years leading frontline teams at Target. That work gave me firsthand experience with staffing, payroll constraints, and the day-to-day needs of the people using operational systems.',
   operations: [
     {
       organization: 'Target Distribution Center',
       role: 'Group Leader',
       period: 'April 2006 to April 2009',
       description:
-        'Managed hiring, coaching, and performance in a Topeka distribution center with more than 500 associates. Led the team from last to first in the department on adjusted productivity and quality.',
+        'Managed hiring, coaching, and performance in a Topeka distribution center with more than 500 associates. Managed payroll against plan and rolled out inventory process changes. Led the team from last to first in the department on adjusted productivity and quality.',
     },
     {
       organization: 'Food Service Warehouse',

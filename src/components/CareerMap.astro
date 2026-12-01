@@ -17,7 +17,12 @@ function yearX(year: number): number {
 }
 
 function barWidth(start: number, end: number): number {
-  return Math.max(yearX(Math.min(end, endYear)) - yearX(start), 4);
+  const endBoundary = start === end ? end + 1 : end;
+  return Math.max(yearX(Math.min(endBoundary, endYear)) - yearX(start), 4);
+}
+
+function periodLabel(start: number, end: number | null): string {
+  return start === end ? String(start) : `${start} to ${end ?? 'present'}`;
 }
 
 const tickYears = Array.from(
@@ -31,7 +36,7 @@ if (tickYears[tickYears.length - 1] !== currentYear) {
 
 const timelineDescription = careerMap.lanes
   .map((lane) => {
-    const periods = lane.spans.map(({ start, end }) => `${start} to ${end ?? 'present'}`);
+    const periods = lane.spans.map(({ start, end }) => periodLabel(start, end));
     return `${lane.label}: ${periods.join(', ')}.`;
   })
   .join(' ');
@@ -103,7 +108,7 @@ const timelineDescription = careerMap.lanes
                   fill={lane.color}
                   class="career-map-bar"
                 >
-                  <title>{lane.label}: {segment.start} to {segment.end ?? 'present'}</title>
+                  <title>{lane.label}: {periodLabel(segment.start, segment.end)}</title>
                 </rect>
               ))}
             </g>

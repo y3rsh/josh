@@ -421,3 +421,37 @@ interests. His formal employment titles are recorded above.
   coursework, Josh is developing ways to use AI across discovery, requirements,
   prototyping, implementation, and validation so useful solutions reach
   production sooner.
+
+## December 1, 2026 business technology focus
+
+Josh wants to bring the same hands-on engineering, applied AI, technical
+leadership, and product ownership to business systems and internal software.
+He is interested in working directly with owners, leaders, and operations teams
+to understand frontline work, decide where software or AI can help, and own
+solutions from discovery through production support and improvement. Potential
+work includes custom applications and dashboards, systems and data integration,
+and automation for documents, reporting, and repetitive data processing. He
+wants to measure the results in terms of time, cost, and operational outcomes
+and build systems that stay secure, reliable, and maintainable. He sees
+AI-assisted development as a way for small teams to take on more of this work
+while applying sound engineering judgment.
+
+Josh is open to becoming a company's first dedicated software engineer,
+joining a small technical team, or independently owning a portfolio of internal
+systems. He is interested in newly created roles, including at organizations
+that have relied on spreadsheets, manual workflows, disconnected systems, or
+costly SaaS. Potential employers include small and midsize, family-owned, and
+regional businesses in manufacturing, distribution, construction, engineering,
+healthcare, professional and financial services, insurance, agriculture, retail,
+and other service industries, as well as nonprofits and mission-driven
+organizations. These are employment interests.
+
+Relevant experience includes leading frontline teams, managing payroll against
+plan, and rolling out inventory process changes at Target. In 2009, Josh
+consulted with departments at Standard Beverage and built internal applications,
+operational dashboards, and reporting tools. His Xpanxion and TEKsystems work
+involved delivering testing and automation within client systems. His current
+Opentrons Robotics work includes owning Protocol Library and web identity
+systems, improving AWS reporting, and helping engineers adopt internal release
+tools through his Build & Release Manager assignment, which began in 2024.
+The AWS savings figures and Opentrons AI v1 work remain documented above.

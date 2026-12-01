@@ -36,7 +36,7 @@ const doc = new PDFDocument({
     Subject: resume.title,
     CreationDate: generatedAt,
     Keywords:
-      'Software Engineering, Quality Engineering, Test Architecture, DevOps, CI/CD, Developer Experience, Platform Engineering, Applied AI, AI Evaluation, Technical Product Ownership, Product Engineering, Robotics Software, Python, TypeScript',
+      'Software Engineering, Quality Engineering, Test Architecture, DevOps, CI/CD, Developer Experience, Platform Engineering, Applied AI, AI Evaluation, Technical Product Ownership, Product Engineering, Business Systems Engineering, Internal Applications, Systems Integration, Business Process Automation, AI Adoption, Robotics Software, Python, TypeScript',
   },
 });
 const stream = createWriteStream(OUTPUT);

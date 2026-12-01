@@ -5,8 +5,8 @@ const opentrons = resumeFacts.experience[0];
 
 export const hero = {
   eyebrow: site.professionalHeadline,
-  headline: 'I build verification into software for the AI era.',
-  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I lead quality engineering for robot software, build AI applications, and own full-stack products from understanding user needs through running them in production. I want teams to be able to verify what they ship, with tests and production monitoring that give engineers and agents useful feedback.`,
+  headline: 'I build reliable software for the way teams work.',
+  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I lead quality engineering for robot software, build AI applications and internal tools, and own full-stack products from discovery through production. I want to bring that same approach to businesses looking to automate work, build their own tools, or put AI to practical use.`,
 } as const;
 
 export const facets = {
@@ -16,7 +16,7 @@ export const facets = {
     {
       id: 'product-purpose',
       heading: 'Product ownership & engineering',
-      body: 'I use customer workflows and business goals to clarify requirements, prioritize improvements, and decide how to validate them. Consulting and about six years in distribution operations, including three years leading a team at Target, taught me to account for how people work and the constraints they face.',
+      body: 'I use customer workflows and business goals to clarify requirements, prioritize improvements, and decide how to validate them. Consulting taught me to get up to speed in unfamiliar client systems. Leading frontline distribution teams taught me to consider staffing, budgets, and what it takes for a new process to stick.',
     },
     {
       id: 'stakeholders',
@@ -30,8 +30,8 @@ export const facets = {
     },
     {
       id: 'integration',
-      heading: 'Applications & integration',
-      body: 'Full-stack engineering, AI applications, cloud services, and OAuth/OIDC authentication. I build the Opentrons AI platform, robot-interaction tools, and the services that connect them. I connect the pieces, understand how they fail together, and stay involved after the code ships.',
+      heading: 'Internal applications & systems integration',
+      body: 'At Standard Beverage, I worked with departments to build internal web applications, reporting tools, and an operations dashboard. At Opentrons Robotics, I own Protocol Library and web authentication, and I’ve built services for protocol analysis and simulation.',
     },
     {
       id: 'robotics',
@@ -48,7 +48,7 @@ export const facets = {
 
 export const selectedWork = {
   title: 'Selected engineering work',
-  intro: 'Test infrastructure, release tooling, and applications I’ve built.',
+  intro: 'Applications, internal tools, and test infrastructure I’ve built and supported.',
   items: [
     {
       heading: 'Cloud applications & identity',
@@ -56,8 +56,8 @@ export const selectedWork = {
       link: { label: 'Explore Protocol Library', url: 'https://library.opentrons.com' },
     },
     {
-      heading: 'Test architecture & robot software delivery',
-      body: 'Robot software releases need feedback from hardware, desktop, and API tests. I built automated frameworks that shortened release cycles and own the pipelines for two robot operating systems and the application suite. I treat developers as customers of these systems. I prioritize improvements around their release pain points and help colleagues adopt agentic tooling that lets more of them run releases. AWS build changes I proposed and helped implement saved $60,000 in 2026, with projected annual savings of $100,000. I also led improvements to AWS operations reporting.',
+      heading: 'Internal tooling & robot software delivery',
+      body: 'I own the release pipelines for two robot operating systems and the application suite. I work with developers to find bottlenecks and help them adopt agentic tools so more of them can run releases. The test frameworks I built shortened release cycles. AWS build changes I proposed and helped implement saved $60,000 in 2026, with projected annual savings of $100,000. I also led improvements to AWS operations reporting.',
       link: {
         label: `Public ${opentrons.company} contributions`,
         url: '#opentrons-prs',
@@ -107,7 +107,7 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
       period: 'Aug 2019 to Jun 2021',
       accent: '#f59e0b',
       summary:
-        'Practice architect for continuous testing. Led pytest automation for a gaming engine team of ten and browser-based UAT in Azure DevOps for energy-sector .com work with a team of five.',
+        'Practice architect for continuous testing across client engagements. Adapted automation to each team’s delivery systems, leading pytest work for a gaming engine team of ten and browser-based UAT in Azure DevOps for an energy-sector website team of five.',
     },
     {
       company: 'Rackspace',
@@ -131,7 +131,7 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
       period: '2003 to 2013',
       accent: '#64748b',
       summary:
-        'Built C# test automation, developed applications and reporting tools for business operations, and implemented web and AV systems for nonprofits.',
+        'At Standard Beverage, I worked with departments to redesign reporting and build internal web applications, including a dashboard with drilldowns for operations managers. I also built C# test automation at Epiq Systems and implemented web, database, and AV systems for nonprofits as an independent contractor.',
     },
   ],
 };
@@ -140,7 +140,7 @@ export const aiSection = {
   title: 'Engineering with AI',
   intro: `I’ve worked with AI and agents since ${resumeFacts.agenticAiSince}. My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls.`,
   verification:
-    'As agents make code cheaper to write, I focus on specifying the behavior we want and giving agents clear constraints for how their code should fit the system. Acceptance tests, code review, and production telemetry help us see whether a change does what we intended. They also give agents concrete feedback to act on in the next pass.',
+    'AI helps experienced engineers take on more work with smaller teams. I build reusable agent skills, instructions, and tools around clear requirements and constraints. I use architecture and security review, acceptance tests, code review, and production telemetry to check that changes do what we intended and stay maintainable. Those checks also give agents feedback they can act on.',
   verificationReference: {
     context:
       'Anthropic’s Messages API migration to Rust is one example. The team compared the new implementation against the existing production API and turned observed differences into feedback Claude could act on.',
@@ -213,5 +213,6 @@ export const contactSection = {
   intro:
     'I’m based in Lawrence, Kansas. I’m open to roles such as Technical Product Owner, Technical Product Manager, AI Product Manager, Product Engineer, AI Product Builder, Staff Software Developer in Test (SDET), and Staff Developer Experience.',
   roleInterests: resumeFacts.roleInterests,
+  businessTechnology: resumeFacts.businessTechnology,
   availability: `${resumeFacts.availability} ${resumeFacts.workStyle}`,
 } as const;
