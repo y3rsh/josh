@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'SDET IV and hands-on technical lead with 25 years across engineering, consulting, and operations. Leadership and mentoring since 2006. I own full-stack products and internal tools from discovery through production. Open to Staff SDET and Staff Developer Experience roles, Staff or Principal engineering, technical product ownership, applied AI, and business systems engineering. I want to help businesses build internal applications, automate workflows, and adopt AI. Open to being the first dedicated software engineer.',
+    'Hands-on software engineer and technical lead (SDET IV) with 25 years across engineering, consulting, and operations. Leadership and mentoring since 2006. I own full-stack products and internal tools from discovery through production and bring experience in software quality, infrastructure, developer experience, and applied AI. I’m open to established and emerging roles where I can work closely with the people who use what I build and own the outcome.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -131,6 +131,6 @@ export const resume = {
     },
   ],
   professionalDevelopment:
-    'Applied AI and agentic experience since 2023. DataCamp AI engineering coursework in progress. Develop reusable agent skills, instructions, and tools. Explore tests as data and production feedback to validate AI-assisted changes and measure quality, delivery time, and cost. I follow The Pragmatic Engineer and Simon Willison’s Weblog and listen to Python Bytes and We Can Do Hard Things.',
+    'Applied AI and agentic experience since 2023. I’m interested in how AI-assisted development expands what experienced engineers and small teams can build. DataCamp AI engineering coursework in progress. I develop reusable agent skills, instructions, and tools, and explore tests as data and production feedback to validate changes and measure quality, delivery time, and cost. I follow The Pragmatic Engineer and Simon Willison’s Weblog and listen to Python Bytes and We Can Do Hard Things.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };

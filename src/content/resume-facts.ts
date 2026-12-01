@@ -19,7 +19,7 @@ export const resumeFacts = {
   headline: site.professionalHeadline,
   engineeringApproach,
   summary: [
-    `Hands-on software development engineer in test (SDET IV) and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I own full-stack products and internal tools from discovery through production support. My applied AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
+    `Hands-on software engineer and technical lead (SDET IV) with ${site.professionalExperience} across engineering, consulting, and operations. I own full-stack products and internal tools from discovery through production support. My applied AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
     engineeringApproach,
     `Leadership and mentoring since ${site.leadershipSince} across distribution operations, consulting, and engineering.`,
   ],
@@ -28,23 +28,7 @@ export const resumeFacts = {
   workStyle:
     'I enjoy meeting customers and teammates face to face to understand their needs, solve problems together, and build relationships.',
   roleInterests:
-    'I’m interested in hands-on Staff or Principal engineering, applied AI, technical product ownership, and business systems engineering. I’m open to established or newly created roles where I can make decisions about what to build and own the result in production.',
-  businessTechnology: [
-    'I want to work directly with owners and operations teams to build custom internal applications and dashboards, connect existing systems and data, and automate repetitive work such as document processing and reporting. AI-assisted development gives smaller teams more room to build around workflows that rely on spreadsheets, manual handoffs, or costly SaaS. I choose tools based on what will improve the work and measure the result in time, cost, or service quality.',
-    'I’m open to being the first dedicated software engineer, joining a small technical team, or owning a portfolio of internal systems. I’m interested in small and midsize, family-owned, and regional businesses, including manufacturing, distribution, construction, engineering, healthcare, professional services, insurance, finance, agriculture, retail, and other service industries. I’m also open to nonprofits and other mission-driven organizations.',
-  ],
-  targetRoles: [
-    'Staff Software Developer in Test (SDET)',
-    'Staff Developer Experience',
-    'Staff and principal software engineering, software engineering generalist roles, and hands-on technical leadership',
-    'Quality engineering, test architecture, staff-level product verification, and test infrastructure',
-    'DevOps, CI/CD, build and release, platform engineering, and developer experience',
-    'Applied AI engineering, agentic systems, AI applications, evaluations, reliability, and AI-enabled engineering workflows',
-    'Technical Product Owner, Technical Product Manager, AI Product Manager, Product Engineer, AI Product Builder, and hybrid engineering and product ownership roles',
-    'Business Systems Engineering, internal tools and applications, systems integration, and business process automation',
-    'AI Solutions Engineering, intelligent automation, and AI enablement and adoption',
-    'Technology innovation and digital transformation roles focused on operational efficiency',
-  ],
+    'I’m open to established and emerging roles at organizations of different sizes and levels of technical maturity. I’m drawn to hands-on technical leadership, including staff and principal work, along with software engineering and quality, developer experience, platform engineering, applied AI, and technical product ownership. The work, the people, and the autonomy to solve a problem that matters carry more weight for me than the title or industry.',
   skills: {
     product: [
       'User workflows and business requirements',

@@ -375,32 +375,28 @@ Josh has served as Treasurer and Board Member of the Lawrence Trail Hawks since
 2016, providing volunteer financial stewardship and governance for the local
 nonprofit trail running organization.
 
-Current search preferences supersede those above. Josh is open to full-time
-onsite or hybrid roles in Lawrence, Topeka, and greater Kansas City, plus
-full-time, fully remote US roles. Occasional business travel is welcome. Josh
-enjoys working face to face with customers and teammates to understand their
-needs, solve problems together, and build working relationships.
+Josh is open to full-time onsite or hybrid roles in Lawrence, Topeka, and
+greater Kansas City, plus full-time, fully remote US roles. Occasional business
+travel is welcome. Josh enjoys working face to face with customers and teammates
+to understand their needs, solve problems together, and build working
+relationships.
 Travel-intensive and field deployment positions are outside his search.
-Josh targets staff and principal engineering and hands-on technical leadership.
-For software testing and developer experience, he is targeting Staff Software
-Developer in Test (SDET) and Staff Developer Experience roles.
-Josh is open to emerging job titles, especially hands-on product engineering,
-developer experience, and staff-level product verification. He is interested
-in helping teams build software factories where engineers guide agents with
-acceptance criteria, tests, and production feedback, and review the evidence
-before shipping changes.
+Josh is open to established and emerging roles at organizations of different
+sizes and levels of technical maturity. He is interested in hands-on technical
+leadership, including staff and principal work, along with software engineering
+and quality, developer experience, platform engineering, applied AI, and
+technical product ownership. The work, the people, and the autonomy to solve a
+meaningful problem matter more to him than the job title or industry.
+
+Josh is interested in how AI-assisted development expands what an experienced
+engineer can take on. Engineers can draw on architecture, quality, infrastructure,
+product development, and operations to solve problems with fewer resources. He
+sees opportunities in established engineering teams and in businesses that
+have had limited access to custom software. He is interested in how acceptance
+criteria, tests, and production feedback help engineers guide agents and review
+the evidence before shipping changes.
 
 ## Product ownership and hands-on product building
-
-Josh gives equal weight to software engineering and technical leadership
-(including quality architecture, DevOps, platform engineering, and developer
-experience), applied AI engineering, and technical product ownership and product
-engineering. He is open to Technical Product Owner, Technical Product Manager,
-AI Product Manager, Product Engineer, AI Product Builder, and hybrid roles.
-He particularly values the autonomy to understand a customer or business
-problem and design, build, validate, and deliver a solution. He is also open to
-dedicated technical product management and ownership roles. These are career
-interests. His formal employment titles are recorded above.
 
 - Protocol Library: as its full-stack owner, Josh understands user and business
   needs, prioritizes improvements, chooses technical approaches, implements
@@ -422,34 +418,12 @@ interests. His formal employment titles are recorded above.
   prototyping, implementation, and validation so useful solutions reach
   production sooner.
 
-## December 1, 2026 business technology focus
+## Operations, consulting, and internal tools
 
-Josh wants to bring the same hands-on engineering, applied AI, technical
-leadership, and product ownership to business systems and internal software.
-He is interested in working directly with owners, leaders, and operations teams
-to understand frontline work, decide where software or AI can help, and own
-solutions from discovery through production support and improvement. Potential
-work includes custom applications and dashboards, systems and data integration,
-and automation for documents, reporting, and repetitive data processing. He
-wants to measure the results in terms of time, cost, and operational outcomes
-and build systems that stay secure, reliable, and maintainable. He sees
-AI-assisted development as a way for small teams to take on more of this work
-while applying sound engineering judgment.
-
-Josh is open to becoming a company's first dedicated software engineer,
-joining a small technical team, or independently owning a portfolio of internal
-systems. He is interested in newly created roles, including at organizations
-that have relied on spreadsheets, manual workflows, disconnected systems, or
-costly SaaS. Potential employers include small and midsize, family-owned, and
-regional businesses in manufacturing, distribution, construction, engineering,
-healthcare, professional and financial services, insurance, agriculture, retail,
-and other service industries, as well as nonprofits and mission-driven
-organizations. These are employment interests.
-
-Relevant experience includes leading frontline teams, managing payroll against
-plan, and rolling out inventory process changes at Target. In 2009, Josh
-consulted with departments at Standard Beverage and built internal applications,
-operational dashboards, and reporting tools. His Xpanxion and TEKsystems work
+Josh led frontline teams, managed payroll against plan, and rolled out inventory
+process changes at Target. In 2009, he consulted with departments at Standard
+Beverage and built internal applications, operational dashboards, and reporting
+tools. His Xpanxion and TEKsystems work
 involved delivering testing and automation within client systems. His current
 Opentrons Robotics work includes owning Protocol Library and web identity
 systems, improving AWS reporting, and helping engineers adopt internal release

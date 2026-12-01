@@ -82,11 +82,7 @@ export function buildResumeMarkdown(): string {
     section('Contact', contact),
     section('Headline', resumeFacts.headline),
     section('Summary', bulletList(resumeFacts.summary)),
-    section(
-      'Target roles',
-      `${resumeFacts.roleInterests}\n\n${bulletList(resumeFacts.targetRoles)}`,
-    ),
-    section('Business technology interests', resumeFacts.businessTechnology.join('\n\n')),
+    section('Career interests', resumeFacts.roleInterests),
     section('Availability', `${resumeFacts.availability}\n\n${resumeFacts.workStyle}`),
     section('Skills', skills),
     section('Experience', experience),
@@ -112,6 +108,7 @@ export function buildResumeMarkdown(): string {
     section(
       'Current learning and engineering interests',
       [
+        aiSection.perspective,
         aiSection.verification,
         `${aiSection.verificationReference.context} [${aiSection.verificationReference.label}](${aiSection.verificationReference.url})`,
         ...aiSection.learning,
@@ -152,8 +149,6 @@ export function buildLlmsTxt(): string {
     `> ${resumeFacts.summary.join(' ')}`,
     '',
     resumeFacts.roleInterests,
-    '',
-    resumeFacts.businessTechnology.join('\n\n'),
     '',
     resumeFacts.availability,
     '',

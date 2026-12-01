@@ -169,6 +169,7 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
   <section class="section" id="ai" aria-labelledby="ai-title">
     <h2 id="ai-title">{aiSection.title}</h2>
     <p class="prose">{aiSection.intro}</p>
+    <p class="prose">{aiSection.perspective}</p>
     <p class="prose">
       {aiSection.verification}
     </p>
@@ -201,8 +202,6 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
   <section class="section contact-section" id="contact" aria-labelledby="contact-title">
     <h2 id="contact-title">{contactSection.title}</h2>
     <p class="section-intro">{contactSection.intro}</p>
-    <p class="prose">{contactSection.roleInterests}</p>
-    {contactSection.businessTechnology.map((paragraph) => <p class="prose">{paragraph}</p>)}
     <p class="prose">{contactSection.availability}</p>
     <ContactLinks />
   </section>

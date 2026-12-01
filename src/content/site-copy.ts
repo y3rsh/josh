@@ -6,7 +6,7 @@ const opentrons = resumeFacts.experience[0];
 export const hero = {
   eyebrow: site.professionalHeadline,
   headline: 'I build reliable software for the way teams work.',
-  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I lead quality engineering for robot software, build AI applications and internal tools, and own full-stack products from discovery through production. I want to bring that same approach to businesses looking to automate work, build their own tools, or put AI to practical use.`,
+  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I lead quality engineering for robot software, build AI applications and internal tools, and own full-stack products from discovery through production.`,
 } as const;
 
 export const facets = {
@@ -139,8 +139,10 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
 export const aiSection = {
   title: 'Engineering with AI',
   intro: `I’ve worked with AI and agents since ${resumeFacts.agenticAiSince}. My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls.`,
+  perspective:
+    'I’m excited about what AI-assisted development makes possible for engineers who’ve worked across architecture, quality, infrastructure, product, and operations. As building software takes less time and fewer resources, one engineer or a small team can tackle problems that used to be out of reach. That opens up possibilities for established engineering teams and for businesses that haven’t had the resources to build their own software.',
   verification:
-    'AI helps experienced engineers take on more work with smaller teams. I build reusable agent skills, instructions, and tools around clear requirements and constraints. I use architecture and security review, acceptance tests, code review, and production telemetry to check that changes do what we intended and stay maintainable. Those checks also give agents feedback they can act on.',
+    'I build reusable agent skills, instructions, and tools around clear requirements and constraints. I use architecture and security review, acceptance tests, code review, and production telemetry to check that changes do what we intended and stay maintainable. Those checks also give agents feedback they can act on.',
   verificationReference: {
     context:
       'Anthropic’s Messages API migration to Rust is one example. The team compared the new implementation against the existing production API and turned observed differences into feedback Claude could act on.',
@@ -210,9 +212,6 @@ export const readingAndListening = {
 
 export const contactSection = {
   title: 'Let’s talk',
-  intro:
-    'I’m based in Lawrence, Kansas. I’m open to roles such as Technical Product Owner, Technical Product Manager, AI Product Manager, Product Engineer, AI Product Builder, Staff Software Developer in Test (SDET), and Staff Developer Experience.',
-  roleInterests: resumeFacts.roleInterests,
-  businessTechnology: resumeFacts.businessTechnology,
+  intro: resumeFacts.roleInterests,
   availability: `${resumeFacts.availability} ${resumeFacts.workStyle}`,
 } as const;
