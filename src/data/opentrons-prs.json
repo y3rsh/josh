@@ -1,14 +1,32 @@
 {
-  "syncedAt": "2026-11-30T21:23:25.260Z",
+  "syncedAt": "2026-12-02T05:45:09.446Z",
   "author": "y3rsh",
   "org": "Opentrons",
   "summary": {
-    "total": 415,
+    "total": 417,
     "repoCount": 12,
-    "merged": 338,
+    "merged": 340,
     "open": 2
   },
   "recent": [
+    {
+      "title": "Upgrade CI actions, uv, zizmor, and Python dependencies",
+      "url": "https://github.com/Opentrons/protocol-evaluation/pull/12",
+      "repo": "protocol-evaluation",
+      "number": 12,
+      "state": "merged",
+      "createdAt": "2026-12-01T20:58:25Z",
+      "updatedAt": "2026-12-01T21:05:25Z"
+    },
+    {
+      "title": "Fix NumPy conflicts in venv installs and add 9.x/10.x environments",
+      "url": "https://github.com/Opentrons/protocol-evaluation/pull/11",
+      "repo": "protocol-evaluation",
+      "number": 11,
+      "state": "merged",
+      "createdAt": "2026-12-01T20:51:51Z",
+      "updatedAt": "2026-12-01T20:54:26Z"
+    },
     {
       "title": "Feat/k4 protocol designer allowlist",
       "url": "https://github.com/Opentrons/knowledge/pull/1",
@@ -80,24 +98,6 @@
       "state": "merged",
       "createdAt": "2026-09-29T19:18:12Z",
       "updatedAt": "2026-09-30T18:31:50Z"
-    },
-    {
-      "title": "AUTH-3433: Golden Studio harness POC (informational, do not merge)",
-      "url": "https://github.com/Opentrons/opentrons/pull/22535",
-      "repo": "opentrons",
-      "number": 22535,
-      "state": "open",
-      "createdAt": "2026-09-25T14:59:05Z",
-      "updatedAt": "2026-10-15T21:05:58Z"
-    },
-    {
-      "title": "fix(ai-server): AUTH-3347 Sonnet 5 tool loop and prompt modernization",
-      "url": "https://github.com/Opentrons/opentrons/pull/22474",
-      "repo": "opentrons",
-      "number": 22474,
-      "state": "merged",
-      "createdAt": "2026-09-15T16:43:22Z",
-      "updatedAt": "2026-09-16T15:01:13Z"
     }
   ]
 }
