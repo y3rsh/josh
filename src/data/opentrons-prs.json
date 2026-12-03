@@ -1,14 +1,23 @@
 {
-  "syncedAt": "2026-12-02T05:45:09.446Z",
+  "syncedAt": "2026-12-03T10:12:29.151Z",
   "author": "y3rsh",
   "org": "Opentrons",
   "summary": {
-    "total": 417,
+    "total": 418,
     "repoCount": 12,
-    "merged": 340,
+    "merged": 341,
     "open": 2
   },
   "recent": [
+    {
+      "title": "fix(ai-server): read WANDB_API_KEY from settings and skip weave init when unset",
+      "url": "https://github.com/Opentrons/opentrons/pull/22868",
+      "repo": "opentrons",
+      "number": 22868,
+      "state": "merged",
+      "createdAt": "2026-12-02T16:24:14Z",
+      "updatedAt": "2026-12-02T16:44:13Z"
+    },
     {
       "title": "Upgrade CI actions, uv, zizmor, and Python dependencies",
       "url": "https://github.com/Opentrons/protocol-evaluation/pull/12",
@@ -89,15 +98,6 @@
       "state": "merged",
       "createdAt": "2026-09-29T19:25:09Z",
       "updatedAt": "2026-09-30T18:56:33Z"
-    },
-    {
-      "title": "fix(ai-server): remove unauthenticated /api/timeout (AUTH-3446)",
-      "url": "https://github.com/Opentrons/opentrons/pull/22556",
-      "repo": "opentrons",
-      "number": 22556,
-      "state": "merged",
-      "createdAt": "2026-09-29T19:18:12Z",
-      "updatedAt": "2026-09-30T18:31:50Z"
     }
   ]
 }
