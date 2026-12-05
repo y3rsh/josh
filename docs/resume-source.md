@@ -25,20 +25,20 @@ change, update this file first, then reconcile `scripts/resume-content.mjs`.
 - Website: https://joshmcvey.com
 
 ### Positioning (site)
-- Eyebrow: Build & Release Manager · Lead SDET · Full Stack · Platform · AI-augmented delivery
-- Headline (facts): Lead SDET, Build & Release manager, and process operator. 20+ years across QA strategy, test automation architecture, SDET, platform engineering, and software delivery.
+- Professional headline: Software Engineer & Technical Lead | Applied AI, Automation & Quality
+- Josh builds full-stack software, automates workflows, improves processes, and brings deep testing, quality engineering, and validation experience to that work. His formal Opentrons Robotics title remains SDET IV.
 
 ### Summary (site)
-- Lead SDET at Opentrons. Not the deepest expert in any single stack — the person who reads the situation, finds creative paths when resources are lean, and improves how the work gets done between idea and production.
+- Hands-on software engineer and technical lead at Opentrons Robotics. Builds full-stack products, AI applications, and delivery tooling, and leads quality engineering for robot software.
 - Improves CI/CD, release cadence, test strategy, and cross-team coordination by leveraging relationships and understanding the motivations and incentives underneath them.
 - Manages Build & Release for two robot OSes and the full Opentrons application suite while cutting versions, tags, and deployments alongside the team.
 - Owns Protocol Library, Opentrons Accounts, and authentication/authorization across web products; full-stack contributor on Opentrons AI.
 - Early adopter of AI tools — daily user, writes Cursor skills, project rules, and workflows that make AI operational for the team.
 
 ### Target roles (site)
-- Lead SDET and platform engineering
-- Build & Release management and Developer Experience
-- Consulting and trusted-advisor engagements for process repair
+- Hands-on software engineering and technical leadership, including staff and principal roles
+- Applied AI and responsible adoption of AI tools, including human-in-the-loop validation
+- Software quality, developer experience, platform engineering, and technical product ownership
 
 ### Good fit (site)
 - Process improvement across release pipelines, test strategy, and cross-team handoffs
@@ -318,8 +318,8 @@ and [podcast](https://newsletter.pragmaticengineer.com/podcast) and reads
 [Python Bytes](https://pythonbytes.fm/), and
 [We Can Do Hard Things](https://wecandohardthingspodcast.com/).
 
-Josh uses **SDET IV | Full-Stack Engineering, DevOps, Developer Experience &
-Technical Leadership** as his professional headline and describes his career
+Josh uses **Software Engineer & Technical Lead | Applied AI, Automation &
+Quality** as his professional headline and describes his career
 as **25 years of professional experience**
 across engineering, consulting, and operations. His formal title at Opentrons
 Robotics is SDET IV. Staff engineering remains among his target roles.
@@ -417,6 +417,15 @@ the evidence before shipping changes.
   coursework, Josh is developing ways to use AI across discovery, requirements,
   prototyping, implementation, and validation so useful solutions reach
   production sooner.
+- EasyTrivia (https://easytrivia.us/) is a trivia site Josh built and launched
+  quickly for personal use with modern coding agents. It informs his interest
+  in how much an individual engineer can build with these tools.
+- Josh wants to build dependable AI tools and help organizations use them
+  responsibly. In human-in-the-loop validation, he wants people to define
+  what counts as acceptable, review ambiguous results, and make release
+  decisions. Models can help propose test cases and summarize evidence.
+  Evaluations and repeatable checks can show whether results stay consistent
+  as models and prompts change.
 
 ## Operations, consulting, and internal tools
 

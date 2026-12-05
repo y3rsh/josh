@@ -73,6 +73,7 @@ export function buildResumeMarkdown(): string {
     )
     .join('\n\n');
   const community = resumeFacts.community;
+  const project = resumeFacts.personalProject;
 
   return lines(
     `# ${person.name}`,
@@ -86,6 +87,7 @@ export function buildResumeMarkdown(): string {
     section('Availability', `${resumeFacts.availability}\n\n${resumeFacts.workStyle}`),
     section('Skills', skills),
     section('Experience', experience),
+    section('Personal project', `[${project.name}](${project.url})\n\n${project.description}`),
     section(
       'Warehouse and distribution operations',
       `${resumeFacts.operationsSummary}\n\n${operations}`,
@@ -165,6 +167,7 @@ export function buildLlmsTxt(): string {
     '',
     '## Optional',
     '',
+    `- [${resumeFacts.personalProject.name}](${resumeFacts.personalProject.url}): ${resumeFacts.personalProject.description}`,
     `- [Public ${site.employer} pull requests](${base}/#opentrons-prs): Contributions to public repositories.`,
     `- [GitHub](${site.github}): GitHub profile.`,
     `- [LinkedIn](${site.linkedin}): Professional profile.`,

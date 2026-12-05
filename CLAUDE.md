@@ -30,8 +30,9 @@ pages ([src/pages/index.astro](src/pages/index.astro)) just render them.
 
 ## Positioning conventions (keep consistent everywhere)
 
-- Use **SDET IV | Full-Stack Engineering, DevOps, Developer Experience &
-  Technical Leadership** as the professional headline. Keep Lead SDET,
+- Use **Software Engineer & Technical Lead | Applied AI, Automation &
+  Quality** as the professional headline. Keep SDET IV as Josh’s official
+  Opentrons Robotics title. Keep Lead SDET,
   Test Architect, and hardware-in-the-loop testing
   visible as established capabilities. Show the February 2024 SDET III
   to SDET IV promotion and the Build & Release Manager functional assignment,

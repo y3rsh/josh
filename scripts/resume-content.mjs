@@ -1,7 +1,7 @@
 // Curated resume; career evidence is archived in docs/resume-source.md.
 export const resume = {
   name: 'Josh McVey',
-  title: 'SDET IV | Full-Stack Engineering, DevOps, Developer Experience & Technical Leadership',
+  title: 'Software Engineer & Technical Lead | Applied AI, Automation & Quality',
   location: 'Lawrence, KS',
   links: [
     {
@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on software engineer and technical lead (SDET IV) with 25 years across engineering, consulting, and operations. Leadership and mentoring since 2006. I own full-stack products and internal tools from discovery through production and bring experience in software quality, infrastructure, developer experience, and applied AI. I’m open to established and emerging roles where I can work closely with the people who use what I build and own the outcome.',
+    'Hands-on software engineer and technical lead with 25 years across engineering, consulting, and operations. I build and operate full-stack products, automate workflows, and bring deep expertise in test architecture and validation. I’m interested in building dependable AI tools and helping organizations adopt them responsibly. Leadership and mentoring since 2006.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -130,7 +130,9 @@ export const resume = {
       period: '1996 – 2003',
     },
   ],
+  personalProject:
+    'EasyTrivia (easytrivia.us): Used coding agents to quickly build and launch a trivia site for personal use.',
   professionalDevelopment:
-    'Applied AI and agentic experience since 2023. I’m interested in how AI-assisted development expands what experienced engineers and small teams can build. DataCamp AI engineering coursework in progress. I develop reusable agent skills, instructions, and tools, and explore tests as data and production feedback to validate changes and measure quality, delivery time, and cost. I follow The Pragmatic Engineer and Simon Willison’s Weblog and listen to Python Bytes and We Can Do Hard Things.',
+    'Applied AI and agentic experience since 2023. DataCamp AI engineering coursework in progress. I build reusable agent skills and explore human-in-the-loop validation: people define acceptance criteria and review results while models help propose tests and summarize evidence. I’m interested in using repeatable evaluations and production feedback to measure reliability as models and prompts change.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };

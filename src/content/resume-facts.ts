@@ -19,7 +19,7 @@ export const resumeFacts = {
   headline: site.professionalHeadline,
   engineeringApproach,
   summary: [
-    `Hands-on software engineer and technical lead (SDET IV) with ${site.professionalExperience} across engineering, consulting, and operations. I own full-stack products and internal tools from discovery through production support. My applied AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
+    `Hands-on software engineer and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I build and operate full-stack products, automate workflows, and bring deep expertise in test architecture and validation. My applied AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
     engineeringApproach,
     `Leadership and mentoring since ${site.leadershipSince} across distribution operations, consulting, and engineering.`,
   ],
@@ -28,7 +28,12 @@ export const resumeFacts = {
   workStyle:
     'I enjoy meeting customers and teammates face to face to understand their needs, solve problems together, and build relationships.',
   roleInterests:
-    'I’m open to established and emerging roles at organizations of different sizes and levels of technical maturity. I’m drawn to hands-on technical leadership, including staff and principal work, along with software engineering and quality, developer experience, platform engineering, applied AI, and technical product ownership. The work, the people, and the autonomy to solve a problem that matters carry more weight for me than the title or industry.',
+    'I’m open to hands-on engineering and technical leadership roles, including staff and principal work, where I can build software, automate workflows, and improve how teams operate. I’m especially interested in helping organizations build dependable AI tools and adopt them responsibly, with people involved in validation and release decisions. I’m also interested in software quality, developer experience, platform engineering, and technical product ownership.',
+  personalProject: {
+    name: 'EasyTrivia',
+    url: 'https://easytrivia.us/',
+    description: 'I used coding agents to quickly build and launch a trivia site for personal use.',
+  },
   skills: {
     product: [
       'User workflows and business requirements',

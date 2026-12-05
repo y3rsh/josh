@@ -2,11 +2,12 @@ import { site } from '../site';
 import { resumeFacts } from './resume-facts';
 
 const opentrons = resumeFacts.experience[0];
+const personalProject = resumeFacts.personalProject;
 
 export const hero = {
   eyebrow: site.professionalHeadline,
-  headline: 'I build reliable software for the way teams work.',
-  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I lead quality engineering for robot software, build AI applications and internal tools, and own full-stack products from discovery through production.`,
+  headline: 'I build software and make it dependable.',
+  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I build full-stack products and AI applications, automate releases, and lead quality engineering for robot software. I enjoy improving how teams work as much as building the tools they use.`,
 } as const;
 
 export const facets = {
@@ -70,6 +71,11 @@ export const selectedWork = {
         label: 'LLM tool orchestration implementation',
         url: 'https://github.com/Opentrons/opentrons/pull/22474',
       },
+    },
+    {
+      heading: personalProject.name,
+      body: personalProject.description,
+      link: { label: 'Play EasyTrivia', url: personalProject.url },
     },
   ],
 } as const;
@@ -140,9 +146,9 @@ export const aiSection = {
   title: 'Engineering with AI',
   intro: `I’ve worked with AI and agents since ${resumeFacts.agenticAiSince}. My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls.`,
   perspective:
-    'I’m excited about what AI-assisted development makes possible for engineers who’ve worked across architecture, quality, infrastructure, product, and operations. As building software takes less time and fewer resources, one engineer or a small team can tackle problems that used to be out of reach. That opens up possibilities for established engineering teams and for businesses that haven’t had the resources to build their own software.',
+    'Building EasyTrivia made me want to see what else a small team or an individual engineer can take on with coding agents. I’m interested in bringing that speed to organizations and building AI tools people can use responsibly in their day-to-day work.',
   verification:
-    'I build reusable agent skills, instructions, and tools around clear requirements and constraints. I use architecture and security review, acceptance tests, code review, and production telemetry to check that changes do what we intended and stay maintainable. Those checks also give agents feedback they can act on.',
+    'In the validation workflows I want to build, people define acceptable behavior, review ambiguous results, and decide when a change is ready to ship. Models can suggest test cases and summarize the evidence. I build reusable agent skills around clear requirements, and I’m interested in using repeatable evaluations, acceptance tests, and production feedback to see whether results stay consistent as prompts and models change.',
   verificationReference: {
     context:
       'Anthropic’s Messages API migration to Rust is one example. The team compared the new implementation against the existing production API and turned observed differences into feedback Claude could act on.',

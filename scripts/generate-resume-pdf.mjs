@@ -225,7 +225,8 @@ for (const cert of resume.certifications) {
   bullet(cert);
 }
 
-sectionHeading('Professional Development');
+sectionHeading('Personal Project & Professional Development');
+bullet(resume.personalProject);
 bullet(resume.professionalDevelopment);
 
 // ---- Footer on every page ----
