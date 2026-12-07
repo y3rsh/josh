@@ -5,7 +5,7 @@ const opentrons = resumeFacts.experience[0];
 
 export const hero = {
   eyebrow: site.professionalHeadline,
-  headline: 'I love building software that makes work easier.',
+  headline: 'I love building great software.',
   subhead:
     'AI helps us build faster. We’re finding new ways to validate what we build and use that feedback to ship with confidence.',
   lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I build full-stack products and AI applications, automate releases, and lead quality engineering for robot software.`,

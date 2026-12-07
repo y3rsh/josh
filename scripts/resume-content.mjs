@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on software engineer and technical lead with 25 years across engineering, consulting, and operations. I build full-stack products and automate workflows to make work easier. I’m exploring how teams can use test results and production feedback to validate software built with AI. Leadership and mentoring since 2006.',
+    'Hands-on software engineer and technical lead with 25 years across engineering, consulting, and operations. I build and operate full-stack products and automate workflows. I’m exploring how teams can use test results and production feedback to validate software built with AI. Leadership and mentoring since 2006.',
   skills: [
     {
       group: 'Quality & Reliability',

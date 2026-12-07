@@ -26,7 +26,7 @@ change, update this file first, then reconcile `scripts/resume-content.mjs`.
 
 ### Positioning (site)
 - Professional headline: Software Engineer & Technical Lead | Applied AI, Automation & Quality
-- Homepage headline: “I love building software that makes work easier.” Josh values the speed AI brings to development and is exploring how teams can use feedback to validate what they build and ship with confidence.
+- Homepage headline: “I love building great software.” Josh values the speed AI brings to development and is exploring how teams can use feedback to validate what they build and ship with confidence.
 - Josh builds full-stack software, automates workflows, improves processes, and brings deep testing, quality engineering, and validation experience to that work. His formal Opentrons Robotics title remains SDET IV.
 
 ### Summary (site)

@@ -19,7 +19,7 @@ export const resumeFacts = {
   headline: site.professionalHeadline,
   engineeringApproach,
   summary: [
-    `Hands-on software engineer and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I build full-stack products and automate workflows to make work easier. I’m exploring how teams can use test results and production feedback to validate software built with AI. My applied AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
+    `Hands-on software engineer and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I build and operate full-stack products and automate workflows. I’m exploring how teams can use test results and production feedback to validate software built with AI. My applied AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
     engineeringApproach,
     `Leadership and mentoring since ${site.leadershipSince} across distribution operations, consulting, and engineering.`,
   ],
