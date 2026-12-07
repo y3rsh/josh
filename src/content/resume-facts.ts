@@ -19,7 +19,7 @@ export const resumeFacts = {
   headline: site.professionalHeadline,
   engineeringApproach,
   summary: [
-    `Hands-on software engineer and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I build and operate full-stack products, automate workflows, and bring deep expertise in test architecture and validation. My applied AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
+    `Hands-on software engineer and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I build full-stack products and automate workflows to make work easier. I’m exploring how teams can use test results and production feedback to validate software built with AI. My applied AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
     engineeringApproach,
     `Leadership and mentoring since ${site.leadershipSince} across distribution operations, consulting, and engineering.`,
   ],
@@ -29,10 +29,18 @@ export const resumeFacts = {
     'I enjoy meeting customers and teammates face to face to understand their needs, solve problems together, and build relationships.',
   roleInterests:
     'I’m open to hands-on engineering and technical leadership roles, including staff and principal work, where I can build software, automate workflows, and improve how teams operate. I’m especially interested in helping organizations build dependable AI tools and adopt them responsibly, with people involved in validation and release decisions. I’m also interested in software quality, developer experience, platform engineering, and technical product ownership.',
-  personalProject: {
-    name: 'EasyTrivia',
-    url: 'https://easytrivia.us/',
-    description: 'I used coding agents to quickly build and launch a trivia site for personal use.',
+  personalProjects: {
+    easyTrivia: {
+      name: 'EasyTrivia',
+      url: 'https://easytrivia.us/',
+      description:
+        'I used coding agents to quickly build and launch a trivia site for personal use.',
+    },
+    kindnessLog: {
+      name: 'Kindness Log',
+      url: 'https://kindnesslog.org/',
+      description: 'I built a web app for tracking volunteer hours.',
+    },
   },
   skills: {
     product: [
@@ -217,6 +225,8 @@ export const resumeFacts = {
     },
   ],
   certifications: ['CTFL (ISTQB Certified Tester Foundation Level)'],
+  aiValidationInterest:
+    'I’m exploring how to build applications with agents and use acceptance tests, AI evaluations, and production telemetry to check that software behaves as intended. Agents can suggest tests and summarize results. People define what’s acceptable, review ambiguous results, and decide when to ship.',
   aiPractice: [
     'Builds AI applications and tooling, including as a lead software developer on the Opentrons AI platform team.',
     'Implemented bounded LLM tool orchestration in Opentrons AI v1 with regression tests for chained and parallel tool calls.',

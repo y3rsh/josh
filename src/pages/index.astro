@@ -29,6 +29,7 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
     <div class="hero-copy">
       <p class="eyebrow">{hero.eyebrow}</p>
       <h1>{hero.headline}</h1>
+      <p class="lede">{hero.subhead}</p>
       <ContactLinks />
       <p class="lede">{hero.lede}</p>
     </div>
@@ -168,21 +169,17 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
 
   <section class="section" id="ai" aria-labelledby="ai-title">
     <h2 id="ai-title">{aiSection.title}</h2>
-    <p class="prose">{aiSection.intro}</p>
-    <p class="prose">{aiSection.perspective}</p>
     <p class="prose">
-      {aiSection.verification}
+      {aiSection.intro}
+      <a href={aiSection.projects.easyTrivia.url}>{aiSection.projects.easyTrivia.name}</a> and
+      <a href={aiSection.projects.kindnessLog.url}>{aiSection.projects.kindnessLog.name}</a>.
     </p>
     <p class="prose">
       {aiSection.verificationReference.context}
       <a href={aiSection.verificationReference.url} target="_blank" rel="noreferrer">{aiSection.verificationReference.label}</a>
     </p>
-    <p class="prose">{aiSection.tooling}</p>
-    {
-      aiSection.learning.map((paragraph) => (
-        <p class="prose">{paragraph}</p>
-      ))
-    }
+    <p class="prose">{aiSection.verification}</p>
+    <p class="prose">{aiSection.learning}</p>
     <ul class="contact-list">
       {aiSection.references.map((reference) => (
         <li><a href={reference.url} target="_blank" rel="noreferrer">{reference.label}</a></li>

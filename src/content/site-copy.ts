@@ -2,12 +2,13 @@ import { site } from '../site';
 import { resumeFacts } from './resume-facts';
 
 const opentrons = resumeFacts.experience[0];
-const personalProject = resumeFacts.personalProject;
 
 export const hero = {
   eyebrow: site.professionalHeadline,
-  headline: 'I build software and make it dependable.',
-  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I build full-stack products and AI applications, automate releases, and lead quality engineering for robot software. I enjoy improving how teams work as much as building the tools they use.`,
+  headline: 'I love building software that makes work easier.',
+  subhead:
+    'AI helps us build faster. We’re finding new ways to validate what we build and use that feedback to ship with confidence.',
+  lede: `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${opentrons.company}, I build full-stack products and AI applications, automate releases, and lead quality engineering for robot software.`,
 } as const;
 
 export const facets = {
@@ -72,11 +73,11 @@ export const selectedWork = {
         url: 'https://github.com/Opentrons/opentrons/pull/22474',
       },
     },
-    {
-      heading: personalProject.name,
-      body: personalProject.description,
-      link: { label: 'Play EasyTrivia', url: personalProject.url },
-    },
+    ...Object.values(resumeFacts.personalProjects).map((project) => ({
+      heading: project.name,
+      body: project.description,
+      link: { label: `Visit ${project.name}`, url: project.url },
+    })),
   ],
 } as const;
 
@@ -144,24 +145,17 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
 
 export const aiSection = {
   title: 'Engineering with AI',
-  intro: `I’ve worked with AI and agents since ${resumeFacts.agenticAiSince}. My work on Opentrons AI v1 includes evaluations, retrieval improvements, and regression checks for multi-step tool calls.`,
-  perspective:
-    'Building EasyTrivia made me want to see what else a small team or an individual engineer can take on with coding agents. I’m interested in bringing that speed to organizations and building AI tools people can use responsibly in their day-to-day work.',
-  verification:
-    'In the validation workflows I want to build, people define acceptable behavior, review ambiguous results, and decide when a change is ready to ship. Models can suggest test cases and summarize the evidence. I build reusable agent skills around clear requirements, and I’m interested in using repeatable evaluations, acceptance tests, and production feedback to see whether results stay consistent as prompts and models change.',
+  intro: `I started with GitHub Copilot in ${resumeFacts.agenticAiSince} and quickly moved on to coding agents. Today I use Cursor, OpenAI Codex, and Claude Code at work and on personal projects like`,
+  projects: resumeFacts.personalProjects,
   verificationReference: {
     context:
-      'Anthropic’s Messages API migration to Rust is one example. The team compared the new implementation against the existing production API and turned observed differences into feedback Claude could act on.',
-    label: 'Migrating our Messages API to Rust',
+      'Anthropic used its existing production API to verify the new Rust implementation and gave coding agents the differences to investigate.',
+    label: 'Anthropic’s Messages API migration to Rust',
     url: 'https://www.anthropic.com/research/migrating-api-to-rust',
   },
-  tooling:
-    'I started with GitHub Copilot and later switched to Cursor. Today I use Cursor, OpenAI Codex, and Claude Code at work and on personal projects.',
-  learning: [
-    'I’m exploring tests as data: humans define expected behavior as structured examples, and a separate harness executes them. The examples give reviewers an executable contract they can inspect and protect when agents change the implementation. I’m interested in where this makes acceptance tests easier to review, generate, and maintain.',
-    'I’m taking DataCamp courses in AI engineering and experimenting with agent-assisted test design, code review, and reusable agent skills. For measurable goals, I’m interested in hill-climbing loops that try a change, measure the result, and keep improvements. When the goal is still taking shape, I’m interested in open-ended exploration with human review.',
-    'At work and in personal experiments, I’m exploring where AI helps me move from understanding a problem and defining requirements to prototyping, implementation, and validation. I want to shorten the time it takes to deliver a reliable solution and measure what changes in quality, delivery time, and cost.',
-  ],
+  verification: resumeFacts.aiValidationInterest,
+  learning:
+    'I’m taking AI engineering courses on DataCamp and exploring tests as data, where a test runner checks behavior against examples people can review.',
   references: [
     {
       label: 'Thoughtworks Technology Radar on tests as data',

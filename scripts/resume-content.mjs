@@ -22,7 +22,7 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on software engineer and technical lead with 25 years across engineering, consulting, and operations. I build and operate full-stack products, automate workflows, and bring deep expertise in test architecture and validation. I’m interested in building dependable AI tools and helping organizations adopt them responsibly. Leadership and mentoring since 2006.',
+    'Hands-on software engineer and technical lead with 25 years across engineering, consulting, and operations. I build full-stack products and automate workflows to make work easier. I’m exploring how teams can use test results and production feedback to validate software built with AI. Leadership and mentoring since 2006.',
   skills: [
     {
       group: 'Quality & Reliability',
@@ -51,7 +51,7 @@ export const resume = {
     },
     {
       group: 'AI Coding Tools',
-      items: 'Cursor, OpenAI Codex, Claude Code. Prior: GitHub Copilot.',
+      items: 'Started with GitHub Copilot. Now use Cursor, OpenAI Codex, and Claude Code.',
     },
   ],
   experience: [
@@ -130,9 +130,18 @@ export const resume = {
       period: '1996 – 2003',
     },
   ],
-  personalProject:
-    'EasyTrivia (easytrivia.us): Used coding agents to quickly build and launch a trivia site for personal use.',
+  personalProjects: [
+    {
+      description:
+        'EasyTrivia (easytrivia.us): Used coding agents to quickly build and launch a trivia site for personal use.',
+      url: 'https://easytrivia.us/',
+    },
+    {
+      description: 'Kindness Log (kindnesslog.org): Built a web app for tracking volunteer hours.',
+      url: 'https://kindnesslog.org/',
+    },
+  ],
   professionalDevelopment:
-    'Applied AI and agentic experience since 2023. DataCamp AI engineering coursework in progress. I build reusable agent skills and explore human-in-the-loop validation: people define acceptance criteria and review results while models help propose tests and summarize evidence. I’m interested in using repeatable evaluations and production feedback to measure reliability as models and prompts change.',
+    'Applied AI and agentic experience since 2023. DataCamp AI engineering coursework in progress. I’m exploring tests as data, AI evaluations, and production telemetry to validate software built with agents. Agents can suggest tests and summarize results. People set acceptance criteria and decide when to ship.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };

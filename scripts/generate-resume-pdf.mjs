@@ -66,7 +66,7 @@ function sectionHeading(label) {
   doc.moveDown(0.5);
 }
 
-function bullet(text) {
+function bullet(text, link) {
   const bulletX = left + 2;
   const textX = left + 14;
   const width = contentWidth - 14;
@@ -74,7 +74,7 @@ function bullet(text) {
   ensureSpace(needed);
   const y = doc.y;
   doc.font('Helvetica').fontSize(9.5).fillColor(ACCENT).text('•', bulletX, y, { lineBreak: false });
-  doc.fillColor(INK).text(text, textX, y, { width, lineGap: 1.5 });
+  doc.fillColor(link ? ACCENT : INK).text(text, textX, y, { width, lineGap: 1.5, link });
   doc.moveDown(0.28);
 }
 
@@ -225,8 +225,10 @@ for (const cert of resume.certifications) {
   bullet(cert);
 }
 
-sectionHeading('Personal Project & Professional Development');
-bullet(resume.personalProject);
+sectionHeading('Personal Projects & Professional Development');
+for (const project of resume.personalProjects) {
+  bullet(project.description, project.url);
+}
 bullet(resume.professionalDevelopment);
 
 // ---- Footer on every page ----

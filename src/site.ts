@@ -12,7 +12,7 @@ export const site = {
   leadershipSince,
   employer,
   description:
-    'Josh McVey builds full-stack applications, automates workflows, and brings deep quality engineering experience to applied AI and software delivery.',
+    'Josh McVey builds software that makes work easier and explores how teams can use feedback to validate software built with AI.',
   url: 'https://joshmcvey.com',
   email: 'yersh13@gmail.com',
   github: 'https://github.com/y3rsh',

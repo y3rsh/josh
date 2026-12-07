@@ -26,6 +26,7 @@ change, update this file first, then reconcile `scripts/resume-content.mjs`.
 
 ### Positioning (site)
 - Professional headline: Software Engineer & Technical Lead | Applied AI, Automation & Quality
+- Homepage headline: “I love building software that makes work easier.” Josh values the speed AI brings to development and is exploring how teams can use feedback to validate what they build and ship with confidence.
 - Josh builds full-stack software, automates workflows, improves processes, and brings deep testing, quality engineering, and validation experience to that work. His formal Opentrons Robotics title remains SDET IV.
 
 ### Summary (site)
@@ -358,9 +359,9 @@ OAuth/OIDC authentication and authorization and applied AI engineering.
 
 Josh dates his broader AI and agentic experience to 2023. The dated Opentrons
 AI examples above document specific work within that broader experience.
-He started with GitHub Copilot, then adopted Cursor and later added OpenAI
-Codex and Claude Code. He currently uses Cursor, OpenAI Codex, and Claude Code
-at work and on personal projects. GitHub Copilot is prior experience.
+He started with GitHub Copilot and quickly moved into coding agents, starting
+with Cursor and later adding OpenAI Codex and Claude Code. He uses those three
+tools at work and on personal projects.
 
 Josh worked as a Group Leader at the Target Distribution Center in Topeka from
 April 2006 to April 2009. The archived export documents hiring, coaching,
@@ -420,12 +421,12 @@ the evidence before shipping changes.
 - EasyTrivia (https://easytrivia.us/) is a trivia site Josh built and launched
   quickly for personal use with modern coding agents. It informs his interest
   in how much an individual engineer can build with these tools.
-- Josh wants to build dependable AI tools and help organizations use them
-  responsibly. In human-in-the-loop validation, he wants people to define
-  what counts as acceptable, review ambiguous results, and make release
-  decisions. Models can help propose test cases and summarize evidence.
-  Evaluations and repeatable checks can show whether results stay consistent
-  as models and prompts change.
+- Kindness Log (https://kindnesslog.org/) is Josh’s project for tracking volunteer hours.
+- Josh is exploring how to build applications with coding agents and use
+  acceptance tests, AI evaluations, and production telemetry as signals of
+  whether software behaves as intended. Agents can suggest tests and summarize
+  results. People set acceptance criteria, review ambiguous results, and make
+  release decisions. This is part of his interest in responsible AI adoption.
 
 ## Operations, consulting, and internal tools
 

@@ -73,7 +73,10 @@ export function buildResumeMarkdown(): string {
     )
     .join('\n\n');
   const community = resumeFacts.community;
-  const project = resumeFacts.personalProject;
+  const { easyTrivia, kindnessLog } = resumeFacts.personalProjects;
+  const projects = Object.values(resumeFacts.personalProjects);
+  const aiIntro = `${aiSection.intro} [${easyTrivia.name}](${easyTrivia.url}) and [${kindnessLog.name}](${kindnessLog.url}).`;
+  const { context, label, url } = aiSection.verificationReference;
 
   return lines(
     `# ${person.name}`,
@@ -87,7 +90,12 @@ export function buildResumeMarkdown(): string {
     section('Availability', `${resumeFacts.availability}\n\n${resumeFacts.workStyle}`),
     section('Skills', skills),
     section('Experience', experience),
-    section('Personal project', `[${project.name}](${project.url})\n\n${project.description}`),
+    section(
+      'Personal projects',
+      bulletList(
+        projects.map((project) => `[${project.name}](${project.url}): ${project.description}`),
+      ),
+    ),
     section(
       'Warehouse and distribution operations',
       `${resumeFacts.operationsSummary}\n\n${operations}`,
@@ -103,17 +111,14 @@ export function buildResumeMarkdown(): string {
         .join('\n'),
     ),
     section('Certifications', bulletList(resumeFacts.certifications)),
-    section(
-      'Applied AI experience',
-      `AI and agentic experience since ${resumeFacts.agenticAiSince}.\n\n${aiSection.tooling}\n\n${bulletList(resumeFacts.aiPractice)}`,
-    ),
+    section('Applied AI experience', `${aiIntro}\n\n${bulletList(resumeFacts.aiPractice)}`),
     section(
       'Current learning and engineering interests',
       [
-        aiSection.perspective,
+        `${context} [${label}](${url})`,
         aiSection.verification,
-        `${aiSection.verificationReference.context} [${aiSection.verificationReference.label}](${aiSection.verificationReference.url})`,
-        ...aiSection.learning,
+        aiSection.learning,
+        ...aiSection.references.map((reference) => `[${reference.label}](${reference.url})`),
         'I follow The Pragmatic Engineer newsletter and podcast and read Simon Willison’s Weblog for professional development. I also listen to Python Bytes and We Can Do Hard Things.',
       ].join('\n\n'),
     ),
@@ -167,7 +172,9 @@ export function buildLlmsTxt(): string {
     '',
     '## Optional',
     '',
-    `- [${resumeFacts.personalProject.name}](${resumeFacts.personalProject.url}): ${resumeFacts.personalProject.description}`,
+    ...Object.values(resumeFacts.personalProjects).map(
+      (project) => `- [${project.name}](${project.url}): ${project.description}`,
+    ),
     `- [Public ${site.employer} pull requests](${base}/#opentrons-prs): Contributions to public repositories.`,
     `- [GitHub](${site.github}): GitHub profile.`,
     `- [LinkedIn](${site.linkedin}): Professional profile.`,
