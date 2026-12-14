@@ -360,8 +360,9 @@ OAuth/OIDC authentication and authorization and applied AI engineering.
 Josh dates his broader AI and agentic experience to 2023. The dated Opentrons
 AI examples above document specific work within that broader experience.
 He started with GitHub Copilot and quickly moved into coding agents, starting
-with Cursor and later adding OpenAI Codex and Claude Code. He uses those three
-tools at work and on personal projects.
+with Cursor and later adding OpenAI Codex and Claude Code. He now uses Grok Build,
+OpenAI Codex, and Claude Code at work and on personal projects. He’s also
+experimenting with Grok Bots and Dots.
 
 Josh worked as a Group Leader at the Target Distribution Center in Topeka from
 April 2006 to April 2009. The archived export documents hiring, coaching,

@@ -51,7 +51,8 @@ export const resume = {
     },
     {
       group: 'AI Coding Tools',
-      items: 'Started with GitHub Copilot. Now use Cursor, OpenAI Codex, and Claude Code.',
+      items:
+        'Started with GitHub Copilot. Now use Grok Build, OpenAI Codex, and Claude Code. Experimenting with Grok Bots and Dots.',
     },
   ],
   experience: [

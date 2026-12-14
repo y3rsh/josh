@@ -113,7 +113,7 @@ export const resumeFacts = {
       'Agentic release tooling',
     ],
     'AI Coding Tools': [
-      'Cursor',
+      'Grok Build',
       'OpenAI Codex',
       'Claude Code',
       'GitHub Copilot (prior experience)',

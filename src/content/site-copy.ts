@@ -145,7 +145,7 @@ export const experience: { title: string; roles: ExperienceRole[] } = {
 
 export const aiSection = {
   title: 'Engineering with AI',
-  intro: `I started with GitHub Copilot in ${resumeFacts.agenticAiSince} and quickly moved on to coding agents. Today I use Cursor, OpenAI Codex, and Claude Code at work and on personal projects like`,
+  intro: `I started with GitHub Copilot in ${resumeFacts.agenticAiSince} and quickly moved on to coding agents. Today I use Grok Build, OpenAI Codex, and Claude Code at work and on personal projects like`,
   projects: resumeFacts.personalProjects,
   verificationReference: {
     context:
@@ -155,7 +155,7 @@ export const aiSection = {
   },
   verification: resumeFacts.aiValidationInterest,
   learning:
-    'I’m taking AI engineering courses on DataCamp and exploring tests as data, where a test runner checks behavior against examples people can review.',
+    'I’m experimenting with Grok Bots and Dots. I’m also taking AI engineering courses on DataCamp and exploring tests as data, where a test runner checks behavior against examples people can review.',
   references: [
     {
       label: 'Thoughtworks Technology Radar on tests as data',
