@@ -3,8 +3,7 @@ import { resumeFacts } from './resume-facts';
 
 export const careerMap = {
   title: site.professionalExperience,
-  intro:
-    'Distribution operations and consulting shaped how I lead teams and work with customers. Software engineering, quality, and delivery often overlapped in the same job. The internal applications lane highlights reporting and dashboards at Standard Beverage and release tooling at Opentrons Robotics. Applied AI builds on the same work of understanding workflows, engineering reliable systems, and supporting them in production.',
+  intro: `My roles often overlap. I’ve worked on CI/CD and infrastructure since ${resumeFacts.ciCdInfrastructureSince}, alongside software development and test automation. I added applied AI and coding agents in ${resumeFacts.agenticAiSince}.`,
   startYear: 2000,
   endYear: new Date().getFullYear(),
   lanes: [

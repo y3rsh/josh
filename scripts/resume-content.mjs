@@ -22,12 +22,12 @@ export const resume = {
     },
   ],
   summary:
-    'Hands-on software engineer and technical lead with 25 years across engineering, consulting, and operations. I build and operate full-stack products and automate workflows. I’m exploring how teams can use test results and production feedback to validate software built with AI. Leadership and mentoring since 2006.',
+    'I bring 25 years of professional experience across engineering, consulting, and operations. I build full-stack products and AI applications, automate releases, and lead quality engineering for robot software. I’ve led teams and mentored colleagues since 2006.',
   skills: [
     {
       group: 'Quality & Reliability',
       items:
-        'Lead SDET, test architecture, hardware-in-the-loop (HIL) testing, shift-left testing, testability, test framework design, API, integration, acceptance, and system testing, pytest, Playwright/Puppeteer, Applitools, Selenium, consumer-package testing, BDD/TDD, UAT automation',
+        'Lead SDET, Test Architect, hardware-in-the-loop (HIL) testing, shift-left testing, API, integration, acceptance and system testing, pytest, Playwright, Puppeteer, Applitools, Selenium, BDD/TDD, UAT automation',
     },
     {
       group: 'Software & Integration',
@@ -37,12 +37,12 @@ export const resume = {
     {
       group: 'Platform & Delivery',
       items:
-        'CI/CD and infrastructure (since 2013), AWS ECS, GitHub Actions, Docker, Kubernetes / OpenShift, Helm, Datadog; release orchestration, OIDC for AWS and npm, robot diagnostics',
+        'CI/CD and infrastructure (since 2013), AWS ECS, GitHub Actions, Docker, Kubernetes / OpenShift, Helm, Datadog, release orchestration, OIDC for AWS and npm, robot diagnostics',
     },
     {
       group: 'AI & Technical Practice',
       items:
-        'LLM tool orchestration, Anthropic APIs, AI evaluations, retrieval-augmented generation (RAG), Amazon Bedrock, agent skills and release tooling; code review and mentoring',
+        'LLM tool orchestration, Anthropic APIs, AI evaluations, retrieval-augmented generation (RAG), Amazon Bedrock, agent skills and release tooling, code review and mentoring',
     },
     {
       group: 'Product & Operations',
@@ -52,7 +52,7 @@ export const resume = {
     {
       group: 'AI Coding Tools',
       items:
-        'Started with GitHub Copilot. Now use Grok Build, OpenAI Codex, and Claude Code. Experimenting with Grok Bots and Dots.',
+        'Grok Build, OpenAI Codex, and Claude Code. Started with GitHub Copilot in 2023. Experimenting with Grok Bots and Dots.',
     },
   ],
   experience: [
@@ -60,16 +60,18 @@ export const resume = {
       company: 'Opentrons Robotics',
       location: 'Remote (HQ: Long Island City, NY)',
       title: 'Software Development Engineer in Test IV (SDET IV)',
-      period: 'Company tenure: Jun 2021 to present',
+      period: 'Jun 2021 to present',
       bullets: [
-        'Promoted from Software Development Engineer in Test III (SDET III) in February 2024. Build & Release Manager functional leadership assignment since February 2024.',
-        'Manage one direct report (since 2025). Establish quality practices and mentor SDETs and QA engineers across the robot software stack. Built test frameworks that shortened robot software release cycles.',
-        'Architect hardware-in-the-loop, pytest, Playwright, and Applitools verification across on-robot systems, desktop applications, APIs, and packaged JavaScript.',
-        'Own CI/CD for two robot operating systems and the application suite. Built agentic release tooling and helped engineers adopt it. Secured AWS deployments and publishing for four npm packages with short-lived OIDC credentials.',
-        'Proposed and architected AWS build system changes my team and I implemented. Saved $60,000 in 2026, with projected annual savings of $100,000. Led AWS operations reporting improvements.',
-        'Own Protocol Library as its full-stack developer, prioritizing improvements based on user and business needs, building features, and operating it in production. Build and operate Opentrons Accounts with Datadog monitoring.',
-        'Own OAuth/OIDC authentication and authorization across web products. Built asynchronous protocol analysis and simulation services.',
-        'Lead development on the Opentrons AI platform team. Define acceptance criteria from scientific workflows and use evaluations to weigh usability, accuracy, reliability, and cost. Maintain Opentrons AI v1 on AWS ECS with Bedrock and direct model APIs. Built bounded tool loops, version-pinned retrieval, and regression checks.',
+        'Promoted from Software Development Engineer in Test III (SDET III) in February 2024, when I also took on Build & Release Manager responsibilities. I’ve managed one direct report since 2025.',
+        'Set quality standards and mentor SDETs and QA engineers. Built pytest and Playwright frameworks that shortened robot software release cycles.',
+        'Design hardware-in-the-loop tests for robots, desktop apps, and APIs. Check for visual regressions with Applitools and test JavaScript packages as customers install them.',
+        'Own CI/CD for two robot operating systems and the application suite. Built tools that use AI agents to help more engineers run releases.',
+        'Designed and helped implement AWS build changes that saved $60,000 in 2026. Projected annual savings are $100,000. Led improvements to AWS operations reporting.',
+        'Moved AWS deployments and publishing for four npm packages to short-lived OIDC credentials.',
+        'Own Protocol Library from feature prioritization through production support. Build and operate Opentrons Accounts with Datadog monitoring. Manage OAuth/OIDC authentication and authorization across web products.',
+        'Built asynchronous services for protocol analysis and simulation.',
+        'Lead development on the Opentrons AI platform team. Translate scientific workflows into acceptance criteria and use evaluations to weigh accuracy, usability, reliability, and cost.',
+        'Maintain Opentrons AI v1 on AWS ECS with Amazon Bedrock and direct model APIs. Built bounded tool loops for protocol generation and simulation, version-pinned retrieval, and regression tests for chained and parallel calls.',
       ],
     },
     {
@@ -78,8 +80,8 @@ export const resume = {
       title: 'Test Automation Architect, Continuous Testing Practice',
       period: 'Aug 2019 – Jun 2021',
       bullets: [
-        'Practice architect for continuous testing. Adapted automation to client workflows and delivery systems.',
-        'Led pytest feature automation for a gaming-engine team of 10 (Python) and browser UAT in Azure DevOps for an energy-sector website team of 5 (JavaScript/TypeScript).',
+        'Led Python test automation with pytest for a ten-person game engine team.',
+        'Led browser acceptance testing in Azure DevOps for a five-person team building an energy company’s website with JavaScript and TypeScript.',
       ],
     },
     {
@@ -88,9 +90,9 @@ export const resume = {
       title: 'Software Developer, Test III (Lead SDET)',
       period: 'Nov 2016 – Aug 2019',
       bullets: [
-        'Lead SDET on a dedicated-device web portal spanning customer-facing applications, ETL pipelines, and APIs; wrote and reviewed code across teams.',
-        'Automation and services in Python (pytest, requests, Selenium), Java (TestNG, RestAssured), TypeScript (Ava, Puppeteer), and Groovy (Grails, Spock).',
-        'Delivery stack: Jenkins, OpenShift/Kubernetes, Helm, Docker, GraphQL, StreamSets, Elasticsearch.',
+        'Led testing for a dedicated-device portal and reviewed code across customer-facing applications, ETL pipelines, and APIs.',
+        'Built automation and services in Python, Java, TypeScript, and Groovy using pytest, Selenium, TestNG, RestAssured, Puppeteer, Grails, and Spock.',
+        'Worked with Jenkins, OpenShift, Kubernetes, Helm, Docker, GraphQL, StreamSets, and Elasticsearch.',
       ],
     },
     {
@@ -99,9 +101,9 @@ export const resume = {
       title: 'Test Architect · Lead Automation Engineer · Automation Test Lead / Manager',
       period: '2009–2012; 2013–2016',
       bullets: [
-        'Delivered QA strategy and automation within existing systems on long-term client engagements.',
-        'Built frameworks for web, APIs, ETL, mobile, and desktop; BDD/TDD with Cucumber-JVM, JUnit, TestNG, NUnit, and MSTest.',
-        'Performance testing with LoadRunner and JMeter; mentored engineers on automation and testing.',
+        'Advised clients on QA strategy and mentored engineers on test automation.',
+        'Built test frameworks for web, API, ETL, mobile, and desktop applications using Cucumber-JVM, JUnit, TestNG, NUnit, and MSTest.',
+        'Tested performance with LoadRunner and JMeter.',
       ],
     },
     {
@@ -110,20 +112,20 @@ export const resume = {
       title: 'Epiq Systems · Standard Beverage · Independent IT',
       period: '2003 – 2013',
       bullets: [
-        'Epiq Systems (2012–2013): C# unit-test and coded-UI automation for web and desktop applications.',
-        'Standard Beverage (2009): Worked with departments on internal ASP.NET/VB.NET apps and reporting. Built an operations dashboard with drilldowns and designed DB2 and SQL Server databases.',
-        'Independent IT: nonprofit websites, networks, databases, AV implementation, and end-user training.',
+        'Automated unit and UI tests in C# for web and desktop applications at Epiq Systems (2012–2013).',
+        'Built internal ASP.NET and VB.NET applications, reports, and an operations dashboard at Standard Beverage (2009). Designed DB2 and SQL Server databases.',
+        'Set up websites, networks, databases, and AV systems for nonprofits and trained staff as an independent contractor.',
       ],
     },
   ],
   operationsSummary:
-    'About six years in warehouse and distribution operations, including three in operational leadership at Target.',
+    'About six years in distribution, including three leading frontline teams at Target.',
   operations: [
-    'Target Distribution Center | Group Leader | April 2006 to April 2009. Led frontline teams in a Topeka facility with more than 500 associates. Managed hiring, coaching, and payroll against plan. Rolled out inventory process changes and led the team from last to first in the department on adjusted productivity and quality.',
+    'Target Distribution Center | Group Leader | April 2006 to April 2009. Led my team from last to first in the department on adjusted productivity and quality. Managed hiring, coaching, and payroll and introduced inventory process changes at a Topeka facility with over 500 associates.',
     'Food Service Warehouse | Warehouse operations | 2000 to 2003. Selected orders and loaded trucks.',
   ],
   community:
-    'Lawrence Trail Hawks | Treasurer and Board Member | 2016 to present. Provide volunteer financial stewardship and governance for a local nonprofit trail running organization.',
+    'Lawrence Trail Hawks | Treasurer and Board Member | 2016 to present. Oversee the nonprofit trail running club’s finances.',
   education: [
     {
       school: 'Kansas State University',
@@ -134,15 +136,15 @@ export const resume = {
   personalProjects: [
     {
       description:
-        'EasyTrivia (easytrivia.us): Used coding agents to quickly build and launch a trivia site for personal use.',
+        'EasyTrivia (easytrivia.us) — Built and launched a personal trivia site with coding agents.',
       url: 'https://easytrivia.us/',
     },
     {
-      description: 'Kindness Log (kindnesslog.org): Built a web app for tracking volunteer hours.',
+      description: 'Kindness Log (kindnesslog.org) — Built a web app for tracking volunteer hours.',
       url: 'https://kindnesslog.org/',
     },
   ],
   professionalDevelopment:
-    'Applied AI and agentic experience since 2023. DataCamp AI engineering coursework in progress. I’m exploring tests as data, AI evaluations, and production telemetry to validate software built with agents. Agents can suggest tests and summarize results. People set acceptance criteria and decide when to ship.',
+    'I’m taking AI engineering courses on DataCamp and exploring tests as data. I’m interested in how acceptance tests, AI evaluations, and production telemetry can guide coding agents. People set the criteria, review ambiguous results, and decide when to ship.',
   certifications: ['ISTQB Certified Tester, Foundation Level (CTFL)'],
 };

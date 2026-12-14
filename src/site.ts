@@ -12,7 +12,7 @@ export const site = {
   leadershipSince,
   employer,
   description:
-    'Josh McVey builds and operates full-stack products and explores how teams can use feedback to validate software built with AI.',
+    'Josh McVey builds full-stack products and AI applications at Opentrons Robotics, where he leads quality engineering and automates robot software releases.',
   url: 'https://joshmcvey.com',
   email: 'yersh13@gmail.com',
   github: 'https://github.com/y3rsh',

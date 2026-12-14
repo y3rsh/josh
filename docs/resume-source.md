@@ -440,3 +440,11 @@ Opentrons Robotics work includes owning Protocol Library and web identity
 systems, improving AWS reporting, and helping engineers adopt internal release
 tools through his Build & Release Manager assignment, which began in 2024.
 The AWS savings figures and Opentrons AI v1 work remain documented above.
+
+## Editorial scope, December 2026
+
+Keep the homepage focused on how Josh works, what changed as a result, and
+how his responsibilities grew. Distinguish the $60,000 saved in 2026 from
+the $100,000 annual projection. Keep current Opentrons AI platform leadership
+separate from v1 implementation details and personal experiments. This copy
+edit does not change career facts or role preferences.

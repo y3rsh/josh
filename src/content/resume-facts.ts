@@ -1,12 +1,13 @@
 import { site } from '../site';
 
+const agenticAiSince = 2023;
 const ciCdInfrastructureSince = 2013;
 const engineeringApproach =
-  'I start by talking with the people who do the work and understanding what the business needs. I use that context to choose a solution, then build, test, and run it. I use feedback from users, tests, and production to see whether it made the work easier.';
+  'I ask the people doing the work what slows them down. I check my assumptions from design through production using their feedback, test results, and live system data.';
 
 /** Structured resume facts for machine-readable exports (resume.txt, llms.txt). */
 export const resumeFacts = {
-  agenticAiSince: 2023,
+  agenticAiSince,
   ciCdInfrastructureSince,
   person: {
     name: site.name,
@@ -19,22 +20,21 @@ export const resumeFacts = {
   headline: site.professionalHeadline,
   engineeringApproach,
   summary: [
-    `Hands-on software engineer and technical lead with ${site.professionalExperience} across engineering, consulting, and operations. I build and operate full-stack products and automate workflows. I’m exploring how teams can use test results and production feedback to validate software built with AI. My applied AI work pairs tool orchestration and retrieval with evaluations and regression checks.`,
+    `I bring ${site.professionalExperience} across engineering, consulting, and operations. At ${site.employer}, I build full-stack products and AI applications, automate releases, and lead quality engineering for robot software.`,
     engineeringApproach,
-    `Leadership and mentoring since ${site.leadershipSince} across distribution operations, consulting, and engineering.`,
+    `I’ve led teams and mentored colleagues since ${site.leadershipSince}.`,
   ],
   availability:
-    'Open to full-time onsite or hybrid roles in Lawrence, Topeka, and greater Kansas City, and full-time, fully remote roles throughout the US. Occasional business travel is welcome.',
+    'I’m open to full-time roles onsite or hybrid in Lawrence, Topeka, or greater Kansas City. I’m also open to fully remote roles anywhere in the US.',
   workStyle:
-    'I enjoy meeting customers and teammates face to face to understand their needs, solve problems together, and build relationships.',
+    'I welcome occasional business travel and value face-to-face time with customers and teammates.',
   roleInterests:
-    'I’m open to hands-on engineering and technical leadership roles, including staff and principal work, where I can build software, automate workflows, and improve how teams operate. I’m especially interested in helping organizations build dependable AI tools and adopt them responsibly, with people involved in validation and release decisions. I’m also interested in software quality, developer experience, platform engineering, and technical product ownership.',
+    'I’m looking for hands-on engineering and technical leadership roles, including staff and principal positions. I’m interested in responsible AI adoption, software quality, developer experience, platform engineering, and technical product ownership.',
   personalProjects: {
     easyTrivia: {
       name: 'EasyTrivia',
       url: 'https://easytrivia.us/',
-      description:
-        'I used coding agents to quickly build and launch a trivia site for personal use.',
+      description: 'I used coding agents to build and launch a personal trivia site.',
     },
     kindnessLog: {
       name: 'Kindness Log',
@@ -43,30 +43,29 @@ export const resumeFacts = {
     },
   },
   skills: {
-    product: [
+    Product: [
       'User workflows and business requirements',
       'Prioritization',
       'Acceptance criteria and measurable outcomes',
       'Feasibility and tradeoff analysis',
-      'Evaluation-driven iteration',
       'Developer tooling adoption',
-      'Internal workflow discovery and process improvement',
+      'Process improvement',
     ],
-    technicalPractice: [
+    'Technical practice': [
       'Architecture',
       'Code review',
       'Mentoring',
       'Production support',
       'Cross-team troubleshooting',
     ],
-    delivery: [
+    Delivery: [
       `CI/CD and infrastructure (since ${ciCdInfrastructureSince})`,
       'GitHub Actions',
       'AWS ECS',
       'OIDC for AWS deployments and npm publishing',
       'Release orchestration',
     ],
-    engineering: [
+    Engineering: [
       'Python',
       'TypeScript',
       'Java',
@@ -82,7 +81,7 @@ export const resumeFacts = {
       'Kubernetes/OpenShift',
       'Helm',
     ],
-    quality: [
+    Quality: [
       'Lead SDET',
       'Test architecture',
       'Hardware-in-the-loop (HIL) testing',
@@ -94,14 +93,14 @@ export const resumeFacts = {
       'Acceptance testing',
       'Playwright',
       'Applitools visual regression',
-      'Consumer-package testing',
+      'Testing published packages',
       'Protocol analysis and simulation',
       'Robot serial diagnostics',
       'BDD/TDD',
       'UAT automation',
     ],
-    observability: ['Datadog'],
-    ai: [
+    Observability: ['Datadog'],
+    'Applied AI': [
       'LLM tool orchestration',
       'Anthropic API integration',
       'AI evaluations',
@@ -116,7 +115,7 @@ export const resumeFacts = {
       'Grok Build',
       'OpenAI Codex',
       'Claude Code',
-      'GitHub Copilot (prior experience)',
+      `GitHub Copilot (started in ${agenticAiSince})`,
     ],
   },
   experience: [
@@ -132,16 +131,18 @@ export const resumeFacts = {
       end: null,
       location: 'Remote / Long Island City, NY (company HQ)',
       highlights: [
-        'Establish quality engineering practices and mentor SDETs and QA engineers across the robot software stack. Design and implement automated test frameworks that shortened robot software release cycles.',
-        'Architect hardware-in-the-loop, pytest, Playwright, and Applitools verification across on-robot systems, desktop applications, APIs, and packaged JavaScript.',
-        'Own CI/CD for two robot operating systems and the application suite. Built GitHub Actions and AWS pipelines and agentic release tooling. Treat developers as customers of internal tooling. Identify release pain points, prioritize improvements, and help colleagues adopt tooling that lets more of them run releases.',
-        'Improved release security by moving AWS deployment jobs and publishing workflows for four npm packages to short-lived credentials through OIDC.',
-        'Proposed and architected changes to AWS build systems and helped my team implement them. The changes saved $60,000 in 2026, with projected savings of $100,000 annually. Led improvements to AWS operations reporting.',
-        'Own Protocol Library (https://library.opentrons.com) as its full-stack developer. Prioritize improvements based on user and business needs, choose technical approaches, build features, and operate the product in production. Build and operate Opentrons Accounts and implement Datadog monitoring and incident detection.',
-        'Own OAuth/OIDC authentication and authorization across web products.',
-        'Lead software development on the team building the Opentrons AI platform. Translate scientific workflows and customer intent into requirements, acceptance criteria, and measurable outcomes. Compare approaches for usability, accuracy, reliability, effort, and cost, and use evaluations and feedback to guide iteration. Maintain and evaluate Opentrons AI v1 on AWS ECS with Amazon Bedrock and direct model APIs.',
-        'Implemented bounded LLM tool loops, version-pinned retrieval context, regression tests, and CI coverage checks for Opentrons AI v1.',
-        'Built asynchronous protocol analysis and simulation services; extended robot tooling with serial diagnostics and diagnostic-log archives.',
+        'Set quality standards and mentor SDETs and QA engineers. Built test frameworks that shortened robot software release cycles.',
+        'Design hardware-in-the-loop tests for robots, desktop apps, and APIs. Test JavaScript packages as customers install them.',
+        'Own CI/CD for two robot operating systems and the application suite. Built release tools with AI agents and helped more engineers run releases.',
+        'Moved AWS deployments and publishing for four npm packages to short-lived OIDC credentials.',
+        'Designed and helped implement AWS build changes that saved $60,000 in 2026. Projected annual savings are $100,000. Led improvements to AWS operations reporting.',
+        'Own Protocol Library (https://library.opentrons.com) from feature prioritization through production support. Build and operate Opentrons Accounts with Datadog monitoring and incident detection.',
+        'Manage OAuth/OIDC authentication and authorization across web products.',
+        'Lead development on the Opentrons AI platform team. Translate scientific workflows into acceptance criteria and use evaluations to weigh accuracy, usability, reliability, effort, and cost.',
+        'Maintain Opentrons AI v1 on AWS ECS with Amazon Bedrock and direct model APIs. Built bounded tool loops for protocol generation and simulation and regression tests for chained and parallel calls.',
+        'Improved v1 retrieval with version-pinned API documentation, curated routing metadata, and CI coverage checks.',
+        'Build reusable agent skills for protocol authoring and verification.',
+        'Built asynchronous protocol analysis and simulation services and added serial diagnostics and log archives to robot tooling.',
       ],
     },
     {
@@ -151,8 +152,8 @@ export const resumeFacts = {
       end: '2021-06',
       location: 'Remote',
       highlights: [
-        'Adapted testing and automation to client workflows and delivery systems. Led pytest automation for a gaming engine team of 10.',
-        'Led browser UAT in Azure DevOps for energy-sector .com testing with a team of 5.',
+        'Led pytest automation for a ten-person game engine team.',
+        'Led browser acceptance testing in Azure DevOps for a five-person team building an energy company’s website.',
       ],
     },
     {
@@ -162,8 +163,7 @@ export const resumeFacts = {
       end: '2019-08',
       location: 'Remote',
       highlights: [
-        'Lead SDET on dedicated-device web portal.',
-        'Customer-facing web apps, ETL, and APIs.',
+        'Led test engineering for a dedicated-device portal spanning customer-facing applications, ETL pipelines, and APIs.',
         'Python, Java, TypeScript, Jenkins, OpenShift, Docker, GraphQL, Elasticsearch.',
       ],
     },
@@ -174,9 +174,9 @@ export const resumeFacts = {
       end: '2016-11',
       location: 'Remote',
       highlights: [
-        'Long-term QA strategy and automation consulting; two tenures, December 2009–November 2012 and July 2013–November 2016.',
-        'Frameworks for web, API, ETL, mobile, and desktop.',
-        'BDD/TDD with Cucumber, JUnit, TestNG; performance with JMeter and LoadRunner.',
+        'Advised clients on QA strategy during two tenures, December 2009–November 2012 and July 2013–November 2016.',
+        'Built test frameworks for web, API, ETL, mobile, and desktop applications.',
+        'Used Cucumber, JUnit, and TestNG for BDD/TDD and JMeter and LoadRunner for performance testing.',
       ],
     },
     {
@@ -187,34 +187,33 @@ export const resumeFacts = {
       location: 'Kansas / Nebraska / remote',
       highlights: [
         'C# and Selenium automation, QA leadership for enterprise web and ETL.',
-        'At Standard Beverage in 2009, worked with departments on reporting and internal web applications. Built an operations dashboard with drilldowns for executives and operations managers.',
-        'Nonprofit web, AV, and database work as independent contractor.',
+        'Built internal web applications and an operations dashboard for executives and managers at Standard Beverage in 2009.',
+        'Set up websites, AV systems, and databases for nonprofits as an independent contractor.',
       ],
     },
   ],
   operationsSummary:
-    'About six years in warehouse and distribution operations, including three years leading frontline teams at Target. That work gave me firsthand experience with staffing, payroll constraints, and the day-to-day needs of the people using operational systems.',
+    'I spent about six years in distribution, including three leading frontline teams at Target.',
   operations: [
     {
       organization: 'Target Distribution Center',
       role: 'Group Leader',
       period: 'April 2006 to April 2009',
       description:
-        'Managed hiring, coaching, and performance in a Topeka distribution center with more than 500 associates. Managed payroll against plan and rolled out inventory process changes. Led the team from last to first in the department on adjusted productivity and quality.',
+        'I led my team from last to first in the department on adjusted productivity and quality. At a Topeka facility with over 500 associates, I managed hiring, coaching, and payroll and introduced inventory process changes.',
     },
     {
       organization: 'Food Service Warehouse',
       role: 'Warehouse operations',
       period: '2000 to 2003',
-      description: 'Selected orders and loaded trucks.',
+      description: 'I selected orders and loaded trucks.',
     },
   ],
   community: {
     organization: 'Lawrence Trail Hawks',
     role: 'Treasurer and Board Member',
     period: '2016 to present',
-    description:
-      'Provide volunteer financial stewardship and governance for a local nonprofit trail running organization.',
+    description: 'I volunteer as treasurer for this local nonprofit trail running club.',
   },
   education: [
     {
@@ -226,13 +225,7 @@ export const resumeFacts = {
   ],
   certifications: ['CTFL (ISTQB Certified Tester Foundation Level)'],
   aiValidationInterest:
-    'I’m exploring how to build applications with agents and use acceptance tests, AI evaluations, and production telemetry to check that software behaves as intended. Agents can suggest tests and summarize results. People define what’s acceptable, review ambiguous results, and decide when to ship.',
-  aiPractice: [
-    'Builds AI applications and tooling, including as a lead software developer on the Opentrons AI platform team.',
-    'Implemented bounded LLM tool orchestration in Opentrons AI v1 with regression tests for chained and parallel tool calls.',
-    'Improved Opentrons AI v1 retrieval context with version-pinned documentation, curated routing metadata, and CI coverage checks.',
-    'Builds reusable agent skills for protocol authoring and verification, plus agentic release workflows.',
-  ],
+    'I’m exploring how acceptance tests, AI evaluations, and production telemetry can guide coding agents. Agents can suggest tests and summarize results. People set the criteria, review ambiguous results, and decide when to ship.',
 } as const;
 
 export type ResumeFacts = typeof resumeFacts;

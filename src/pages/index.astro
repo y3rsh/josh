@@ -58,7 +58,7 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
         <article class="facet">
           <h3>{item.heading}</h3>
           <p>{item.body}</p>
-          {item.link && (
+          {'link' in item && (
             <a
               class="work-link"
               href={item.link.url}
@@ -174,11 +174,11 @@ const stateLabel = { merged: 'Merged', open: 'Open', closed: 'Closed' } as const
       <a href={aiSection.projects.easyTrivia.url}>{aiSection.projects.easyTrivia.name}</a> and
       <a href={aiSection.projects.kindnessLog.url}>{aiSection.projects.kindnessLog.name}</a>.
     </p>
-    <p class="prose">
-      {aiSection.verificationReference.context}
-      <a href={aiSection.verificationReference.url} target="_blank" rel="noreferrer">{aiSection.verificationReference.label}</a>
-    </p>
     <p class="prose">{aiSection.verification}</p>
+    <p class="prose">
+      <a href={aiSection.verificationReference.url} target="_blank" rel="noreferrer">{aiSection.verificationReference.label}</a>
+      {aiSection.verificationReference.context}
+    </p>
     <p class="prose">{aiSection.learning}</p>
     <ul class="contact-list">
       {aiSection.references.map((reference) => (

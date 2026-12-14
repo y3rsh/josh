@@ -1,5 +1,5 @@
 import { resumeFacts } from '../content/resume-facts';
-import { aiSection, hero } from '../content/site-copy';
+import { aiSection } from '../content/site-copy';
 import { site } from '../site';
 
 function periodLabel(start: string, end: string | null): string {
@@ -28,7 +28,6 @@ export function buildResumeMarkdown(): string {
   const { person } = resumeFacts;
 
   const contact = keyValueList({
-    name: person.name,
     location: person.location,
     email: person.email,
     linkedin: person.linkedin,
@@ -42,17 +41,13 @@ export function buildResumeMarkdown(): string {
       const meta = `location: ${role.location}`;
       if ('previousTitle' in role) {
         return [
-          `### ${role.company} | ${period}`,
+          `### ${role.company} | ${role.title} | ${period}`,
           meta,
           '',
           bulletList([
-            `Current formal title: ${role.title} (promoted in ${role.promotedIn})`,
-            `Previous formal title: ${role.previousTitle}`,
-            `Functional leadership assignment: ${role.assignment} since ${role.assignmentSince}`,
-          ]),
-          '',
-          bulletList([
-            `Manage one direct report (since ${role.directReportSince}).`,
+            `Promoted from ${role.previousTitle} in ${role.promotedIn}.`,
+            `Serving as ${role.assignment} since ${role.assignmentSince}.`,
+            `Managing one direct report since ${role.directReportSince}.`,
             ...role.highlights,
           ]),
         ].join('\n');
@@ -73,18 +68,15 @@ export function buildResumeMarkdown(): string {
     )
     .join('\n\n');
   const community = resumeFacts.community;
-  const { easyTrivia, kindnessLog } = resumeFacts.personalProjects;
   const projects = Object.values(resumeFacts.personalProjects);
-  const aiIntro = `${aiSection.intro} [${easyTrivia.name}](${easyTrivia.url}) and [${kindnessLog.name}](${kindnessLog.url}).`;
   const { context, label, url } = aiSection.verificationReference;
 
   return lines(
     `# ${person.name}`,
     '',
-    `> ${hero.headline}`,
+    `> ${resumeFacts.headline}`,
     '',
     section('Contact', contact),
-    section('Headline', resumeFacts.headline),
     section('Summary', bulletList(resumeFacts.summary)),
     section('Career interests', resumeFacts.roleInterests),
     section('Availability', `${resumeFacts.availability}\n\n${resumeFacts.workStyle}`),
@@ -111,12 +103,11 @@ export function buildResumeMarkdown(): string {
         .join('\n'),
     ),
     section('Certifications', bulletList(resumeFacts.certifications)),
-    section('Applied AI experience', `${aiIntro}\n\n${bulletList(resumeFacts.aiPractice)}`),
     section(
       'Current learning and engineering interests',
       [
-        `${context} [${label}](${url})`,
         aiSection.verification,
+        `[${label}](${url}) ${context}`,
         aiSection.learning,
         ...aiSection.references.map((reference) => `[${reference.label}](${reference.url})`),
         'I follow The Pragmatic Engineer newsletter and podcast and read Simon Willison’s Weblog for professional development. I also listen to Python Bytes and We Can Do Hard Things.',
