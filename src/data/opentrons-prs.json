@@ -1,14 +1,23 @@
 {
-  "syncedAt": "2026-12-15T05:01:48.848Z",
+  "syncedAt": "2026-12-16T03:42:40.038Z",
   "author": "y3rsh",
   "org": "Opentrons",
   "summary": {
-    "total": 418,
+    "total": 419,
     "repoCount": 12,
     "merged": 341,
-    "open": 2
+    "open": 3
   },
   "recent": [
+    {
+      "title": "feat(opentrons-ai-server): sync latest mkdocs and pin API 2.31",
+      "url": "https://github.com/Opentrons/opentrons/pull/22898",
+      "repo": "opentrons",
+      "number": 22898,
+      "state": "open",
+      "createdAt": "2026-12-15T14:49:45Z",
+      "updatedAt": "2026-12-15T21:19:22Z"
+    },
     {
       "title": "fix(ai-server): read WANDB_API_KEY from settings and skip weave init when unset",
       "url": "https://github.com/Opentrons/opentrons/pull/22868",
@@ -89,15 +98,6 @@
       "state": "merged",
       "createdAt": "2026-09-29T19:33:03Z",
       "updatedAt": "2026-09-30T18:32:19Z"
-    },
-    {
-      "title": "fix(ai-server): omit exception details from 500 responses (AUTH-3447)",
-      "url": "https://github.com/Opentrons/opentrons/pull/22557",
-      "repo": "opentrons",
-      "number": 22557,
-      "state": "merged",
-      "createdAt": "2026-09-29T19:25:09Z",
-      "updatedAt": "2026-09-30T18:56:33Z"
     }
   ]
 }
