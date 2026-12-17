@@ -1,12 +1,12 @@
 {
-  "syncedAt": "2026-12-16T18:55:32.764Z",
+  "syncedAt": "2026-12-17T15:03:03.176Z",
   "author": "y3rsh",
   "org": "Opentrons",
   "summary": {
     "total": 420,
     "repoCount": 12,
     "merged": 341,
-    "open": 4
+    "open": 3
   },
   "recent": [
     {
@@ -25,7 +25,7 @@
       "number": 22898,
       "state": "open",
       "createdAt": "2026-12-15T14:49:45Z",
-      "updatedAt": "2026-12-16T16:24:33Z"
+      "updatedAt": "2026-12-17T13:50:06Z"
     },
     {
       "title": "fix(ai-server): read WANDB_API_KEY from settings and skip weave init when unset",
