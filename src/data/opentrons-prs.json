@@ -1,14 +1,23 @@
 {
-  "syncedAt": "2026-12-20T14:30:42.932Z",
+  "syncedAt": "2026-12-21T17:53:17.318Z",
   "author": "y3rsh",
   "org": "Opentrons",
   "summary": {
-    "total": 420,
+    "total": 421,
     "repoCount": 12,
-    "merged": 342,
+    "merged": 343,
     "open": 2
   },
   "recent": [
+    {
+      "title": "fix(ai-server): pin Docker uv to 0.12.1 to match the repo",
+      "url": "https://github.com/Opentrons/opentrons/pull/22917",
+      "repo": "opentrons",
+      "number": 22917,
+      "state": "merged",
+      "createdAt": "2026-12-21T17:37:12Z",
+      "updatedAt": "2026-12-21T17:48:09Z"
+    },
     {
       "title": "Add the 10.2.0-k1 knowledge corpus",
       "url": "https://github.com/Opentrons/knowledge/pull/2",
@@ -89,15 +98,6 @@
       "state": "closed",
       "createdAt": "2026-10-15T13:43:56Z",
       "updatedAt": "2026-10-15T19:17:20Z"
-    },
-    {
-      "title": "feat(ai-server): upgrade to Claude Sonnet 5.5 (AUTH-3480)",
-      "url": "https://github.com/Opentrons/opentrons/pull/22561",
-      "repo": "opentrons",
-      "number": 22561,
-      "state": "merged",
-      "createdAt": "2026-09-29T20:10:05Z",
-      "updatedAt": "2026-10-04T13:14:34Z"
     }
   ]
 }
