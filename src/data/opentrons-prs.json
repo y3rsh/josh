@@ -1,12 +1,12 @@
 {
-  "syncedAt": "2026-12-21T17:53:17.318Z",
+  "syncedAt": "2026-12-22T15:51:11.889Z",
   "author": "y3rsh",
   "org": "Opentrons",
   "summary": {
     "total": 421,
     "repoCount": 12,
-    "merged": 343,
-    "open": 2
+    "merged": 344,
+    "open": 1
   },
   "recent": [
     {
@@ -23,9 +23,9 @@
       "url": "https://github.com/Opentrons/knowledge/pull/2",
       "repo": "knowledge",
       "number": 2,
-      "state": "open",
+      "state": "merged",
       "createdAt": "2026-12-16T12:57:48Z",
-      "updatedAt": "2026-12-16T13:25:14Z"
+      "updatedAt": "2026-12-21T18:41:43Z"
     },
     {
       "title": "feat(opentrons-ai-server): sync latest mkdocs and pin API 2.31",
